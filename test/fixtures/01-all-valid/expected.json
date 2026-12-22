@@ -1,0 +1,126 @@
+{
+  "baseline": {
+    "broken": false,
+    "reasons": [],
+    "components": [
+      {
+        "index": 0,
+        "component": "Text",
+        "broken": false,
+        "reasons": [],
+        "fallback": false
+      },
+      {
+        "index": 1,
+        "component": "Button",
+        "broken": false,
+        "reasons": [],
+        "fallback": false
+      },
+      {
+        "index": 2,
+        "component": "Card",
+        "broken": false,
+        "reasons": [],
+        "fallback": false
+      },
+      {
+        "index": 3,
+        "component": "Table",
+        "broken": false,
+        "reasons": [],
+        "fallback": false
+      },
+      {
+        "index": 4,
+        "component": "List",
+        "broken": false,
+        "reasons": [],
+        "fallback": false
+      },
+      {
+        "index": 5,
+        "component": "Form",
+        "broken": false,
+        "reasons": [],
+        "fallback": false
+      },
+      {
+        "index": 6,
+        "component": "Chart",
+        "broken": false,
+        "reasons": [],
+        "fallback": false
+      },
+      {
+        "index": 7,
+        "component": "Alert",
+        "broken": false,
+        "reasons": [],
+        "fallback": false
+      }
+    ]
+  },
+  "validated": {
+    "broken": false,
+    "reasons": [],
+    "components": [
+      {
+        "index": 0,
+        "component": "Text",
+        "broken": false,
+        "reasons": [],
+        "fallback": false
+      },
+      {
+        "index": 1,
+        "component": "Button",
+        "broken": false,
+        "reasons": [],
+        "fallback": false
+      },
+      {
+        "index": 2,
+        "component": "Card",
+        "broken": false,
+        "reasons": [],
+        "fallback": false
+      },
+      {
+        "index": 3,
+        "component": "Table",
+        "broken": false,
+        "reasons": [],
+        "fallback": false
+      },
+      {
+        "index": 4,
+        "component": "List",
+        "broken": false,
+        "reasons": [],
+        "fallback": false
+      },
+      {
+        "index": 5,
+        "component": "Form",
+        "broken": false,
+        "reasons": [],
+        "fallback": false
+      },
+      {
+        "index": 6,
+        "component": "Chart",
+        "broken": false,
+        "reasons": [],
+        "fallback": false
+      },
+      {
+        "index": 7,
+        "component": "Alert",
+        "broken": false,
+        "reasons": [],
+        "fallback": false
+      }
+    ]
+  }
+}

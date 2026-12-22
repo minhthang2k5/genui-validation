@@ -1,0 +1,11 @@
+{
+  "components": [
+    {
+      "type": "Text",
+      "text": "Doanh thu tháng 11",
+      "variant": "heading"
+    }
+  ],
+  "truncated": true,
+  "error": null
+}

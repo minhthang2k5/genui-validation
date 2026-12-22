@@ -1,0 +1,22 @@
+{
+  "baseline": {
+    "broken": true,
+    "reasons": [
+      "empty"
+    ],
+    "components": []
+  },
+  "validated": {
+    "broken": false,
+    "reasons": [],
+    "components": [
+      {
+        "index": -1,
+        "component": "response",
+        "broken": false,
+        "reasons": [],
+        "fallback": true
+      }
+    ]
+  }
+}

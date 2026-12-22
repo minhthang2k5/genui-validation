@@ -1,0 +1,87 @@
+{
+  "components": [
+    {
+      "type": "Text",
+      "text": "Doanh thu tháng 11",
+      "variant": "heading"
+    },
+    {
+      "type": "Button",
+      "label": "Tải báo cáo",
+      "variant": "primary"
+    },
+    {
+      "type": "Card",
+      "title": "Tổng đơn",
+      "body": "128 đơn",
+      "footer": "Cập nhật hôm nay"
+    },
+    {
+      "type": "Table",
+      "columns": [
+        "Tên",
+        "Giá"
+      ],
+      "rows": [
+        [
+          "Trà",
+          25000
+        ],
+        [
+          "Cà phê",
+          30000
+        ]
+      ]
+    },
+    {
+      "type": "List",
+      "items": [
+        "Trà",
+        "Cà phê"
+      ],
+      "ordered": false
+    },
+    {
+      "type": "Form",
+      "fields": [
+        {
+          "name": "email",
+          "label": "Email",
+          "inputType": "email"
+        },
+        {
+          "name": "size",
+          "label": "Cỡ",
+          "inputType": "select",
+          "options": [
+            "Nhỏ",
+            "Lớn"
+          ]
+        }
+      ],
+      "submitLabel": "Gửi"
+    },
+    {
+      "type": "Chart",
+      "kind": "bar",
+      "title": "Theo tuần",
+      "points": [
+        {
+          "label": "Tuần 1",
+          "value": 12
+        },
+        {
+          "label": "Tuần 2",
+          "value": 18
+        }
+      ]
+    },
+    {
+      "type": "Alert",
+      "level": "warning",
+      "message": "Sắp hết hàng"
+    }
+  ],
+  "truncated": false,
+  "error": null
+}

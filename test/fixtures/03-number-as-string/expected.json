@@ -1,0 +1,42 @@
+{
+  "baseline": {
+    "broken": false,
+    "reasons": [],
+    "components": [
+      {
+        "index": 0,
+        "component": "Text",
+        "broken": false,
+        "reasons": [],
+        "fallback": false
+      },
+      {
+        "index": 1,
+        "component": "Chart",
+        "broken": false,
+        "reasons": [],
+        "fallback": false
+      }
+    ]
+  },
+  "validated": {
+    "broken": false,
+    "reasons": [],
+    "components": [
+      {
+        "index": 0,
+        "component": "Text",
+        "broken": false,
+        "reasons": [],
+        "fallback": false
+      },
+      {
+        "index": 1,
+        "component": "Chart",
+        "broken": false,
+        "reasons": [],
+        "fallback": true
+      }
+    ]
+  }
+}

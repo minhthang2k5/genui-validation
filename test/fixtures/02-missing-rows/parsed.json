@@ -1,0 +1,18 @@
+{
+  "components": [
+    {
+      "type": "Text",
+      "text": "Doanh thu tháng 11",
+      "variant": "heading"
+    },
+    {
+      "type": "Table",
+      "columns": [
+        "Tên",
+        "Giá"
+      ]
+    }
+  ],
+  "truncated": false,
+  "error": null
+}

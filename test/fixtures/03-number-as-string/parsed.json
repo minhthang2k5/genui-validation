@@ -1,0 +1,26 @@
+{
+  "components": [
+    {
+      "type": "Text",
+      "text": "Doanh thu tháng 11",
+      "variant": "heading"
+    },
+    {
+      "type": "Chart",
+      "kind": "bar",
+      "title": "Theo tuần",
+      "points": [
+        {
+          "label": "Tuần 1",
+          "value": "12"
+        },
+        {
+          "label": "Tuần 2",
+          "value": "18"
+        }
+      ]
+    }
+  ],
+  "truncated": false,
+  "error": null
+}

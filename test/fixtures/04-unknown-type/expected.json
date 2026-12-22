@@ -1,0 +1,44 @@
+{
+  "baseline": {
+    "broken": true,
+    "reasons": [],
+    "components": [
+      {
+        "index": 0,
+        "component": "Text",
+        "broken": false,
+        "reasons": [],
+        "fallback": false
+      },
+      {
+        "index": 1,
+        "component": "unknown",
+        "broken": true,
+        "reasons": [
+          "render-error"
+        ],
+        "fallback": false
+      }
+    ]
+  },
+  "validated": {
+    "broken": false,
+    "reasons": [],
+    "components": [
+      {
+        "index": 0,
+        "component": "Text",
+        "broken": false,
+        "reasons": [],
+        "fallback": false
+      },
+      {
+        "index": 1,
+        "component": "unknown",
+        "broken": false,
+        "reasons": [],
+        "fallback": true
+      }
+    ]
+  }
+}

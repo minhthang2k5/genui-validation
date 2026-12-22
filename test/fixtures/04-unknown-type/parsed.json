@@ -1,0 +1,17 @@
+{
+  "components": [
+    {
+      "type": "Text",
+      "text": "Doanh thu tháng 11",
+      "variant": "heading"
+    },
+    {
+      "type": "Carousel",
+      "images": [
+        "a.png"
+      ]
+    }
+  ],
+  "truncated": false,
+  "error": null
+}
