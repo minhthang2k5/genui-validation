@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p070-2",
+  "promptId": "p070",
+  "sample": 2,
+  "userPrompt": "Lập danh sách mua sắm Tết kèm số tiền dự kiến.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3140,
+    "outputTokens": 279,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:44:06.138Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Danh sách mua sắm Tết\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Dự toán tham khảo cho gia đình 4 người\",\"variant\":\"body\"},{\"type\":\"Table\",\"columns\":[\"Mặt hàng\",\"Số lượng\",\"Dự kiến (₫)\"],\"rows\":[[\"Gạo nếp\",\"5 kg\",180000],[\"Thịt heo\",\"3 kg\",540000],[\"Gà\",\"1 con\",350000],[\"Bánh chưng\",\"2 chiếc\",300000],[\"Mứt Tết\",\"2 hộp\",240000],[\"Trái cây\",\"1 giỏ\",500000],[\"Hoa Tết\",\"2 chậu\",400000],[\"Nước ngọt, bia\",\"1 set\",600000],[\"Bánh kẹo\",\"1 set\",350000],[\"Nhang đèn, giấy cúng\",\"1 bộ\",200000]]},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Tổng dự kiến: 3.660.000 ₫. Giá có thể thay đổi tùy khu vực và thời điểm mua.\"},{\"type\":\"List\",\"items\":[\"Ưu tiên mua đồ tươi sát ngày sử dụng.\",\"So sánh giá và điều chỉnh số lượng theo nhu cầu gia đình.\"],\"ordered\":false}]}"
+  ]
+}

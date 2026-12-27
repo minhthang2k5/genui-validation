@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p099-3",
+  "promptId": "p099",
+  "sample": 3,
+  "userPrompt": "Ứng dụng ghi lại thói quen đọc sách.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3137,
+    "outputTokens": 408,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:47:44.593Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Nhật ký đọc sách\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Theo dõi tiến độ và xây dựng thói quen đọc mỗi ngày.\"},{\"type\":\"Card\",\"title\":\"Hôm nay\",\"body\":\"Bạn đã đọc 25 phút. Còn 5 phút nữa để đạt mục tiêu 30 phút.\",\"footer\":\"Mục tiêu ngày: 30 phút\"},{\"type\":\"Button\",\"label\":\"Ghi nhận buổi đọc\",\"variant\":\"primary\"},{\"type\":\"Chart\",\"kind\":\"bar\",\"title\":\"Thời gian đọc trong tuần (phút)\",\"points\":[{\"label\":\"T2\",\"value\":20},{\"label\":\"T3\",\"value\":35},{\"label\":\"T4\",\"value\":15},{\"label\":\"T5\",\"value\":40},{\"label\":\"T6\",\"value\":25},{\"label\":\"T7\",\"value\":50},{\"label\":\"CN\",\"value\":25}]},{\"type\":\"Text\",\"text\":\"Sách đang đọc\",\"variant\":\"heading\"},{\"type\":\"Table\",\"columns\":[\"Tên sách\",\"Tiến độ\",\"Cập nhật gần nhất\"],\"rows\":[[\"Nhà giả kim\",\"128 / 208 trang\",\"Hôm nay\"],[\"Muôn kiếp nhân sinh\",\"96 / 384 trang\",\"Hôm qua\"]]},{\"type\":\"Form\",\"fields\":[{\"name\":\"book\",\"label\":\"Tên sách\",\"inputType\":\"text\"},{\"name\":\"pages\",\"label\":\"Số trang đã đọc\",\"inputType\":\"number\"},{\"name\":\"date\",\"label\":\"Ngày đọc\",\"inputType\":\"date\"},{\"name\":\"mood\",\"label\":\"Cảm nhận\",\"inputType\":\"select\",\"options\":[\"Rất hay\",\"Thú vị\",\"Bình thường\",\"Khó tập trung\"]}],\"submitLabel\":\"Lưu buổi đọc\"},{\"type\":\"List\",\"items\":[\"Chuỗi ngày đọc liên tiếp: 6 ngày\",\"Tổng thời gian tuần này: 210 phút\",\"Trang đã đọc tuần này: 84 trang\"],\"ordered\":false}]}"
+  ]
+}

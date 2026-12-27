@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p031-1",
+  "promptId": "p031",
+  "sample": 1,
+  "userPrompt": "Vẽ biểu đồ nhiệt độ trung bình 12 tháng ở Đà Lạt.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3141,
+    "outputTokens": 215,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:40:15.881Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Nhiệt độ trung bình 12 tháng ở Đà Lạt\",\"variant\":\"heading\"},{\"type\":\"Chart\",\"kind\":\"line\",\"title\":\"Nhiệt độ trung bình (°C)\",\"points\":[{\"label\":\"Tháng 1\",\"value\":16.5},{\"label\":\"Tháng 2\",\"value\":17.5},{\"label\":\"Tháng 3\",\"value\":18.5},{\"label\":\"Tháng 4\",\"value\":19.2},{\"label\":\"Tháng 5\",\"value\":19.0},{\"label\":\"Tháng 6\",\"value\":18.3},{\"label\":\"Tháng 7\",\"value\":17.8},{\"label\":\"Tháng 8\",\"value\":17.8},{\"label\":\"Tháng 9\",\"value\":17.7},{\"label\":\"Tháng 10\",\"value\":17.5},{\"label\":\"Tháng 11\",\"value\":17.0},{\"label\":\"Tháng 12\",\"value\":16.5}]}]}"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p033-2",
+  "promptId": "p033",
+  "sample": 2,
+  "userPrompt": "Vẽ đường biểu diễn cân nặng của tôi trong 8 tuần giảm cân.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3141,
+    "outputTokens": 181,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:43:05.148Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Cân nặng trong 8 tuần\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Số liệu minh họa (kg) — hãy thay bằng cân nặng thực tế của bạn.\",\"variant\":\"body\"},{\"type\":\"Chart\",\"kind\":\"line\",\"title\":\"Xu hướng cân nặng\",\"points\":[{\"label\":\"Tuần 1\",\"value\":82},{\"label\":\"Tuần 2\",\"value\":81.4},{\"label\":\"Tuần 3\",\"value\":80.8},{\"label\":\"Tuần 4\",\"value\":80.1},{\"label\":\"Tuần 5\",\"value\":79.6},{\"label\":\"Tuần 6\",\"value\":78.9},{\"label\":\"Tuần 7\",\"value\":78.3},{\"label\":\"Tuần 8\",\"value\":77.7}]}]}"
+  ]
+}

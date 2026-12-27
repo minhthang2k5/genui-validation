@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p013-3",
+  "promptId": "p013",
+  "sample": 3,
+  "userPrompt": "Tạo form liên hệ cho trang web công ty.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3133,
+    "outputTokens": 224,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:45:25.238Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Liên hệ với chúng tôi\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Bạn cần tư vấn hoặc có câu hỏi? Hãy gửi thông tin, đội ngũ của chúng tôi sẽ liên hệ sớm nhất.\",\"variant\":\"body\"},{\"type\":\"Form\",\"fields\":[{\"name\":\"fullName\",\"label\":\"Họ và tên\",\"inputType\":\"text\"},{\"name\":\"email\",\"label\":\"Email công ty\",\"inputType\":\"email\"},{\"name\":\"phone\",\"label\":\"Số điện thoại\",\"inputType\":\"text\"},{\"name\":\"company\",\"label\":\"Tên công ty\",\"inputType\":\"text\"},{\"name\":\"topic\",\"label\":\"Nội dung cần hỗ trợ\",\"inputType\":\"select\",\"options\":[\"Tư vấn dịch vụ\",\"Hợp tác kinh doanh\",\"Hỗ trợ khách hàng\",\"Khác\"]},{\"name\":\"message\",\"label\":\"Tin nhắn\",\"inputType\":\"text\"}],\"submitLabel\":\"Gửi liên hệ\"},{\"type\":\"Text\",\"text\":\"Chúng tôi thường phản hồi trong vòng 1 ngày làm việc.\",\"variant\":\"body\"}]}"
+  ]
+}

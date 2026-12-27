@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p071-1",
+  "promptId": "p071",
+  "sample": 1,
+  "userPrompt": "Tạo trang chi tiết sản phẩm cho một chiếc tai nghe không dây.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3141,
+    "outputTokens": 370,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:41:21.480Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Tai nghe không dây AirSound Pro\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Âm thanh sống động, chống ồn chủ động và thoải mái suốt ngày dài.\"},{\"type\":\"Alert\",\"level\":\"success\",\"message\":\"Còn hàng · Miễn phí vận chuyển cho đơn từ 500.000₫\"},{\"type\":\"Card\",\"title\":\"3.490.000₫\",\"body\":\"Trả góp từ 290.833₫/tháng · Bảo hành chính hãng 12 tháng\",\"footer\":\"⭐ 4,8/5 từ 326 đánh giá\"},{\"type\":\"List\",\"items\":[\"Chống ồn chủ động ANC, xuyên âm linh hoạt\",\"Thời lượng pin đến 30 giờ kèm hộp sạc\",\"Bluetooth 5.3, kết nối đa thiết bị\",\"Sạc nhanh USB-C: 10 phút dùng đến 3 giờ\"],\"ordered\":false},{\"type\":\"Form\",\"fields\":[{\"name\":\"color\",\"label\":\"Màu sắc\",\"inputType\":\"select\",\"options\":[\"Đen\",\"Trắng\",\"Xanh navy\"]},{\"name\":\"quantity\",\"label\":\"Số lượng\",\"inputType\":\"number\"}],\"submitLabel\":\"Thêm vào giỏ hàng\"},{\"type\":\"Button\",\"label\":\"Mua ngay\",\"variant\":\"primary\"},{\"type\":\"Text\",\"text\":\"Thông tin sản phẩm\",\"variant\":\"heading\"},{\"type\":\"Table\",\"columns\":[\"Thông số\",\"Chi tiết\"],\"rows\":[[\"Loại tai nghe\",\"Chụp tai, không dây\"],[\"Chống ồn\",\"ANC chủ động\"],[\"Thời lượng pin\",\"Đến 30 giờ\"],[\"Kết nối\",\"Bluetooth 5.3, USB-C\"],[\"Bảo hành\",\"12 tháng chính hãng\"]]}]}"
+  ]
+}

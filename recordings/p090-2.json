@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p090-2",
+  "promptId": "p090",
+  "sample": 2,
+  "userPrompt": "Tổng kết giải bóng đá sinh viên với kết quả và cầu thủ ghi bàn.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3143,
+    "outputTokens": 322,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:44:44.743Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Tổng kết giải bóng đá sinh viên\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Mùa giải 2026 · 8 đội tham dự · 16 trận đấu\",\"variant\":\"body\"},{\"type\":\"Card\",\"title\":\"Nhà vô địch: Đại học Bách Khoa\",\"body\":\"Bách Khoa giành cúp sau chiến thắng 2–1 trước Đại học Kinh tế trong trận chung kết.\",\"footer\":\"Á quân: Đại học Kinh tế\"},{\"type\":\"Table\",\"columns\":[\"Trận đấu\",\"Tỷ số\",\"Cầu thủ ghi bàn\"],\"rows\":[[\"Bán kết: Bách Khoa – Sư phạm\",\"3–1\",\"Minh Quân (2), Đức Anh; Văn Hòa\"],[\"Bán kết: Kinh tế – Công nghệ\",\"2–0\",\"Hoàng Nam, Gia Bảo\"],[\"Chung kết: Bách Khoa – Kinh tế\",\"2–1\",\"Minh Quân, Tuấn Kiệt; Hoàng Nam\"]]},{\"type\":\"Text\",\"text\":\"Vua phá lưới\",\"variant\":\"heading\"},{\"type\":\"List\",\"items\":[\"Minh Quân (Bách Khoa) — 6 bàn\",\"Hoàng Nam (Kinh tế) — 5 bàn\",\"Gia Bảo (Công nghệ) — 4 bàn\"],\"ordered\":false},{\"type\":\"Alert\",\"level\":\"success\",\"message\":\"Minh Quân được bình chọn là Cầu thủ xuất sắc nhất giải.\"}]}"
+  ]
+}

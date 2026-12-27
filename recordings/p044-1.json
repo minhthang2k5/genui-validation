@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p044-1",
+  "promptId": "p044",
+  "sample": 1,
+  "userPrompt": "Trang giới thiệu câu lạc bộ nhiếp ảnh của trường.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3135,
+    "outputTokens": 409,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:40:30.480Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"CLB Nhiếp ảnh Trường\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Bắt trọn khoảnh khắc, kể câu chuyện của bạn qua ống kính.\",\"variant\":\"body\"},{\"type\":\"Button\",\"label\":\"Tham gia câu lạc bộ\",\"variant\":\"primary\"},{\"type\":\"Card\",\"title\":\"Về chúng mình\",\"body\":\"CLB Nhiếp ảnh là nơi gặp gỡ của những bạn yêu hình ảnh và sáng tạo. Dù bạn mới cầm máy hay đã có kinh nghiệm, chúng mình luôn sẵn sàng cùng bạn khám phá.\",\"footer\":\"Mở cửa cho mọi học sinh\"},{\"type\":\"List\",\"items\":[\"Workshop kỹ thuật chụp ảnh và chỉnh màu\",\"Photo walk khám phá khuôn viên trường\",\"Triển lãm ảnh và dự án sáng tạo theo chủ đề\"],\"ordered\":false},{\"type\":\"Text\",\"text\":\"Hoạt động sắp tới\",\"variant\":\"heading\"},{\"type\":\"Table\",\"columns\":[\"Hoạt động\",\"Thời gian\",\"Địa điểm\"],\"rows\":[[\"Workshop: Ánh sáng tự nhiên\",\"Thứ Sáu, 15:30\",\"Phòng Mỹ thuật\"],[\"Photo walk: Sắc màu sân trường\",\"Thứ Bảy, 08:00\",\"Cổng chính\"],[\"Buổi gặp mặt thành viên mới\",\"Thứ Hai, 16:00\",\"Thư viện\"]]},{\"type\":\"Form\",\"fields\":[{\"name\":\"fullName\",\"label\":\"Họ và tên\",\"inputType\":\"text\"},{\"name\":\"email\",\"label\":\"Email\",\"inputType\":\"email\"},{\"name\":\"experience\",\"label\":\"Kinh nghiệm nhiếp ảnh\",\"inputType\":\"select\",\"options\":[\"Mới bắt đầu\",\"Đã biết cơ bản\",\"Có kinh nghiệm\"]}],\"submitLabel\":\"Đăng ký tham gia\"},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Không cần máy ảnh chuyên nghiệp — điện thoại của bạn cũng đủ để bắt đầu!\"}]}"
+  ]
+}

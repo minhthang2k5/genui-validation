@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p088-3",
+  "promptId": "p088",
+  "sample": 3,
+  "userPrompt": "Báo cáo hiệu suất đội chăm sóc khách hàng trong tuần.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3138,
+    "outputTokens": 459,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:47:24.367Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Báo cáo hiệu suất đội chăm sóc khách hàng\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Tổng quan tuần 21–27/12/2026\"},{\"type\":\"Alert\",\"level\":\"success\",\"message\":\"Đội đã xử lý 1.248 yêu cầu, đạt 104% mục tiêu tuần.\"},{\"type\":\"Card\",\"title\":\"Mức độ hài lòng khách hàng\",\"body\":\"CSAT đạt 94,2%, tăng 2,1 điểm phần trăm so với tuần trước.\",\"footer\":\"Mục tiêu: 92%\"},{\"type\":\"Card\",\"title\":\"Thời gian phản hồi đầu tiên\",\"body\":\"Trung bình 8 phút, giảm 12% so với tuần trước.\",\"footer\":\"Mục tiêu: dưới 10 phút\"},{\"type\":\"Card\",\"title\":\"Tỷ lệ giải quyết lần đầu\",\"body\":\"Đạt 78%, tăng 4 điểm phần trăm so với tuần trước.\",\"footer\":\"Mục tiêu: 75%\"},{\"type\":\"Chart\",\"kind\":\"bar\",\"title\":\"Yêu cầu được xử lý theo ngày\",\"points\":[{\"label\":\"T2\",\"value\":168},{\"label\":\"T3\",\"value\":182},{\"label\":\"T4\",\"value\":175},{\"label\":\"T5\",\"value\":193},{\"label\":\"T6\",\"value\":201},{\"label\":\"T7\",\"value\":174},{\"label\":\"CN\",\"value\":155}]},{\"type\":\"Table\",\"columns\":[\"Chỉ số\",\"Tuần này\",\"Tuần trước\",\"Thay đổi\"],\"rows\":[[\"Yêu cầu đã xử lý\",1248,1196,\"+4,3%\"],[\"CSAT\",\"94,2%\",\"92,1%\",\"+2,1 điểm %\"],[\"Phản hồi đầu tiên\",\"8 phút\",\"9,1 phút\",\"-12%\"],[\"Giải quyết lần đầu\",\"78%\",\"74%\",\"+4 điểm %\"]]},{\"type\":\"List\",\"items\":[\"Khối lượng yêu cầu cao nhất vào thứ Sáu.\",\"Chủ đề thường gặp: giao hàng, đổi trả và thanh toán.\",\"Ưu tiên tuần tới: giảm yêu cầu tồn đọng và duy trì chất lượng phản hồi.\"]}]}"
+  ]
+}

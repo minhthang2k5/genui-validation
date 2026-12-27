@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p046-2",
+  "promptId": "p046",
+  "sample": 2,
+  "userPrompt": "Tạo trang chính sách đổi trả hàng dễ đọc.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3135,
+    "outputTokens": 488,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:43:24.538Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Chính sách đổi trả hàng\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Chúng tôi muốn bạn hài lòng với sản phẩm. Nếu cần đổi hoặc trả hàng, hãy xem hướng dẫn dưới đây.\",\"variant\":\"body\"},{\"type\":\"Card\",\"title\":\"Thời hạn đổi trả\",\"body\":\"Bạn có thể yêu cầu đổi hoặc trả hàng trong vòng 30 ngày kể từ ngày nhận hàng.\",\"footer\":\"Giữ lại hóa đơn hoặc mã đơn hàng để được hỗ trợ nhanh hơn.\"},{\"type\":\"List\",\"items\":[\"Sản phẩm còn nguyên vẹn, chưa qua sử dụng và có đầy đủ phụ kiện, bao bì.\",\"Sản phẩm bị lỗi do nhà sản xuất hoặc giao sai mẫu, sai kích thước.\",\"Một số mặt hàng vệ sinh cá nhân, hàng đặt riêng hoặc hàng thanh lý có thể không áp dụng đổi trả.\"],\"ordered\":false},{\"type\":\"Text\",\"text\":\"Cách gửi yêu cầu\",\"variant\":\"heading\"},{\"type\":\"List\",\"items\":[\"Liên hệ bộ phận chăm sóc khách hàng và cung cấp mã đơn hàng.\",\"Mô tả lý do đổi trả; gửi ảnh sản phẩm nếu hàng bị lỗi hoặc giao nhầm.\",\"Chờ xác nhận hướng dẫn gửi hàng. Vui lòng không tự gửi hàng khi chưa được xác nhận.\",\"Sau khi nhận và kiểm tra hàng, chúng tôi sẽ thông báo kết quả qua email hoặc điện thoại.\"],\"ordered\":true},{\"type\":\"Card\",\"title\":\"Phí vận chuyển\",\"body\":\"Nếu sản phẩm lỗi hoặc giao nhầm, chúng tôi hỗ trợ phí vận chuyển đổi trả. Với yêu cầu đổi ý hoặc chọn nhầm sản phẩm, khách hàng chịu phí gửi hàng.\",\"footer\":\"Phí vận chuyển hoàn lại có thể khác nhau tùy khu vực.\"},{\"type\":\"Text\",\"text\":\"Hoàn tiền\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Khoản hoàn tiền được xử lý sau khi hàng trả về được kiểm tra và chấp thuận. Thời gian tiền về tài khoản phụ thuộc vào phương thức thanh toán và ngân hàng của bạn.\",\"variant\":\"body\"},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Cần hỗ trợ? Hãy liên hệ chăm sóc khách hàng và chuẩn bị mã đơn hàng để chúng tôi giúp bạn nhanh hơn.\"},{\"type\":\"Button\",\"label\":\"Liên hệ hỗ trợ\",\"variant\":\"primary\"}]}"
+  ]
+}

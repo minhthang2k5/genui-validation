@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p092-1",
+  "promptId": "p092",
+  "sample": 1,
+  "userPrompt": "Cho tôi cái gì đó để quản lý thư viện nhỏ.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3136,
+    "outputTokens": 471,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:41:59.883Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Quản lý thư viện nhỏ\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Theo dõi sách, độc giả và tình trạng mượn trả dễ dàng.\",\"variant\":\"body\"},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Hiện có 128 cuốn sách, 42 độc giả và 9 lượt mượn đang mở.\"},{\"type\":\"Card\",\"title\":\"Sách trong thư viện\",\"body\":\"Tổng số: 128 cuốn · Đang cho mượn: 9 cuốn\",\"footer\":\"Cập nhật lần cuối: hôm nay\"},{\"type\":\"Form\",\"fields\":[{\"name\":\"title\",\"label\":\"Tên sách\",\"inputType\":\"text\"},{\"name\":\"author\",\"label\":\"Tác giả\",\"inputType\":\"text\"},{\"name\":\"category\",\"label\":\"Thể loại\",\"inputType\":\"select\",\"options\":[\"Văn học\",\"Khoa học\",\"Lịch sử\",\"Thiếu nhi\",\"Khác\"]},{\"name\":\"quantity\",\"label\":\"Số lượng\",\"inputType\":\"number\"}],\"submitLabel\":\"Thêm sách\"},{\"type\":\"Table\",\"columns\":[\"Tên sách\",\"Tác giả\",\"Tổng số\",\"Đang mượn\",\"Còn lại\"],\"rows\":[[\"Dế Mèn phiêu lưu ký\",\"Tô Hoài\",12,3,9],[\"Nhà giả kim\",\"Paulo Coelho\",8,2,6],[\"Lược sử thời gian\",\"Stephen Hawking\",5,1,4],[\"Cho tôi xin một vé đi tuổi thơ\",\"Nguyễn Nhật Ánh\",10,3,7]]},{\"type\":\"Text\",\"text\":\"Lượt mượn gần đây\",\"variant\":\"heading\"},{\"type\":\"List\",\"items\":[\"Nguyễn Minh Anh — Dế Mèn phiêu lưu ký — Hạn trả 30/12/2026\",\"Trần Gia Bảo — Nhà giả kim — Hạn trả 02/01/2027\",\"Lê Thu Hà — Cho tôi xin một vé đi tuổi thơ — Hạn trả 05/01/2027\"],\"ordered\":false},{\"type\":\"Button\",\"label\":\"Ghi nhận mượn sách\",\"variant\":\"primary\"},{\"type\":\"Button\",\"label\":\"Ghi nhận trả sách\",\"variant\":\"secondary\"}]}"
+  ]
+}

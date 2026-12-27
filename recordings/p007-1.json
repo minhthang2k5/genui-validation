@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p007-1",
+  "promptId": "p007",
+  "sample": 1,
+  "userPrompt": "Cho tôi xem tổng quan chi tiêu gia đình tháng này theo từng nhóm.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3141,
+    "outputTokens": 376,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:39:41.347Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Tổng quan chi tiêu gia đình\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Tháng 12/2026 · Dữ liệu mẫu\",\"variant\":\"body\"},{\"type\":\"Card\",\"title\":\"Tổng chi tiêu\",\"body\":\"24.850.000 ₫\",\"footer\":\"Cập nhật đến 27/12/2026\"},{\"type\":\"Table\",\"columns\":[\"Nhóm chi tiêu\",\"Số tiền\",\"Tỷ trọng\"],\"rows\":[[\"Nhà ở & điện nước\",\"8.000.000 ₫\",\"32,2%\"],[\"Ăn uống\",\"6.200.000 ₫\",\"24,9%\"],[\"Đi lại\",\"2.800.000 ₫\",\"11,3%\"],[\"Giáo dục\",\"2.500.000 ₫\",\"10,1%\"],[\"Y tế\",\"1.350.000 ₫\",\"5,4%\"],[\"Mua sắm & sinh hoạt\",\"2.400.000 ₫\",\"9,7%\"],[\"Giải trí\",\"1.600.000 ₫\",\"6,4%\"]]},{\"type\":\"Chart\",\"kind\":\"bar\",\"title\":\"Chi tiêu theo nhóm (triệu đồng)\",\"points\":[{\"label\":\"Nhà ở\",\"value\":8},{\"label\":\"Ăn uống\",\"value\":6.2},{\"label\":\"Đi lại\",\"value\":2.8},{\"label\":\"Giáo dục\",\"value\":2.5},{\"label\":\"Mua sắm\",\"value\":2.4},{\"label\":\"Y tế\",\"value\":1.35},{\"label\":\"Giải trí\",\"value\":1.6}]},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Nhóm nhà ở và ăn uống chiếm khoảng 57% tổng chi tiêu tháng này.\"}]}"
+  ]
+}

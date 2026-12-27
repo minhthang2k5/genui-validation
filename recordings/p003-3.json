@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p003-3",
+  "promptId": "p003",
+  "sample": 3,
+  "userPrompt": "Tạo bảng điều khiển cho quản lý kho, có hàng sắp hết và lượng nhập xuất trong tuần.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3145,
+    "outputTokens": 392,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:45:07.567Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Bảng điều khiển quản lý kho\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Tổng quan hàng tồn và hoạt động nhập xuất trong tuần này.\"},{\"type\":\"Alert\",\"level\":\"warning\",\"message\":\"Có 3 mặt hàng sắp hết hàng. Vui lòng kiểm tra và lên kế hoạch bổ sung.\"},{\"type\":\"Table\",\"columns\":[\"Mặt hàng\",\"Mã SKU\",\"Tồn kho\",\"Ngưỡng tối thiểu\",\"Trạng thái\"],\"rows\":[[\"Giấy A4\",\"PAP-001\",12,20,\"Sắp hết\"],[\"Mực in đen\",\"INK-014\",4,10,\"Sắp hết\"],[\"Băng keo đóng gói\",\"PKG-032\",8,15,\"Sắp hết\"]]},{\"type\":\"Chart\",\"kind\":\"bar\",\"title\":\"Lượng nhập và xuất trong tuần\",\"points\":[{\"label\":\"T2\",\"value\":42},{\"label\":\"T3\",\"value\":35},{\"label\":\"T4\",\"value\":51},{\"label\":\"T5\",\"value\":29},{\"label\":\"T6\",\"value\":46},{\"label\":\"T7\",\"value\":18},{\"label\":\"CN\",\"value\":12}]},{\"type\":\"Table\",\"columns\":[\"Ngày\",\"Nhập kho (đơn vị)\",\"Xuất kho (đơn vị)\"],\"rows\":[[\"Thứ 2\",42,30],[\"Thứ 3\",35,28],[\"Thứ 4\",51,39],[\"Thứ 5\",29,34],[\"Thứ 6\",46,41],[\"Thứ 7\",18,22],[\"Chủ nhật\",12,9]]},{\"type\":\"Button\",\"label\":\"Tạo phiếu nhập kho\",\"variant\":\"primary\"},{\"type\":\"Button\",\"label\":\"Xem toàn bộ tồn kho\",\"variant\":\"secondary\"}]}"
+  ]
+}

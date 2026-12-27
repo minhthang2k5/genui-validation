@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p026-1",
+  "promptId": "p026",
+  "sample": 1,
+  "userPrompt": "So sánh ba mẫu laptop tầm giá 20 triệu.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3137,
+    "outputTokens": 403,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:40:07.868Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"So sánh laptop tầm 20 triệu\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Giá tham khảo, có thể thay đổi theo cấu hình và chương trình khuyến mãi.\"},{\"type\":\"Table\",\"columns\":[\"Mẫu laptop\",\"Giá tham khảo\",\"CPU\",\"RAM / SSD\",\"Phù hợp với\"],\"rows\":[[\"ASUS Vivobook 15\",\"19,5 triệu\",\"Ryzen 5 7530U\",\"16 GB / 512 GB\",\"Học tập, văn phòng, đa nhiệm\"],[\"Acer Aspire 5\",\"20 triệu\",\"Core i5-1335U\",\"16 GB / 512 GB\",\"Văn phòng, lập trình cơ bản\"],[\"Lenovo IdeaPad Slim 5\",\"20,5 triệu\",\"Ryzen 5 7530U\",\"16 GB / 512 GB\",\"Di chuyển nhiều, pin và thiết kế\"] ]},{\"type\":\"Card\",\"title\":\"ASUS Vivobook 15\",\"body\":\"Cấu hình cân bằng, dễ tìm mua và phù hợp nhu cầu học tập, làm việc hằng ngày.\",\"footer\":\"Ưu tiên nếu muốn tối ưu chi phí.\"},{\"type\":\"Card\",\"title\":\"Acer Aspire 5\",\"body\":\"CPU Intel đời mới, đáp ứng tốt tác vụ văn phòng và đa nhiệm; nên kiểm tra màn hình và dung lượng pin của từng phiên bản.\",\"footer\":\"Ưu tiên nếu cần hệ sinh thái Intel.\"},{\"type\":\"Card\",\"title\":\"Lenovo IdeaPad Slim 5\",\"body\":\"Thiết kế gọn nhẹ, phù hợp người thường xuyên mang máy đi học hoặc đi làm.\",\"footer\":\"Ưu tiên tính cơ động.\"},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Đây là cấu hình và giá mẫu để tham khảo, không phải báo giá cập nhật. Hãy kiểm tra chính xác mã máy, màn hình, pin và bảo hành trước khi mua.\"}]}"
+  ]
+}

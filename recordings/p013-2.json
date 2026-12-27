@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p013-2",
+  "promptId": "p013",
+  "sample": 2,
+  "userPrompt": "Tạo form liên hệ cho trang web công ty.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3133,
+    "outputTokens": 265,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:42:39.019Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Liên hệ với chúng tôi\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Hãy để lại thông tin, đội ngũ của chúng tôi sẽ phản hồi trong thời gian sớm nhất.\",\"variant\":\"body\"},{\"type\":\"Form\",\"fields\":[{\"name\":\"fullName\",\"label\":\"Họ và tên\",\"inputType\":\"text\"},{\"name\":\"email\",\"label\":\"Email công ty\",\"inputType\":\"email\"},{\"name\":\"phone\",\"label\":\"Số điện thoại\",\"inputType\":\"text\"},{\"name\":\"subject\",\"label\":\"Chủ đề liên hệ\",\"inputType\":\"select\",\"options\":[\"Tư vấn dịch vụ\",\"Hợp tác kinh doanh\",\"Hỗ trợ khách hàng\",\"Khác\"]},{\"name\":\"message\",\"label\":\"Nội dung lời nhắn\",\"inputType\":\"text\"}],\"submitLabel\":\"Gửi liên hệ\"},{\"type\":\"Card\",\"title\":\"Thông tin liên hệ\",\"body\":\"Email: hello@congty.vn\\nĐiện thoại: 028 1234 5678\\nĐịa chỉ: 123 Nguyễn Huệ, Quận 1, TP. Hồ Chí Minh\",\"footer\":\"Thời gian làm việc: Thứ Hai–Thứ Sáu, 8:30–17:30\"}]}"
+  ]
+}

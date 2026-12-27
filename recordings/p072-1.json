@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p072-1",
+  "promptId": "p072",
+  "sample": 1,
+  "userPrompt": "Trang giỏ hàng có 4 sản phẩm và tổng tiền.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3139,
+    "outputTokens": 146,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:41:22.639Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Giỏ hàng\",\"variant\":\"heading\"},{\"type\":\"Table\",\"columns\":[\"Sản phẩm\",\"Đơn giá\",\"Số lượng\",\"Thành tiền\"],\"rows\":[[\"Áo thun cotton\",199000,1,199000],[\"Quần jeans\",499000,1,499000],[\"Giày sneaker\",899000,1,899000],[\"Túi đeo chéo\",299000,1,299000]]},{\"type\":\"Text\",\"text\":\"Tổng tiền: 1.896.000 ₫\",\"variant\":\"heading\"},{\"type\":\"Button\",\"label\":\"Tiến hành thanh toán\",\"variant\":\"primary\"}]}"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p028-3",
+  "promptId": "p028",
+  "sample": 3,
+  "userPrompt": "Lập bảng lịch chiếu phim cuối tuần của một rạp.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3138,
+    "outputTokens": 209,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:45:44.094Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Lịch chiếu phim cuối tuần\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Rạp Ánh Sao · Thứ Bảy & Chủ Nhật\",\"variant\":\"body\"},{\"type\":\"Table\",\"columns\":[\"Phim\",\"Thể loại\",\"Thời lượng\",\"Suất chiếu\",\"Phòng\"],\"rows\":[[\"Hành Trình Kỳ Diệu\",\"Phiêu lưu\",\"120 phút\",\"09:00, 13:30, 19:00\",\"1\"],[\"Bí Mật Thành Phố\",\"Trinh thám\",\"105 phút\",\"10:15, 15:00, 20:30\",\"2\"],[\"Tiếng Cười Cuối Tuần\",\"Hài\",\"95 phút\",\"11:00, 16:30, 21:15\",\"3\"],[\"Đại Dương Xanh\",\"Hoạt hình\",\"100 phút\",\"09:30, 14:00, 18:30\",\"4\"]]}]}"
+  ]
+}

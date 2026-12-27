@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p053-2",
+  "promptId": "p053",
+  "sample": 2,
+  "userPrompt": "Màn hình theo dõi đơn hàng đang giao.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3135,
+    "outputTokens": 248,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:43:38.942Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Theo dõi đơn hàng\",\"variant\":\"heading\"},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Đơn hàng đang trên đường giao đến bạn.\"},{\"type\":\"Card\",\"title\":\"Đơn hàng #DH20261227\",\"body\":\"Trạng thái: Đang giao\\nDự kiến giao: 27/12/2026, 14:00–16:00\\nĐơn vị vận chuyển: Giao Hàng Nhanh\\nMã vận đơn: GHN847205319\",\"footer\":\"Cập nhật lúc 13:25\"},{\"type\":\"List\",\"items\":[\"Đơn hàng đã được xác nhận\",\"Đơn hàng đã rời kho\",\"Shipper đang giao hàng đến bạn\"],\"ordered\":true},{\"type\":\"Card\",\"title\":\"Người giao hàng\",\"body\":\"Nguyễn Minh Tuấn\\nSố điện thoại: 0901 234 567\",\"footer\":\"Khu vực giao: Quận 1, TP. Hồ Chí Minh\"},{\"type\":\"Button\",\"label\":\"Liên hệ shipper\",\"variant\":\"primary\"},{\"type\":\"Button\",\"label\":\"Xem chi tiết đơn hàng\",\"variant\":\"secondary\"}]}"
+  ]
+}

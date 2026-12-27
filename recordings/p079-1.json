@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p079-1",
+  "promptId": "p079",
+  "sample": 1,
+  "userPrompt": "Trang gói thành viên của ứng dụng nghe nhạc.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3136,
+    "outputTokens": 271,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:41:35.452Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Gói thành viên\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Nghe nhạc theo cách của bạn — chọn gói phù hợp và tận hưởng từng giai điệu.\"},{\"type\":\"Card\",\"title\":\"Miễn phí\",\"body\":\"Nghe nhạc có quảng cáo\\nChất lượng âm thanh tiêu chuẩn\\nPhát ngẫu nhiên\",\"footer\":\"0 ₫ / tháng\"},{\"type\":\"Button\",\"label\":\"Đang sử dụng\",\"variant\":\"secondary\"},{\"type\":\"Card\",\"title\":\"Premium Cá nhân\",\"body\":\"Không quảng cáo\\nTải nhạc để nghe ngoại tuyến\\nChất lượng âm thanh cao\\nHủy bất cứ lúc nào\",\"footer\":\"59.000 ₫ / tháng\"},{\"type\":\"Button\",\"label\":\"Chọn Premium Cá nhân\",\"variant\":\"primary\"},{\"type\":\"Card\",\"title\":\"Premium Gia đình\",\"body\":\"Tối đa 6 tài khoản riêng\\nKhông quảng cáo, nghe ngoại tuyến\\nDành cho các thành viên cùng nhà\",\"footer\":\"99.000 ₫ / tháng\"},{\"type\":\"Button\",\"label\":\"Chọn Premium Gia đình\",\"variant\":\"secondary\"},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Các gói trả phí có thể dùng thử miễn phí 1 tháng. Điều khoản áp dụng.\"}]}"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p048-1",
+  "promptId": "p048",
+  "sample": 1,
+  "userPrompt": "Trang tóm tắt lợi ích của việc ngủ đủ giấc.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3139,
+    "outputTokens": 260,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:40:41.584Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Lợi ích của việc ngủ đủ giấc\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Ngủ đủ và đều đặn giúp cơ thể phục hồi, tinh thần minh mẫn và nâng đỡ sức khỏe lâu dài.\"},{\"type\":\"Card\",\"title\":\"Tinh thần tỉnh táo\",\"body\":\"Giấc ngủ hỗ trợ khả năng tập trung, ghi nhớ và đưa ra quyết định trong ngày.\"},{\"type\":\"Card\",\"title\":\"Cơ thể được phục hồi\",\"body\":\"Trong lúc ngủ, cơ thể có thời gian nghỉ ngơi và phục hồi sau các hoạt động thường ngày.\"},{\"type\":\"Card\",\"title\":\"Tâm trạng cân bằng\",\"body\":\"Thói quen ngủ ổn định có thể giúp bạn cảm thấy dễ chịu và quản lý căng thẳng tốt hơn.\"},{\"type\":\"Card\",\"title\":\"Hỗ trợ sức khỏe\",\"body\":\"Ngủ đủ góp phần duy trì hệ miễn dịch và các chức năng cơ thể hoạt động hài hòa.\"},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Nhu cầu ngủ tùy theo độ tuổi và mỗi người. Hãy duy trì giờ ngủ đều đặn và tạo không gian nghỉ ngơi yên tĩnh.\"}]}"
+  ]
+}

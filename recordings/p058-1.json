@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p058-1",
+  "promptId": "p058",
+  "sample": 1,
+  "userPrompt": "Thông báo kết quả nộp hồ sơ xin học bổng.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3138,
+    "outputTokens": 181,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:40:57.679Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Kết quả xét duyệt hồ sơ học bổng\",\"variant\":\"heading\"},{\"type\":\"Alert\",\"level\":\"success\",\"message\":\"Chúc mừng! Hồ sơ xin học bổng của bạn đã được chấp thuận.\"},{\"type\":\"Card\",\"title\":\"Thông tin học bổng\",\"body\":\"Bạn được trao học bổng khuyến học trị giá 10.000.000 VNĐ cho năm học 2026–2027.\",\"footer\":\"Mã hồ sơ: HB-2026-0842\"},{\"type\":\"Text\",\"text\":\"Vui lòng xác nhận nhận học bổng trước ngày 15/01/2027. Nếu cần hỗ trợ, hãy liên hệ Phòng Công tác Sinh viên.\",\"variant\":\"body\"},{\"type\":\"Button\",\"label\":\"Xác nhận nhận học bổng\",\"variant\":\"primary\"}]}"
+  ]
+}

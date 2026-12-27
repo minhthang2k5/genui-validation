@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p083-3",
+  "promptId": "p083",
+  "sample": 3,
+  "userPrompt": "Báo cáo lượng rác thải nhựa của một phường trong năm.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3140,
+    "outputTokens": 352,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:47:17.586Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Báo cáo rác thải nhựa năm 2026\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Số liệu mẫu tổng hợp theo tháng của một phường; đơn vị: tấn.\",\"variant\":\"body\"},{\"type\":\"Card\",\"title\":\"Tổng lượng rác thải nhựa\",\"body\":\"36,4 tấn được ghi nhận trong năm, trung bình khoảng 3,0 tấn mỗi tháng.\",\"footer\":\"Phường Minh An · Năm 2026\"},{\"type\":\"Chart\",\"kind\":\"bar\",\"title\":\"Lượng rác thải nhựa theo tháng (tấn)\",\"points\":[{\"label\":\"T1\",\"value\":2.8},{\"label\":\"T2\",\"value\":2.6},{\"label\":\"T3\",\"value\":2.9},{\"label\":\"T4\",\"value\":2.7},{\"label\":\"T5\",\"value\":3.1},{\"label\":\"T6\",\"value\":3.0},{\"label\":\"T7\",\"value\":3.2},{\"label\":\"T8\",\"value\":3.1},{\"label\":\"T9\",\"value\":3.0},{\"label\":\"T10\",\"value\":3.3},{\"label\":\"T11\",\"value\":3.2},{\"label\":\"T12\",\"value\":3.5}]},{\"type\":\"Table\",\"columns\":[\"Chỉ tiêu\",\"Kết quả\"],\"rows\":[[\"Tổng lượng thu gom\",36.4],[\"Tháng cao nhất\",\"Tháng 12 · 3,5 tấn\"],[\"Tháng thấp nhất\",\"Tháng 2 · 2,6 tấn\"],[\"So với đầu năm\",\"+25%\"]]}]}"
+  ]
+}

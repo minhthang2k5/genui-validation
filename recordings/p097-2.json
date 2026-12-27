@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p097-2",
+  "promptId": "p097",
+  "sample": 2,
+  "userPrompt": "Quản lý tiền trọ của 4 người.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3137,
+    "outputTokens": 298,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:44:56.960Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Quản lý tiền trọ\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Theo dõi chi phí và phần đóng góp của 4 người trong tháng 12/2026.\"},{\"type\":\"Card\",\"title\":\"Tổng tiền trọ tháng này\",\"body\":\"8.000.000 ₫\",\"footer\":\"Mỗi người cần đóng 2.000.000 ₫\"},{\"type\":\"Table\",\"columns\":[\"Người thuê\",\"Tiền cần đóng\",\"Trạng thái\"],\"rows\":[[\"An\",\"2.000.000 ₫\",\"Đã đóng\"],[\"Bình\",\"2.000.000 ₫\",\"Đã đóng\"],[\"Chi\",\"2.000.000 ₫\",\"Chưa đóng\"],[\"Dũng\",\"2.000.000 ₫\",\"Chưa đóng\"]]},{\"type\":\"Alert\",\"level\":\"warning\",\"message\":\"Còn 4.000.000 ₫ chưa thu.\"},{\"type\":\"Button\",\"label\":\"Ghi nhận thanh toán\",\"variant\":\"primary\"},{\"type\":\"Form\",\"fields\":[{\"name\":\"tenant\",\"label\":\"Tên người thuê\",\"inputType\":\"select\",\"options\":[\"An\",\"Bình\",\"Chi\",\"Dũng\"]},{\"name\":\"amount\",\"label\":\"Số tiền (₫)\",\"inputType\":\"number\"},{\"name\":\"paidDate\",\"label\":\"Ngày thanh toán\",\"inputType\":\"date\"}],\"submitLabel\":\"Lưu thanh toán\"}]}"
+  ]
+}

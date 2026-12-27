@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p022-2",
+  "promptId": "p022",
+  "sample": 2,
+  "userPrompt": "Bảng so sánh ba gói dịch vụ internet về tốc độ, giá và thời hạn hợp đồng.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3148,
+    "outputTokens": 133,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:42:49.894Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"So sánh các gói dịch vụ internet\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Thông tin mẫu để bạn tham khảo; giá tính theo tháng.\",\"variant\":\"body\"},{\"type\":\"Table\",\"columns\":[\"Gói dịch vụ\",\"Tốc độ\",\"Giá/tháng\",\"Thời hạn hợp đồng\"],\"rows\":[[\"Cơ bản\",\"100 Mbps\",\"199.000 ₫\",\"12 tháng\"],[\"Gia đình\",\"300 Mbps\",\"299.000 ₫\",\"12 tháng\"],[\"Cao cấp\",\"1 Gbps\",\"499.000 ₫\",\"24 tháng\"]]}]}"
+  ]
+}

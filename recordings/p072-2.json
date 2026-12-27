@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p072-2",
+  "promptId": "p072",
+  "sample": 2,
+  "userPrompt": "Trang giỏ hàng có 4 sản phẩm và tổng tiền.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3137,
+    "outputTokens": 145,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:44:09.987Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Giỏ hàng\",\"variant\":\"heading\"},{\"type\":\"Table\",\"columns\":[\"Sản phẩm\",\"Đơn giá\",\"Số lượng\",\"Thành tiền\"],\"rows\":[[\"Tai nghe Bluetooth\",790000,1,790000],[\"Bàn phím cơ\",1250000,1,1250000],[\"Chuột không dây\",450000,2,900000],[\"Đế laptop\",320000,1,320000]]},{\"type\":\"Text\",\"text\":\"Tổng tiền: 3.260.000₫\",\"variant\":\"heading\"},{\"type\":\"Button\",\"label\":\"Tiến hành thanh toán\",\"variant\":\"primary\"}]}"
+  ]
+}

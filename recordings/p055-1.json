@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p055-1",
+  "promptId": "p055",
+  "sample": 1,
+  "userPrompt": "Màn hình kết quả bài thi trắc nghiệm 20 câu.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3140,
+    "outputTokens": 248,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:40:54.909Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Kết quả bài thi trắc nghiệm\",\"variant\":\"heading\"},{\"type\":\"Alert\",\"level\":\"success\",\"message\":\"Hoàn thành bài thi! Bạn đã trả lời đúng 16/20 câu.\"},{\"type\":\"Card\",\"title\":\"Điểm số\",\"body\":\"8/10\",\"footer\":\"Xếp loại: Khá • Thời gian làm bài: 18 phút 42 giây\"},{\"type\":\"Chart\",\"kind\":\"bar\",\"title\":\"Kết quả theo nhóm câu hỏi\",\"points\":[{\"label\":\"Câu 1–5\",\"value\":4},{\"label\":\"Câu 6–10\",\"value\":4},{\"label\":\"Câu 11–15\",\"value\":3},{\"label\":\"Câu 16–20\",\"value\":5}]},{\"type\":\"Table\",\"columns\":[\"Kết quả\",\"Số câu\",\"Tỷ lệ\"],\"rows\":[[\"Đúng\",16,\"80%\"],[\"Sai\",4,\"20%\"],[\"Tổng\",20,\"100%\"]]},{\"type\":\"Button\",\"label\":\"Xem lại đáp án\",\"variant\":\"primary\"},{\"type\":\"Button\",\"label\":\"Làm bài mới\",\"variant\":\"secondary\"}]}"
+  ]
+}

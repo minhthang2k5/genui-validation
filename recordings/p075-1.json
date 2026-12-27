@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p075-1",
+  "promptId": "p075",
+  "sample": 1,
+  "userPrompt": "Trang so sánh giá một chiếc điện thoại ở 4 cửa hàng.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3139,
+    "outputTokens": 177,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:41:25.955Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"So sánh giá điện thoại\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Mẫu: Samsung Galaxy S24 256GB · Cập nhật: 27/12/2026\",\"variant\":\"body\"},{\"type\":\"Table\",\"columns\":[\"Cửa hàng\",\"Giá bán\",\"Tình trạng\",\"Giao hàng\"],\"rows\":[[\"CellphoneS\",\"17.490.000₫\",\"Còn hàng\",\"Miễn phí\"],[\"Thế Giới Di Động\",\"17.990.000₫\",\"Còn hàng\",\"Miễn phí\"],[\"FPT Shop\",\"18.290.000₫\",\"Còn hàng\",\"1–2 ngày\"],[\"Hoàng Hà Mobile\",\"16.990.000₫\",\"Còn hàng\",\"39.000₫\"]]}]}"
+  ]
+}

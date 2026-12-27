@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p080-2",
+  "promptId": "p080",
+  "sample": 2,
+  "userPrompt": "Trang lịch sử mua hàng của một khách quen.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3134,
+    "outputTokens": 353,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:44:22.265Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Lịch sử mua hàng\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Khách quen · Nguyễn Minh Anh · Thành viên từ 2022\",\"variant\":\"body\"},{\"type\":\"Alert\",\"level\":\"success\",\"message\":\"Khách hàng thân thiết hạng Vàng · Đã tích lũy 2.450 điểm\"},{\"type\":\"Card\",\"title\":\"Tổng quan mua sắm\",\"body\":\"12 đơn hàng · Tổng chi tiêu 18.650.000 ₫ · Giá trị đơn trung bình 1.554.167 ₫\",\"footer\":\"Lần mua gần nhất: 20/12/2026\"},{\"type\":\"Button\",\"label\":\"Tạo đơn hàng mới\",\"variant\":\"primary\"},{\"type\":\"Table\",\"columns\":[\"Mã đơn\",\"Ngày mua\",\"Sản phẩm\",\"Tổng tiền\",\"Trạng thái\"],\"rows\":[[\"DH-261220\",\"20/12/2026\",\"Máy xay sinh tố Pro\",\"1.890.000 ₫\",\"Đã giao\"],[\"DH-261105\",\"05/11/2026\",\"Bộ nồi inox 5 món\",\"2.450.000 ₫\",\"Đã giao\"],[\"DH-260918\",\"18/09/2026\",\"Ấm siêu tốc 1,8L\",\"690.000 ₫\",\"Đã giao\"],[\"DH-260802\",\"02/08/2026\",\"Nồi chiên không dầu\",\"3.290.000 ₫\",\"Đã giao\"],[\"DH-260615\",\"15/06/2026\",\"Máy lọc không khí\",\"4.850.000 ₫\",\"Đã giao\"]]}]}"
+  ]
+}

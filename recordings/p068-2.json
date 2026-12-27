@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p068-2",
+  "promptId": "p068",
+  "sample": 2,
+  "userPrompt": "Lịch trình du lịch Huế 2 ngày.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3133,
+    "outputTokens": 386,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:44:02.907Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Lịch trình du lịch Huế 2 ngày\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Gợi ý tham quan, ăn uống và nghỉ ngơi trong hai ngày\",\"variant\":\"body\"},{\"type\":\"Card\",\"title\":\"Ngày 1 · Kinh thành và sông Hương\",\"body\":\"07:30 · Ăn sáng bún bò Huế. 08:30 · Tham quan Đại Nội và Ngọ Môn. 12:00 · Ăn trưa món Huế, nghỉ ngơi. 14:30 · Ghé chùa Thiên Mụ. 16:30 · Dạo bờ sông Hương, ngắm hoàng hôn. 19:00 · Ăn tối và thưởng thức ca Huế trên sông.\",\"footer\":\"Di chuyển trong thành phố bằng taxi hoặc xe máy.\"},{\"type\":\"Card\",\"title\":\"Ngày 2 · Lăng tẩm và làng nghề\",\"body\":\"07:30 · Ăn sáng bánh khoái hoặc bún bò. 08:30 · Tham quan lăng Khải Định. 10:30 · Ghé lăng Minh Mạng. 12:30 · Ăn trưa và nghỉ ngơi. 14:30 · Tham quan làng hương Thủy Xuân, chụp ảnh và tìm hiểu nghề truyền thống. 16:30 · Mua mè xửng, trà cung đình hoặc nón lá làm quà.\",\"footer\":\"Nên dành khoảng 3–4 giờ cho các điểm tham quan ngoài trung tâm.\"},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Đại Nội và các lăng tẩm có thể khá nắng; hãy mang nước, mũ và kiểm tra giờ mở cửa trước khi đi.\"}]}"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p020-3",
+  "promptId": "p020",
+  "sample": 3,
+  "userPrompt": "Làm form đăng ký tham gia giải chạy bộ, có chọn cự ly và cỡ áo.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3143,
+    "outputTokens": 179,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:45:37.264Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Đăng ký tham gia giải chạy bộ\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Điền thông tin và chọn cự ly, cỡ áo bạn mong muốn.\",\"variant\":\"body\"},{\"type\":\"Form\",\"fields\":[{\"name\":\"fullName\",\"label\":\"Họ và tên\",\"inputType\":\"text\"},{\"name\":\"email\",\"label\":\"Email\",\"inputType\":\"email\"},{\"name\":\"phone\",\"label\":\"Số điện thoại\",\"inputType\":\"text\"},{\"name\":\"distance\",\"label\":\"Cự ly\",\"inputType\":\"select\",\"options\":[\"5 km\",\"10 km\",\"21 km\",\"42 km\"]},{\"name\":\"shirtSize\",\"label\":\"Cỡ áo\",\"inputType\":\"select\",\"options\":[\"XS\",\"S\",\"M\",\"L\",\"XL\",\"XXL\"]}],\"submitLabel\":\"Gửi đăng ký\"}]}"
+  ]
+}

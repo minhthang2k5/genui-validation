@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p044-3",
+  "promptId": "p044",
+  "sample": 3,
+  "userPrompt": "Trang giới thiệu câu lạc bộ nhiếp ảnh của trường.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3137,
+    "outputTokens": 423,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:46:04.523Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"CLB Nhiếp ảnh Ánh Sáng\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Ghi lại khoảnh khắc, kể câu chuyện của bạn — cùng cộng đồng yêu nhiếp ảnh tại trường.\"},{\"type\":\"Button\",\"label\":\"Tham gia câu lạc bộ\",\"variant\":\"primary\"},{\"type\":\"Card\",\"title\":\"Về chúng mình\",\"body\":\"CLB Nhiếp ảnh Ánh Sáng là nơi học sinh cùng khám phá nhiếp ảnh, luyện kỹ năng và lưu giữ những câu chuyện đẹp trong đời sống học đường.\",\"footer\":\"Mọi trình độ đều được chào đón!\"},{\"type\":\"List\",\"items\":[\"Học cách sử dụng máy ảnh và bố cục cơ bản\",\"Thực hành chụp ảnh theo chủ đề mỗi tháng\",\"Tham gia photo walk và các dự án truyền thông của trường\",\"Chia sẻ tác phẩm, nhận góp ý từ bạn bè\"],\"ordered\":false},{\"type\":\"Table\",\"columns\":[\"Thông tin\",\"Chi tiết\"],\"rows\":[[\"Lịch sinh hoạt\",\"Thứ Sáu, 16:00–17:30\"],[\"Địa điểm\",\"Phòng CLB & khuôn viên trường\"],[\"Đối tượng\",\"Học sinh yêu thích nhiếp ảnh\"],[\"Phí tham gia\",\"Miễn phí\"] ]},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Buổi sinh hoạt trải nghiệm tiếp theo: Thứ Sáu tuần này. Hãy mang theo máy ảnh hoặc điện thoại của bạn!\"},{\"type\":\"Form\",\"fields\":[{\"name\":\"name\",\"label\":\"Họ và tên\",\"inputType\":\"text\"},{\"name\":\"class\",\"label\":\"Lớp\",\"inputType\":\"text\"},{\"name\":\"email\",\"label\":\"Email liên hệ\",\"inputType\":\"email\"},{\"name\":\"experience\",\"label\":\"Mức độ kinh nghiệm\",\"inputType\":\"select\",\"options\":[\"Mới bắt đầu\",\"Đã có kinh nghiệm\",\"Muốn tìm hiểu thêm\"]}],\"submitLabel\":\"Đăng ký tham gia\"}]}"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p092-2",
+  "promptId": "p092",
+  "sample": 2,
+  "userPrompt": "Cho tôi cái gì đó để quản lý thư viện nhỏ.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3134,
+    "outputTokens": 338,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:44:47.746Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Quản lý thư viện nhỏ\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Theo dõi sách, tình trạng mượn và thành viên của bạn.\",\"variant\":\"body\"},{\"type\":\"Button\",\"label\":\"Thêm sách mới\",\"variant\":\"primary\"},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Hiện có 128 cuốn sách, 12 cuốn đang được mượn và 3 cuốn cần trả hôm nay.\"},{\"type\":\"Card\",\"title\":\"Tổng quan\",\"body\":\"Sách: 128 cuốn\\nĐang cho mượn: 12 cuốn\\nThành viên: 34 người\",\"footer\":\"Cập nhật lần cuối: hôm nay\"},{\"type\":\"Table\",\"columns\":[\"Tên sách\",\"Tác giả\",\"Tình trạng\"],\"rows\":[[\"Dế Mèn phiêu lưu ký\",\"Tô Hoài\",\"Có sẵn\"],[\"Cho tôi xin một vé đi tuổi thơ\",\"Nguyễn Nhật Ánh\",\"Đang mượn\"],[\"Nhà giả kim\",\"Paulo Coelho\",\"Có sẵn\"]]},{\"type\":\"Form\",\"fields\":[{\"name\":\"book\",\"label\":\"Tên sách\",\"inputType\":\"text\"},{\"name\":\"borrower\",\"label\":\"Người mượn\",\"inputType\":\"text\"},{\"name\":\"due_date\",\"label\":\"Hạn trả\",\"inputType\":\"date\"}],\"submitLabel\":\"Ghi nhận mượn sách\"},{\"type\":\"List\",\"items\":[\"Nhắc người mượn trả sách đúng hạn\",\"Kiểm tra sách mới nhập\",\"Cập nhật thông tin thành viên\"],\"ordered\":false}]}"
+  ]
+}

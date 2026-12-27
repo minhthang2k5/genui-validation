@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p046-3",
+  "promptId": "p046",
+  "sample": 3,
+  "userPrompt": "Tạo trang chính sách đổi trả hàng dễ đọc.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3137,
+    "outputTokens": 503,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:46:12.436Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Chính sách đổi trả hàng\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Chúng tôi muốn bạn an tâm khi mua sắm. Vui lòng xem các điều kiện và hướng dẫn đổi trả dưới đây.\",\"variant\":\"body\"},{\"type\":\"Card\",\"title\":\"Thời hạn đổi trả\",\"body\":\"Bạn có thể yêu cầu đổi hoặc trả hàng trong vòng 30 ngày kể từ ngày nhận hàng. Sản phẩm cần còn nguyên vẹn, chưa qua sử dụng và có đầy đủ bao bì, phụ kiện.\",\"footer\":\"Giữ lại hóa đơn hoặc mã đơn hàng để được hỗ trợ nhanh hơn.\"},{\"type\":\"Text\",\"text\":\"Điều kiện áp dụng\",\"variant\":\"heading\"},{\"type\":\"List\",\"items\":[\"Sản phẩm còn nguyên trạng, không bị hư hỏng do sử dụng.\",\"Có đầy đủ nhãn mác, phụ kiện và quà tặng kèm theo (nếu có).\",\"Một số mặt hàng như sản phẩm cá nhân hóa hoặc hàng vệ sinh có thể không áp dụng đổi trả, trừ trường hợp lỗi từ nhà sản xuất.\"],\"ordered\":false},{\"type\":\"Text\",\"text\":\"Cách gửi yêu cầu\",\"variant\":\"heading\"},{\"type\":\"List\",\"items\":[\"Liên hệ bộ phận chăm sóc khách hàng và cung cấp mã đơn hàng.\",\"Nêu rõ lý do đổi trả; gửi hình ảnh nếu sản phẩm bị lỗi hoặc hư hỏng.\",\"Đóng gói sản phẩm cẩn thận và gửi theo hướng dẫn của nhân viên hỗ trợ.\",\"Theo dõi thông báo xác nhận sau khi chúng tôi nhận và kiểm tra hàng.\"],\"ordered\":true},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Phí vận chuyển đổi trả sẽ được miễn nếu sản phẩm bị lỗi hoặc giao sai. Với các lý do khác, khách hàng có thể cần thanh toán phí gửi hàng.\"},{\"type\":\"Text\",\"text\":\"Hoàn tiền\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Sau khi yêu cầu được chấp thuận, khoản hoàn tiền sẽ được xử lý về phương thức thanh toán ban đầu trong khoảng 5–10 ngày làm việc. Thời gian thực tế có thể thay đổi tùy ngân hàng hoặc đơn vị thanh toán.\",\"variant\":\"body\"},{\"type\":\"Alert\",\"level\":\"success\",\"message\":\"Cần hỗ trợ? Hãy liên hệ đội ngũ chăm sóc khách hàng, chúng tôi sẵn sàng giúp bạn.\"}]}"
+  ]
+}

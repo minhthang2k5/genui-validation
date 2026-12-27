@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p094-3",
+  "promptId": "p094",
+  "sample": 3,
+  "userPrompt": "Giúp tôi chọn chuyến bay đi Hà Nội.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3133,
+    "outputTokens": 216,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:47:35.887Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Tìm chuyến bay đi Hà Nội\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Nhập thông tin để xem các chuyến bay phù hợp.\"},{\"type\":\"Form\",\"fields\":[{\"name\":\"departure\",\"label\":\"Điểm khởi hành\",\"inputType\":\"select\",\"options\":[\"TP. Hồ Chí Minh (SGN)\",\"Đà Nẵng (DAD)\",\"Cần Thơ (VCA)\"]},{\"name\":\"date\",\"label\":\"Ngày đi\",\"inputType\":\"date\"},{\"name\":\"passengers\",\"label\":\"Số hành khách\",\"inputType\":\"number\"}],\"submitLabel\":\"Tìm chuyến bay\"},{\"type\":\"Card\",\"title\":\"Gợi ý phổ biến: TP. Hồ Chí Minh → Hà Nội\",\"body\":\"Bay thẳng · Thời gian khoảng 2 giờ 10 phút · Giá tham khảo từ 1.200.000 ₫/chiều\",\"footer\":\"Giá và giờ bay có thể thay đổi theo ngày.\"}]}"
+  ]
+}

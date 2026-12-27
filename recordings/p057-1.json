@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p057-1",
+  "promptId": "p057",
+  "sample": 1,
+  "userPrompt": "Màn hình xác nhận hủy vé máy bay.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3135,
+    "outputTokens": 263,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:40:55.284Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Xác nhận hủy vé máy bay\",\"variant\":\"heading\"},{\"type\":\"Alert\",\"level\":\"warning\",\"message\":\"Bạn sắp hủy vé. Thao tác này có thể không hoàn tác được và phí hoàn/hủy sẽ áp dụng theo điều kiện vé.\"},{\"type\":\"Card\",\"title\":\"Thông tin chuyến bay\",\"body\":\"Hành khách: Nguyễn Minh Anh\\nMã đặt chỗ: VN8K2Q\\nTP. Hồ Chí Minh (SGN) → Hà Nội (HAN)\\nKhởi hành: 15/01/2027, 08:30\",\"footer\":\"Vui lòng kiểm tra kỹ thông tin trước khi xác nhận.\"},{\"type\":\"Card\",\"title\":\"Ước tính hoàn tiền\",\"body\":\"Giá vé: 2.400.000 ₫\\nPhí hủy dự kiến: 500.000 ₫\\nSố tiền hoàn dự kiến: 1.900.000 ₫\",\"footer\":\"Số tiền thực tế có thể thay đổi theo điều kiện của hãng bay.\"},{\"type\":\"Button\",\"label\":\"Giữ vé\",\"variant\":\"secondary\"},{\"type\":\"Button\",\"label\":\"Xác nhận hủy vé\",\"variant\":\"primary\"}]}"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p095-1",
+  "promptId": "p095",
+  "sample": 1,
+  "userPrompt": "Theo dõi cây cảnh trong nhà.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3132,
+    "outputTokens": 392,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:42:04.904Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Theo dõi cây cảnh trong nhà\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Quản lý lịch tưới, ánh sáng và tình trạng sức khỏe của các chậu cây.\",\"variant\":\"body\"},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Hôm nay có 2 cây cần được tưới nước.\"},{\"type\":\"Card\",\"title\":\"Tổng quan\",\"body\":\"8 chậu cây đang được theo dõi · 2 cây cần tưới hôm nay · 1 cây cần kiểm tra ánh sáng\"},{\"type\":\"Table\",\"columns\":[\"Tên cây\",\"Vị trí\",\"Lần tưới gần nhất\",\"Trạng thái\"],\"rows\":[[\"Trầu bà\",\"Phòng khách\",\"25/12/2026\",\"Khỏe mạnh\"],[\"Lưỡi hổ\",\"Phòng ngủ\",\"20/12/2026\",\"Đất còn ẩm\"],[\"Lan ý\",\"Bàn làm việc\",\"23/12/2026\",\"Cần tưới hôm nay\"],[\"Sen đá\",\"Bệ cửa sổ\",\"18/12/2026\",\"Cần thêm ánh sáng\"]]},{\"type\":\"Form\",\"fields\":[{\"name\":\"plantName\",\"label\":\"Tên cây\",\"inputType\":\"text\"},{\"name\":\"location\",\"label\":\"Vị trí đặt cây\",\"inputType\":\"text\"},{\"name\":\"lastWatered\",\"label\":\"Ngày tưới gần nhất\",\"inputType\":\"date\"},{\"name\":\"wateringFrequency\",\"label\":\"Chu kỳ tưới (ngày)\",\"inputType\":\"number\"}],\"submitLabel\":\"Thêm cây\"},{\"type\":\"Button\",\"label\":\"Đánh dấu đã tưới\",\"variant\":\"primary\"},{\"type\":\"List\",\"items\":[\"Kiểm tra độ ẩm đất trước khi tưới\",\"Xoay chậu định kỳ để cây nhận sáng đều\",\"Ghi chú dấu hiệu vàng lá hoặc sâu bệnh\"],\"ordered\":false}]}"
+  ]
+}

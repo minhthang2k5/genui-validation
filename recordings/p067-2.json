@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p067-2",
+  "promptId": "p067",
+  "sample": 2,
+  "userPrompt": "Danh sách việc cần làm trước khi chuyển nhà.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3134,
+    "outputTokens": 234,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:44:01.613Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Việc cần làm trước khi chuyển nhà\",\"variant\":\"heading\"},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Đánh dấu từng việc khi hoàn thành và bắt đầu chuẩn bị sớm để ngày chuyển nhà nhẹ nhàng hơn.\"},{\"type\":\"List\",\"ordered\":true,\"items\":[\"Lên lịch chuyển nhà và đặt dịch vụ vận chuyển\",\"Thanh lọc đồ đạc: giữ lại, quyên góp hoặc bỏ đi\",\"Chuẩn bị thùng, băng keo và vật liệu đóng gói\",\"Đóng gói đồ ít dùng trước, ghi nhãn từng thùng\",\"Thông báo địa chỉ mới cho ngân hàng, cơ quan và các dịch vụ\",\"Chuyển hoặc đăng ký điện, nước, internet tại nhà mới\",\"Sắp xếp hồ sơ, giấy tờ và vật dụng có giá trị riêng\",\"Dọn dẹp nhà cũ và kiểm tra lại các phòng trước khi bàn giao\",\"Chuẩn bị túi đồ thiết yếu cho ngày đầu ở nhà mới\"]},{\"type\":\"Button\",\"label\":\"Thêm việc cần làm\",\"variant\":\"primary\"}]}"
+  ]
+}

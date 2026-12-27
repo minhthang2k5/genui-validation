@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p047-2",
+  "promptId": "p047",
+  "sample": 2,
+  "userPrompt": "Làm trang giới thiệu bản thân của một lập trình viên mới ra trường.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3140,
+    "outputTokens": 446,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:43:27.864Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Xin chào, mình là Minh Anh\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Lập trình viên mới ra trường, yêu thích xây dựng sản phẩm web hữu ích và dễ sử dụng.\",\"variant\":\"body\"},{\"type\":\"Card\",\"title\":\"Giới thiệu\",\"body\":\"Mình vừa tốt nghiệp ngành Công nghệ thông tin. Mình thích học công nghệ mới, làm việc nhóm và biến ý tưởng thành những sản phẩm thực tế.\",\"footer\":\"Đang tìm kiếm cơ hội phát triển sự nghiệp\"},{\"type\":\"Text\",\"text\":\"Kỹ năng\",\"variant\":\"heading\"},{\"type\":\"List\",\"items\":[\"JavaScript, TypeScript và Python\",\"React và Node.js\",\"HTML, CSS và thiết kế giao diện responsive\",\"Git, REST API và cơ sở dữ liệu SQL\"],\"ordered\":false},{\"type\":\"Text\",\"text\":\"Dự án tiêu biểu\",\"variant\":\"heading\"},{\"type\":\"Card\",\"title\":\"Ứng dụng quản lý công việc\",\"body\":\"Ứng dụng web giúp người dùng tạo, phân loại và theo dõi tiến độ công việc. Xây dựng với React, Node.js và PostgreSQL.\",\"footer\":\"Dự án cá nhân\"},{\"type\":\"Card\",\"title\":\"Website bán hàng mẫu\",\"body\":\"Giao diện cửa hàng trực tuyến có trang sản phẩm, giỏ hàng và quy trình đặt hàng cơ bản.\",\"footer\":\"Dự án nhóm khi còn học\"},{\"type\":\"Text\",\"text\":\"Học vấn\",\"variant\":\"heading\"},{\"type\":\"Table\",\"columns\":[\"Thời gian\",\"Thông tin\"],\"rows\":[[\"2022–2026\",\"Cử nhân Công nghệ thông tin\"],[\"2025\",\"Thực tập phát triển web\"] ]},{\"type\":\"Text\",\"text\":\"Liên hệ\",\"variant\":\"heading\"},{\"type\":\"Form\",\"fields\":[{\"name\":\"name\",\"label\":\"Họ và tên\",\"inputType\":\"text\"},{\"name\":\"email\",\"label\":\"Email\",\"inputType\":\"email\"},{\"name\":\"message\",\"label\":\"Lời nhắn\",\"inputType\":\"text\"}],\"submitLabel\":\"Gửi lời nhắn\"},{\"type\":\"Button\",\"label\":\"Xem hồ sơ GitHub\",\"variant\":\"secondary\"}]}"
+  ]
+}

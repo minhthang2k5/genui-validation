@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p086-2",
+  "promptId": "p086",
+  "sample": 2,
+  "userPrompt": "Báo cáo chuyên cần của lớp trong tháng.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3133,
+    "outputTokens": 303,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:44:36.140Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Báo cáo chuyên cần tháng 12/2026\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Lớp 10A1 · Sĩ số 35 học sinh · Dữ liệu mẫu\",\"variant\":\"body\"},{\"type\":\"Card\",\"title\":\"Tỷ lệ chuyên cần\",\"body\":\"96,4% — 1.078 / 1.120 lượt học sinh có mặt trong tháng.\",\"footer\":\"Tăng 1,2 điểm phần trăm so với tháng trước\"},{\"type\":\"Chart\",\"kind\":\"bar\",\"title\":\"Tỷ lệ đi học theo tuần\",\"points\":[{\"label\":\"Tuần 1\",\"value\":95},{\"label\":\"Tuần 2\",\"value\":97},{\"label\":\"Tuần 3\",\"value\":96},{\"label\":\"Tuần 4\",\"value\":98}]},{\"type\":\"Table\",\"columns\":[\"Học sinh\",\"Có mặt\",\"Nghỉ có phép\",\"Nghỉ không phép\"],\"rows\":[[\"Nguyễn Minh Anh\",20,0,0],[\"Trần Gia Bảo\",19,1,0],[\"Lê Hoàng Nam\",18,1,1],[\"Phạm Thu Hà\",20,0,0]]},{\"type\":\"Alert\",\"level\":\"warning\",\"message\":\"Có 3 lượt nghỉ không phép cần được xác nhận và theo dõi.\"},{\"type\":\"Button\",\"label\":\"Xuất báo cáo\",\"variant\":\"primary\"}]}"
+  ]
+}

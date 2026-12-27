@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p003-1",
+  "promptId": "p003",
+  "sample": 1,
+  "userPrompt": "Tạo bảng điều khiển cho quản lý kho, có hàng sắp hết và lượng nhập xuất trong tuần.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3145,
+    "outputTokens": 379,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:39:31.899Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Bảng điều khiển kho\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Tổng quan hàng hóa và hoạt động nhập xuất trong tuần này.\"},{\"type\":\"Alert\",\"level\":\"warning\",\"message\":\"Có 3 mặt hàng sắp hết hàng. Vui lòng kiểm tra và lên kế hoạch bổ sung.\"},{\"type\":\"Card\",\"title\":\"Tổng mặt hàng\",\"body\":\"1.248 mặt hàng\",\"footer\":\"Tăng 2,4% so với tuần trước\"},{\"type\":\"Card\",\"title\":\"Sắp hết hàng\",\"body\":\"3 mặt hàng cần bổ sung\",\"footer\":\"Tồn kho dưới mức tối thiểu\"},{\"type\":\"Chart\",\"kind\":\"bar\",\"title\":\"Lượng nhập xuất trong tuần\",\"points\":[{\"label\":\"T2 nhập\",\"value\":120},{\"label\":\"T2 xuất\",\"value\":85},{\"label\":\"T3 nhập\",\"value\":98},{\"label\":\"T3 xuất\",\"value\":110},{\"label\":\"T4 nhập\",\"value\":145},{\"label\":\"T4 xuất\",\"value\":92},{\"label\":\"T5 nhập\",\"value\":105},{\"label\":\"T5 xuất\",\"value\":130},{\"label\":\"T6 nhập\",\"value\":125},{\"label\":\"T6 xuất\",\"value\":118},{\"label\":\"T7 nhập\",\"value\":70},{\"label\":\"T7 xuất\",\"value\":64}]},{\"type\":\"Table\",\"columns\":[\"Mã hàng\",\"Tên mặt hàng\",\"Tồn kho\",\"Mức tối thiểu\",\"Trạng thái\"],\"rows\":[[\"SP-1024\",\"Giấy in A4\",\"8\",\"20\",\"Sắp hết\"],[\"SP-2081\",\"Mực in đen\",\"4\",\"10\",\"Sắp hết\"],[\"SP-3150\",\"Băng keo đóng gói\",\"12\",\"15\",\"Sắp hết\"]]}]}"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p093-1",
+  "promptId": "p093",
+  "sample": 1,
+  "userPrompt": "Trang cho tiệm bánh.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3132,
+    "outputTokens": 386,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:42:01.703Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Tiệm Bánh Mây\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Bánh tươi mỗi ngày, ngọt ngào cho mọi khoảnh khắc.\"},{\"type\":\"Button\",\"label\":\"Đặt bánh ngay\",\"variant\":\"primary\"},{\"type\":\"Alert\",\"level\":\"success\",\"message\":\"Miễn phí giao hàng cho đơn từ 300.000₫ trong hôm nay.\"},{\"type\":\"Text\",\"text\":\"Bánh được yêu thích\",\"variant\":\"heading\"},{\"type\":\"Card\",\"title\":\"Croissant bơ\",\"body\":\"Vỏ bánh giòn xốp, thơm lừng bơ Pháp.\",\"footer\":\"45.000₫\"},{\"type\":\"Card\",\"title\":\"Bánh kem dâu\",\"body\":\"Cốt bánh mềm mịn, kem tươi và dâu mọng.\",\"footer\":\"320.000₫\"},{\"type\":\"Card\",\"title\":\"Tiramisu\",\"body\":\"Vị cà phê đậm đà cùng lớp mascarpone béo nhẹ.\",\"footer\":\"75.000₫\"},{\"type\":\"Text\",\"text\":\"Đặt bánh\",\"variant\":\"heading\"},{\"type\":\"Form\",\"fields\":[{\"name\":\"customerName\",\"label\":\"Họ và tên\",\"inputType\":\"text\"},{\"name\":\"phone\",\"label\":\"Số điện thoại\",\"inputType\":\"text\"},{\"name\":\"product\",\"label\":\"Loại bánh\",\"inputType\":\"select\",\"options\":[\"Croissant bơ\",\"Bánh kem dâu\",\"Tiramisu\"]},{\"name\":\"quantity\",\"label\":\"Số lượng\",\"inputType\":\"number\"},{\"name\":\"deliveryDate\",\"label\":\"Ngày nhận bánh\",\"inputType\":\"date\"}],\"submitLabel\":\"Gửi đơn đặt bánh\"},{\"type\":\"Text\",\"text\":\"Giờ mở cửa: 7:00–21:00 hằng ngày · Hotline: 0901 234 567\"}]}"
+  ]
+}

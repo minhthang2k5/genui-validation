@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p061-2",
+  "promptId": "p061",
+  "sample": 2,
+  "userPrompt": "Lập kế hoạch học tiếng Anh trong 4 tuần.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3136,
+    "outputTokens": 451,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:43:50.339Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Kế hoạch học tiếng Anh trong 4 tuần\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Mục tiêu: học 45–60 phút mỗi ngày, cân bằng nghe, nói, đọc, viết và ôn tập.\",\"variant\":\"body\"},{\"type\":\"Table\",\"columns\":[\"Tuần\",\"Trọng tâm\",\"Kế hoạch mỗi ngày\",\"Mục tiêu cuối tuần\"],\"rows\":[[\"1\",\"Từ vựng và nền tảng\",\"Ôn 10 từ mới; học một điểm ngữ pháp; nghe 10 phút; viết 5 câu.\",\"Giới thiệu bản thân và kể về thói quen hằng ngày.\"],[\"2\",\"Nghe và phát âm\",\"Nghe đoạn ngắn 15 phút; nhại lại câu; luyện hội thoại; ôn từ cũ.\",\"Hiểu ý chính của hội thoại quen thuộc và nói 2 phút.\"],[\"3\",\"Đọc và viết\",\"Đọc bài ngắn; ghi từ mới; viết đoạn 80–100 từ; sửa lỗi.\",\"Viết đoạn văn về một chủ đề quen thuộc.\"],[\"4\",\"Giao tiếp và tổng ôn\",\"Luyện nói theo tình huống; nghe không phụ đề; ôn ngữ pháp và từ vựng.\",\"Trò chuyện 5 phút và tự đánh giá tiến bộ.\"]]},{\"type\":\"List\",\"items\":[\"Thứ Hai–Thứ Sáu: học nội dung mới và luyện kỹ năng theo trọng tâm tuần.\",\"Thứ Bảy: ôn từ vựng, làm bài kiểm tra ngắn và luyện nói.\",\"Chủ Nhật: nghỉ hoặc xem/nghe nội dung tiếng Anh nhẹ nhàng.\",\"Mỗi ngày ghi lại 3 điều đã học và 1 điểm cần cải thiện.\"],\"ordered\":false},{\"type\":\"Card\",\"title\":\"Lịch học gợi ý mỗi ngày\",\"body\":\"10 phút ôn từ vựng · 15 phút nghe hoặc đọc · 15 phút nói hoặc viết · 10 phút ngữ pháp và tổng kết.\",\"footer\":\"Điều chỉnh thời lượng theo lịch cá nhân; quan trọng nhất là duy trì đều đặn.\"}]}"
+  ]
+}

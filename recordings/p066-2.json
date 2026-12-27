@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p066-2",
+  "promptId": "p066",
+  "sample": 2,
+  "userPrompt": "Lập kế hoạch tiết kiệm 50 triệu trong một năm.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3140,
+    "outputTokens": 450,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:43:58.895Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Kế hoạch tiết kiệm 50 triệu trong 12 tháng\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Mục tiêu: dành ra khoảng 4,17 triệu đồng mỗi tháng. Số liệu dưới đây là mẫu, chưa tính lãi suất.\",\"variant\":\"body\"},{\"type\":\"Card\",\"title\":\"Mục tiêu hàng tháng\",\"body\":\"Tiết kiệm 4.170.000 đồng mỗi tháng để đạt 50.040.000 đồng sau 12 tháng.\",\"footer\":\"Nếu thu nhập không đều, ưu tiên đủ tổng mục tiêu theo quý.\"},{\"type\":\"Table\",\"columns\":[\"Tháng\",\"Tiết kiệm tháng này\",\"Tổng đã tiết kiệm\"],\"rows\":[[\"1\",4170000,4170000],[\"2\",4170000,8340000],[\"3\",4170000,12510000],[\"4\",4170000,16680000],[\"5\",4170000,20850000],[\"6\",4170000,25020000],[\"7\",4170000,29190000],[\"8\",4170000,33360000],[\"9\",4170000,37530000],[\"10\",4170000,41700000],[\"11\",4170000,45870000],[\"12\",4170000,50040000]]},{\"type\":\"List\",\"ordered\":true,\"items\":[\"Ngay khi nhận thu nhập, chuyển 4,17 triệu vào tài khoản tiết kiệm riêng.\",\"Theo dõi chi tiêu trong tháng; cắt giảm một khoản linh hoạt như ăn ngoài, mua sắm hoặc đăng ký ít dùng.\",\"Cuối mỗi tháng, đối chiếu số dư với mốc tích lũy và bù phần thiếu trong tháng kế tiếp.\",\"Để tiền ở nơi an toàn, dễ theo dõi; tránh rút ra cho chi tiêu thường ngày.\"]},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Nếu 4,17 triệu mỗi tháng vượt khả năng, hãy giảm chi phí, tìm thêm thu nhập hoặc kéo dài thời hạn—đừng vay để đạt mục tiêu tiết kiệm.\"}]}"
+  ]
+}

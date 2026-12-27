@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p040-1",
+  "promptId": "p040",
+  "sample": 1,
+  "userPrompt": "Vẽ biểu đồ lượng mưa theo tháng, đánh dấu tháng mưa nhiều nhất bằng một ghi chú.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3146,
+    "outputTokens": 170,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:40:27.711Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Chart\",\"kind\":\"bar\",\"title\":\"Lượng mưa theo tháng (mm)\",\"points\":[{\"label\":\"T1\",\"value\":20},{\"label\":\"T2\",\"value\":25},{\"label\":\"T3\",\"value\":40},{\"label\":\"T4\",\"value\":65},{\"label\":\"T5\",\"value\":120},{\"label\":\"T6\",\"value\":180},{\"label\":\"T7\",\"value\":220},{\"label\":\"T8\",\"value\":260},{\"label\":\"T9\",\"value\":310},{\"label\":\"T10\",\"value\":280},{\"label\":\"T11\",\"value\":150},{\"label\":\"T12\",\"value\":50}]},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Ghi chú: Tháng 9 mưa nhiều nhất, với 310 mm.\"}]}"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p085-3",
+  "promptId": "p085",
+  "sample": 3,
+  "userPrompt": "Báo cáo chất lượng không khí tuần này ở TP.HCM.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3139,
+    "outputTokens": 382,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:47:22.020Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Báo cáo chất lượng không khí TP.HCM — tuần này\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Số liệu dưới đây là mẫu minh họa, không phải dữ liệu quan trắc thời gian thực.\",\"variant\":\"body\"},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"AQI trung bình tuần: 78 — mức trung bình. Người nhạy cảm nên hạn chế hoạt động gắng sức ngoài trời vào những ngày AQI cao.\"},{\"type\":\"Chart\",\"kind\":\"line\",\"title\":\"AQI theo ngày (mẫu)\",\"points\":[{\"label\":\"T2\",\"value\":68},{\"label\":\"T3\",\"value\":74},{\"label\":\"T4\",\"value\":82},{\"label\":\"T5\",\"value\":91},{\"label\":\"T6\",\"value\":86},{\"label\":\"T7\",\"value\":72},{\"label\":\"CN\",\"value\":73}]},{\"type\":\"Table\",\"columns\":[\"Ngày\",\"AQI mẫu\",\"Đánh giá\"],\"rows\":[[\"Thứ Hai\",68,\"Trung bình\"],[\"Thứ Ba\",74,\"Trung bình\"],[\"Thứ Tư\",82,\"Trung bình\"],[\"Thứ Năm\",91,\"Trung bình\"],[\"Thứ Sáu\",86,\"Trung bình\"],[\"Thứ Bảy\",72,\"Trung bình\"],[\"Chủ Nhật\",73,\"Trung bình\"]]},{\"type\":\"Card\",\"title\":\"Khuyến nghị\",\"body\":\"Theo dõi AQI trước khi ra ngoài; ưu tiên hoạt động trong nhà khi chỉ số tăng. Người mắc bệnh hô hấp, trẻ nhỏ và người cao tuổi nên giảm thời gian vận động mạnh ngoài trời.\",\"footer\":\"Để có số liệu thực tế, hãy tham khảo cơ quan quan trắc hoặc ứng dụng AQI đáng tin cậy.\"}]}"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p043-3",
+  "promptId": "p043",
+  "sample": 3,
+  "userPrompt": "Tạo trang câu hỏi thường gặp cho cửa hàng bán giày online.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3141,
+    "outputTokens": 514,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:46:04.472Z",
+  "finishReason": null,
+  "chunks": [
+    "{ \"components\": [ { \"type\": \"Text\", \"text\": \"Câu hỏi thường gặp\", \"variant\": \"heading\" }, { \"type\": \"Text\", \"text\": \"Thông tin hữu ích về đặt hàng, giao hàng, đổi trả và thanh toán tại cửa hàng giày của chúng tôi.\" }, { \"type\": \"Card\", \"title\": \"Làm thế nào để đặt hàng?\", \"body\": \"Chọn mẫu giày, màu sắc và kích cỡ bạn muốn, sau đó nhấn “Thêm vào giỏ hàng” và làm theo hướng dẫn thanh toán.\" }, { \"type\": \"Card\", \"title\": \"Tôi có thể kiểm tra tình trạng đơn hàng ở đâu?\", \"body\": \"Sau khi đơn hàng được xác nhận, bạn sẽ nhận được mã theo dõi qua email hoặc tin nhắn. Dùng mã này để kiểm tra hành trình giao hàng.\" }, { \"type\": \"Card\", \"title\": \"Thời gian giao hàng là bao lâu?\", \"body\": \"Đơn hàng thường được giao trong 2–5 ngày làm việc, tùy khu vực. Thời gian dự kiến sẽ hiển thị khi bạn thanh toán.\" }, { \"type\": \"Card\", \"title\": \"Cửa hàng có hỗ trợ đổi size không?\", \"body\": \"Có. Bạn có thể yêu cầu đổi size trong vòng 7 ngày kể từ khi nhận hàng, với điều kiện sản phẩm chưa qua sử dụng và còn nguyên hộp, tem.\" }, { \"type\": \"Card\", \"title\": \"Tôi có thể trả hàng và hoàn tiền không?\", \"body\": \"Nếu sản phẩm bị lỗi hoặc không đúng mô tả, vui lòng liên hệ chúng tôi trong vòng 7 ngày để được hướng dẫn trả hàng và hoàn tiền.\" }, { \"type\": \"Card\", \"title\": \"Có những phương thức thanh toán nào?\", \"body\": \"Bạn có thể thanh toán khi nhận hàng, qua thẻ ngân hàng hoặc ví điện tử được hỗ trợ tại bước thanh toán.\" }, { \"type\": \"Card\", \"title\": \"Làm sao để chọn đúng kích cỡ giày?\", \"body\": \"Hãy tham khảo bảng size trên trang sản phẩm và đo chiều dài bàn chân. Nếu còn phân vân, liên hệ đội ngũ hỗ trợ để được tư vấn.\" }, { \"type\": \"Button\", \"label\": \"Liên hệ hỗ trợ\", \"variant\": \"primary\" } ] }"
+  ]
+}

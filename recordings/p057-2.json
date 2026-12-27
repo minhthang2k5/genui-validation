@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p057-2",
+  "promptId": "p057",
+  "sample": 2,
+  "userPrompt": "Màn hình xác nhận hủy vé máy bay.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3133,
+    "outputTokens": 205,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:43:45.425Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Xác nhận hủy vé\",\"variant\":\"heading\"},{\"type\":\"Alert\",\"level\":\"warning\",\"message\":\"Bạn có chắc chắn muốn hủy vé máy bay? Thao tác này có thể không hoàn tác được.\"},{\"type\":\"Card\",\"title\":\"Thông tin chuyến bay\",\"body\":\"Mã đặt chỗ: VN8K2P\\nChuyến bay: TP. Hồ Chí Minh → Hà Nội\\nNgày khởi hành: 15/01/2027\\nHành khách: Nguyễn Minh Anh\",\"footer\":\"Phí hủy dự kiến: 500.000₫ · Hoàn tiền dự kiến: 1.200.000₫\"},{\"type\":\"Text\",\"text\":\"Vui lòng kiểm tra chính sách hoàn vé trước khi xác nhận hủy.\"},{\"type\":\"Button\",\"label\":\"Giữ vé\",\"variant\":\"secondary\"},{\"type\":\"Button\",\"label\":\"Xác nhận hủy vé\",\"variant\":\"primary\"}]}"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p060-2",
+  "promptId": "p060",
+  "sample": 2,
+  "userPrompt": "Màn hình chào mừng sau khi đăng ký thành công, gợi ý bước tiếp theo.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3143,
+    "outputTokens": 205,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:43:47.038Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Đăng ký thành công!\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Chào mừng bạn đến với tài khoản mới. Hãy hoàn tất vài bước đơn giản để bắt đầu.\"},{\"type\":\"Alert\",\"level\":\"success\",\"message\":\"Tài khoản của bạn đã sẵn sàng.\"},{\"type\":\"Card\",\"title\":\"Hoàn thiện hồ sơ\",\"body\":\"Thêm ảnh đại diện và thông tin cá nhân để cá nhân hóa trải nghiệm.\",\"footer\":\"Khoảng 2 phút\"},{\"type\":\"Card\",\"title\":\"Khám phá tính năng\",\"body\":\"Tìm hiểu các công cụ hữu ích và cách sử dụng chúng hiệu quả.\"},{\"type\":\"Card\",\"title\":\"Thiết lập tùy chọn\",\"body\":\"Chọn sở thích và thông báo bạn muốn nhận.\"},{\"type\":\"Button\",\"label\":\"Bắt đầu thiết lập\",\"variant\":\"primary\"},{\"type\":\"Button\",\"label\":\"Để sau\",\"variant\":\"secondary\"}]}"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p041-1",
+  "promptId": "p041",
+  "sample": 1,
+  "userPrompt": "Tạo trang giới thiệu một quán ăn gia đình ở Hội An.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3137,
+    "outputTokens": 295,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:40:27.873Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Bếp Nhà Hội An\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Món ngon quê nhà, ấm áp như bữa cơm gia đình\",\"variant\":\"body\"},{\"type\":\"Alert\",\"level\":\"success\",\"message\":\"Chào mừng bạn đến với quán ăn gia đình giữa lòng phố Hội!\"},{\"type\":\"Card\",\"title\":\"Hương vị Hội An thân thuộc\",\"body\":\"Thưởng thức cao lầu, cơm gà Hội An và những món nhà nấu từ nguyên liệu tươi ngon địa phương. Không gian mộc mạc, thân thiện, thích hợp cho gia đình và bạn bè.\",\"footer\":\"Địa chỉ: 12 Nguyễn Thái Học, Hội An\"},{\"type\":\"List\",\"items\":[\"Cao lầu — 55.000đ\",\"Cơm gà Hội An — 60.000đ\",\"Mì Quảng — 50.000đ\",\"Bánh xèo — 45.000đ\"],\"ordered\":false},{\"type\":\"Text\",\"text\":\"Ghé thăm quán\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Mở cửa hằng ngày: 10:00–21:00. Đặt bàn để gia đình bạn có một chỗ ngồi thật ấm cúng.\",\"variant\":\"body\"},{\"type\":\"Button\",\"label\":\"Đặt bàn ngay\",\"variant\":\"primary\"}]}"
+  ]
+}

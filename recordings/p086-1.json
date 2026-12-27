@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p086-1",
+  "promptId": "p086",
+  "sample": 1,
+  "userPrompt": "Báo cáo chuyên cần của lớp trong tháng.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3133,
+    "outputTokens": 439,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:41:46.570Z",
+  "finishReason": null,
+  "chunks": [
+    "{ \"components\": [ { \"type\": \"Text\", \"text\": \"Báo cáo chuyên cần tháng 12/2026\", \"variant\": \"heading\" }, { \"type\": \"Text\", \"text\": \"Lớp 10A1 · Tổng hợp tình hình điểm danh trong tháng\", \"variant\": \"body\" }, { \"type\": \"Alert\", \"level\": \"info\", \"message\": \"Số liệu minh họa — cập nhật theo sổ điểm danh của lớp.\" }, { \"type\": \"Table\", \"columns\": [\"Học sinh\", \"Có mặt\", \"Vắng có phép\", \"Vắng không phép\", \"Tỷ lệ chuyên cần\"], \"rows\": [[\"Nguyễn Minh Anh\", 20, 1, 0, \"95,2%\"], [\"Trần Gia Bảo\", 19, 1, 1, \"90,5%\"], [\"Lê Phương Chi\", 21, 0, 0, \"100%\"], [\"Phạm Đức Long\", 18, 2, 1, \"85,7%\"], [\"Vũ Khánh Linh\", 20, 0, 1, \"95,2%\"]] }, { \"type\": \"Chart\", \"kind\": \"bar\", \"title\": \"Số buổi có mặt theo tuần\", \"points\": [{ \"label\": \"Tuần 1\", \"value\": 5 }, { \"label\": \"Tuần 2\", \"value\": 5 }, { \"label\": \"Tuần 3\", \"value\": 4 }, { \"label\": \"Tuần 4\", \"value\": 5 }] }, { \"type\": \"Card\", \"title\": \"Tổng quan lớp\", \"body\": \"Sĩ số: 35 học sinh · Số buổi học: 21 · Tỷ lệ chuyên cần trung bình: 94,3%\", \"footer\": \"Dữ liệu mẫu\" }, { \"type\": \"Button\", \"label\": \"Xuất báo cáo\", \"variant\": \"primary\" } ] }"
+  ]
+}

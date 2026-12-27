@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p053-1",
+  "promptId": "p053",
+  "sample": 1,
+  "userPrompt": "Màn hình theo dõi đơn hàng đang giao.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3135,
+    "outputTokens": 210,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:40:50.922Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Theo dõi đơn hàng\",\"variant\":\"heading\"},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Đơn hàng đang trên đường giao đến bạn.\"},{\"type\":\"Card\",\"title\":\"Đơn hàng #DH-2048\",\"body\":\"Trạng thái: Đang giao\\nDự kiến giao: 15:30 hôm nay\\nĐịa chỉ: 25 Nguyễn Huệ, Quận 1, TP. Hồ Chí Minh\",\"footer\":\"Shipper: Nguyễn Minh • 0901 234 567\"},{\"type\":\"List\",\"items\":[\"Đã xác nhận đơn hàng — 09:10\",\"Đơn hàng đã được chuẩn bị — 10:25\",\"Shipper đã nhận đơn — 11:05\",\"Đang giao đến địa chỉ của bạn\"],\"ordered\":true},{\"type\":\"Button\",\"label\":\"Liên hệ shipper\",\"variant\":\"primary\"},{\"type\":\"Button\",\"label\":\"Xem chi tiết đơn hàng\",\"variant\":\"secondary\"}]}"
+  ]
+}

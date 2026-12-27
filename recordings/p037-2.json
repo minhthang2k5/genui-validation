@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p037-2",
+  "promptId": "p037",
+  "sample": 2,
+  "userPrompt": "Vẽ biểu đồ giá vàng 10 ngày gần đây.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3134,
+    "outputTokens": 209,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:43:10.716Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Giá vàng 10 ngày gần đây\",\"variant\":\"heading\"},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Số liệu dưới đây là dữ liệu mẫu minh họa, không phải giá vàng cập nhật theo thời gian thực.\"},{\"type\":\"Chart\",\"kind\":\"line\",\"title\":\"Giá vàng mẫu (triệu đồng/lượng)\",\"points\":[{\"label\":\"18/12\",\"value\":151.2},{\"label\":\"19/12\",\"value\":151.8},{\"label\":\"20/12\",\"value\":150.9},{\"label\":\"21/12\",\"value\":152.1},{\"label\":\"22/12\",\"value\":153.4},{\"label\":\"23/12\",\"value\":152.7},{\"label\":\"24/12\",\"value\":154.2},{\"label\":\"25/12\",\"value\":153.6},{\"label\":\"26/12\",\"value\":155.1},{\"label\":\"27/12\",\"value\":154.8}]}]}"
+  ]
+}

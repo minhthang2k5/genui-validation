@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p008-2",
+  "promptId": "p008",
+  "sample": 2,
+  "userPrompt": "Làm trang theo dõi tiến độ dự án phần mềm gồm việc đã xong, đang làm và bị trễ.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3147,
+    "outputTokens": 477,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:42:29.223Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Theo dõi tiến độ dự án phần mềm\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Tổng quan công việc và các hạng mục cần chú ý trong tuần này.\",\"variant\":\"body\"},{\"type\":\"Alert\",\"level\":\"warning\",\"message\":\"Có 2 công việc đang bị trễ. Vui lòng kiểm tra và cập nhật kế hoạch.\"},{\"type\":\"Card\",\"title\":\"Đã hoàn thành\",\"body\":\"8 công việc đã xong\",\"footer\":\"40% tổng số công việc\"},{\"type\":\"Card\",\"title\":\"Đang thực hiện\",\"body\":\"9 công việc đang được xử lý\",\"footer\":\"45% tổng số công việc\"},{\"type\":\"Card\",\"title\":\"Bị trễ\",\"body\":\"2 công việc quá hạn\",\"footer\":\"10% tổng số công việc\"},{\"type\":\"Chart\",\"kind\":\"bar\",\"title\":\"Số công việc theo trạng thái\",\"points\":[{\"label\":\"Đã xong\",\"value\":8},{\"label\":\"Đang làm\",\"value\":9},{\"label\":\"Bị trễ\",\"value\":2}]},{\"type\":\"Table\",\"columns\":[\"Công việc\",\"Phụ trách\",\"Trạng thái\",\"Hạn hoàn thành\"],\"rows\":[[\"Thiết kế API đăng nhập\",\"Minh\",\"Đã xong\",\"20/12/2026\"],[\"Tích hợp thanh toán\",\"Lan\",\"Đang làm\",\"30/12/2026\"],[\"Kiểm thử hồi quy\",\"Huy\",\"Bị trễ\",\"24/12/2026\"],[\"Tối ưu tốc độ tải trang\",\"An\",\"Đang làm\",\"02/01/2027\"],[\"Viết tài liệu triển khai\",\"Vy\",\"Bị trễ\",\"25/12/2026\"]]},{\"type\":\"Text\",\"text\":\"Cập nhật công việc\",\"variant\":\"heading\"},{\"type\":\"Form\",\"fields\":[{\"name\":\"task\",\"label\":\"Tên công việc\",\"inputType\":\"text\"},{\"name\":\"owner\",\"label\":\"Người phụ trách\",\"inputType\":\"text\"},{\"name\":\"status\",\"label\":\"Trạng thái\",\"inputType\":\"select\",\"options\":[\"Đã xong\",\"Đang làm\",\"Bị trễ\"]},{\"name\":\"due_date\",\"label\":\"Hạn hoàn thành\",\"inputType\":\"date\"}],\"submitLabel\":\"Thêm công việc\"}]}"
+  ]
+}

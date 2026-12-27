@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p085-2",
+  "promptId": "p085",
+  "sample": 2,
+  "userPrompt": "Báo cáo chất lượng không khí tuần này ở TP.HCM.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3139,
+    "outputTokens": 529,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:44:35.172Z",
+  "finishReason": null,
+  "chunks": [
+    "{ \"components\": [ { \"type\": \"Text\", \"text\": \"Báo cáo chất lượng không khí TP.HCM — tuần này\", \"variant\": \"heading\" }, { \"type\": \"Alert\", \"level\": \"info\", \"message\": \"Số liệu dưới đây là mẫu minh họa, không phải dữ liệu quan trắc thời gian thực.\" }, { \"type\": \"Card\", \"title\": \"Tổng quan\", \"body\": \"AQI trung bình tuần: 78 — mức trung bình. Chất lượng không khí có thể ảnh hưởng nhẹ đến nhóm nhạy cảm.\", \"footer\": \"Đơn vị: AQI (chỉ số chất lượng không khí)\" }, { \"type\": \"Chart\", \"kind\": \"line\", \"title\": \"AQI theo ngày\", \"points\": [ { \"label\": \"T2\", \"value\": 72 }, { \"label\": \"T3\", \"value\": 81 }, { \"label\": \"T4\", \"value\": 68 }, { \"label\": \"T5\", \"value\": 76 }, { \"label\": \"T6\", \"value\": 89 }, { \"label\": \"T7\", \"value\": 83 }, { \"label\": \"CN\", \"value\": 77 } ] }, { \"type\": \"Table\", \"columns\": [ \"Ngày\", \"AQI\", \"Đánh giá\" ], \"rows\": [ [ \"Thứ 2\", 72, \"Trung bình\" ], [ \"Thứ 3\", 81, \"Trung bình\" ], [ \"Thứ 4\", 68, \"Trung bình\" ], [ \"Thứ 5\", 76, \"Trung bình\" ], [ \"Thứ 6\", 89, \"Trung bình\" ], [ \"Thứ 7\", 83, \"Trung bình\" ], [ \"Chủ nhật\", 77, \"Trung bình\" ] ] }, { \"type\": \"Text\", \"text\": \"Khuyến nghị\", \"variant\": \"heading\" }, { \"type\": \"List\", \"ordered\": false, \"items\": [ \"Người nhạy cảm nên hạn chế hoạt động gắng sức ngoài trời khi AQI tăng cao.\", \"Đóng cửa sổ gần đường đông xe vào giờ cao điểm; ưu tiên không gian thông thoáng trong nhà.\", \"Kiểm tra AQI tại trạm quan trắc chính thức trước khi lên kế hoạch hoạt động ngoài trời.\" ] } ] }"
+  ]
+}

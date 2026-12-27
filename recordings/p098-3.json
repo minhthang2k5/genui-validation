@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p098-3",
+  "promptId": "p098",
+  "sample": 3,
+  "userPrompt": "Trang cho sự kiện hội chợ của trường.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3132,
+    "outputTokens": 334,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:47:43.572Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Hội chợ mùa xuân 2026\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Ngày hội kết nối, khám phá và sẻ chia của thầy cô, học sinh và phụ huynh.\"},{\"type\":\"Card\",\"title\":\"Thời gian & địa điểm\",\"body\":\"8:00–16:00, Thứ Bảy, ngày 14/03/2026\\nSân trường THCS Hoa Sen\",\"footer\":\"Mở cửa miễn phí\"},{\"type\":\"Button\",\"label\":\"Đăng ký tham gia\",\"variant\":\"primary\"},{\"type\":\"Text\",\"text\":\"Có gì tại hội chợ?\",\"variant\":\"heading\"},{\"type\":\"List\",\"items\":[\"Gian hàng ẩm thực do các lớp thực hiện\",\"Trò chơi dân gian và khu vui chơi\",\"Góc thủ công, sách cũ và đồ handmade\",\"Văn nghệ học đường lúc 14:00\"],\"ordered\":false},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Học sinh vui lòng đăng ký gian hàng với giáo viên chủ nhiệm trước ngày 07/03.\"},{\"type\":\"Text\",\"text\":\"Đăng ký gian hàng\",\"variant\":\"heading\"},{\"type\":\"Form\",\"fields\":[{\"name\":\"class\",\"label\":\"Lớp\",\"inputType\":\"text\"},{\"name\":\"contact\",\"label\":\"Email liên hệ\",\"inputType\":\"email\"},{\"name\":\"booth\",\"label\":\"Loại gian hàng\",\"inputType\":\"select\",\"options\":[\"Ẩm thực\",\"Trò chơi\",\"Thủ công / sách\",\"Khác\"]}],\"submitLabel\":\"Gửi đăng ký\"}]}"
+  ]
+}

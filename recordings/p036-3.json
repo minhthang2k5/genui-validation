@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p036-3",
+  "promptId": "p036",
+  "sample": 3,
+  "userPrompt": "Biểu đồ tỉ lệ phần trăm ngân sách dành cho từng khoản.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3140,
+    "outputTokens": 115,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:45:56.788Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Phân bổ ngân sách\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Tỷ lệ ngân sách dành cho từng khoản\",\"variant\":\"body\"},{\"type\":\"Chart\",\"kind\":\"bar\",\"title\":\"Tỷ trọng ngân sách (%)\",\"points\":[{\"label\":\"Nhà ở\",\"value\":35},{\"label\":\"Ăn uống\",\"value\":20},{\"label\":\"Đi lại\",\"value\":15},{\"label\":\"Tiết kiệm\",\"value\":20},{\"label\":\"Khác\",\"value\":10}]}]}"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p098-1",
+  "promptId": "p098",
+  "sample": 1,
+  "userPrompt": "Trang cho sự kiện hội chợ của trường.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3134,
+    "outputTokens": 452,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:42:11.465Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Hội chợ trường học 2026\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Một ngày vui với gian hàng, trò chơi và những màn trình diễn đặc sắc!\",\"variant\":\"body\"},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Thời gian: 8:00–16:00, Thứ Bảy, 20/06/2026 · Địa điểm: Sân trường\"},{\"type\":\"Card\",\"title\":\"Khám phá hội chợ\",\"body\":\"Thưởng thức món ngon, tham gia trò chơi dân gian, mua sắm đồ thủ công và cổ vũ các tiết mục văn nghệ của học sinh.\",\"footer\":\"Mở cửa miễn phí cho học sinh và gia đình\"},{\"type\":\"List\",\"items\":[\"08:00 — Khai mạc và biểu diễn văn nghệ\",\"09:00 — Mở cửa các gian hàng ẩm thực, trò chơi\",\"13:00 — Chung kết tài năng học sinh\",\"15:30 — Công bố kết quả và bế mạc\"],\"ordered\":true},{\"type\":\"Table\",\"columns\":[\"Gian hàng\",\"Hoạt động nổi bật\",\"Khu vực\"],\"rows\":[[\"Ẩm thực\",\"Món ngon nhà làm\",\"Sân phía Đông\"],[\"Trò chơi\",\"Ném vòng, câu cá\",\"Sân giữa\"],[\"Thủ công\",\"Đồ handmade\",\"Hành lang A\"],[\"Sân khấu\",\"Văn nghệ và tài năng\",\"Sân khấu chính\"]]},{\"type\":\"Form\",\"fields\":[{\"name\":\"full_name\",\"label\":\"Họ và tên\",\"inputType\":\"text\"},{\"name\":\"email\",\"label\":\"Email liên hệ\",\"inputType\":\"email\"},{\"name\":\"guests\",\"label\":\"Số người tham dự\",\"inputType\":\"number\"},{\"name\":\"interest\",\"label\":\"Bạn quan tâm hoạt động nào?\",\"inputType\":\"select\",\"options\":[\"Ẩm thực\",\"Trò chơi\",\"Thủ công\",\"Văn nghệ\"]}],\"submitLabel\":\"Đăng ký tham dự\"},{\"type\":\"Alert\",\"level\":\"success\",\"message\":\"Hẹn gặp bạn tại hội chợ — cùng nhau tạo nên một ngày đáng nhớ!\"}]}"
+  ]
+}

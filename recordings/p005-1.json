@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p005-1",
+  "promptId": "p005",
+  "sample": 1,
+  "userPrompt": "Làm trang tổng quan lớp học: sĩ số, điểm trung bình từng môn, học sinh cần chú ý.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3147,
+    "outputTokens": 322,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:39:31.912Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Tổng quan lớp học\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Lớp 10A1 · Học kỳ I · Cập nhật ngày 27/12/2026\"},{\"type\":\"Card\",\"title\":\"Sĩ số lớp\",\"body\":\"36 học sinh\",\"footer\":\"18 nam · 18 nữ\"},{\"type\":\"Text\",\"text\":\"Điểm trung bình theo môn\",\"variant\":\"heading\"},{\"type\":\"Table\",\"columns\":[\"Môn học\",\"Điểm trung bình\",\"Đánh giá\"],\"rows\":[[\"Toán\",7.4,\"Khá\"],[\"Ngữ văn\",7.8,\"Khá\"],[\"Tiếng Anh\",8.1,\"Tốt\"],[\"Vật lý\",7.2,\"Khá\"],[\"Hóa học\",6.9,\"Đạt\"]]},{\"type\":\"Text\",\"text\":\"Học sinh cần chú ý\",\"variant\":\"heading\"},{\"type\":\"Alert\",\"level\":\"warning\",\"message\":\"Có 3 học sinh cần được hỗ trợ thêm về kết quả học tập hoặc chuyên cần.\"},{\"type\":\"Table\",\"columns\":[\"Học sinh\",\"Lý do cần chú ý\",\"Gợi ý\"],\"rows\":[[\"Nguyễn Minh Anh\",\"Điểm Toán dưới 5\",\"Trao đổi và bổ sung bài tập\"],[\"Trần Quốc Bảo\",\"Vắng 4 buổi trong tháng\",\"Kiểm tra tình hình chuyên cần\"],[\"Lê Thu Hà\",\"Điểm trung bình giảm\",\"Theo dõi và trao đổi với gia đình\"]]}]}"
+  ]
+}

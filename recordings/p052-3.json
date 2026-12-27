@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p052-3",
+  "promptId": "p052",
+  "sample": 3,
+  "userPrompt": "Tạo màn hình báo lỗi khi không kết nối được máy chủ và cách xử lý.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3142,
+    "outputTokens": 198,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:46:25.241Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Không thể kết nối máy chủ\",\"variant\":\"heading\"},{\"type\":\"Alert\",\"level\":\"error\",\"message\":\"Máy chủ hiện không phản hồi. Vui lòng kiểm tra kết nối mạng hoặc thử lại sau.\"},{\"type\":\"Card\",\"title\":\"Bạn có thể thử\",\"body\":\"Kiểm tra Wi‑Fi hoặc dữ liệu di động, tắt rồi bật lại kết nối mạng. Nếu vẫn gặp lỗi, hãy chờ vài phút và thử lại.\",\"footer\":\"Mã lỗi: SERVER_UNAVAILABLE\"},{\"type\":\"List\",\"items\":[\"Kiểm tra thiết bị đang có Internet\",\"Tải lại trang hoặc mở lại ứng dụng\",\"Thử lại sau ít phút\",\"Liên hệ bộ phận hỗ trợ nếu lỗi tiếp diễn\"],\"ordered\":true},{\"type\":\"Button\",\"label\":\"Thử kết nối lại\",\"variant\":\"primary\"},{\"type\":\"Button\",\"label\":\"Liên hệ hỗ trợ\",\"variant\":\"secondary\"}]}"
+  ]
+}

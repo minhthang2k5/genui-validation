@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p019-2",
+  "promptId": "p019",
+  "sample": 2,
+  "userPrompt": "Form tính chỉ số BMI, nhập chiều cao và cân nặng.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3136,
+    "outputTokens": 109,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:42:46.927Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Tính chỉ số BMI\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Nhập chiều cao (cm) và cân nặng (kg) để tính chỉ số khối cơ thể của bạn.\"},{\"type\":\"Form\",\"fields\":[{\"name\":\"height\",\"label\":\"Chiều cao (cm)\",\"inputType\":\"number\"},{\"name\":\"weight\",\"label\":\"Cân nặng (kg)\",\"inputType\":\"number\"}],\"submitLabel\":\"Tính BMI\"}]}"
+  ]
+}

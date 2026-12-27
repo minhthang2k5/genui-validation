@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p016-1",
+  "promptId": "p016",
+  "sample": 1,
+  "userPrompt": "Làm form xin nghỉ phép cho nhân viên.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3134,
+    "outputTokens": 226,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:39:52.842Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Đơn xin nghỉ phép\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Vui lòng điền thông tin để gửi yêu cầu nghỉ phép.\"},{\"type\":\"Form\",\"fields\":[{\"name\":\"employeeName\",\"label\":\"Họ và tên nhân viên\",\"inputType\":\"text\"},{\"name\":\"department\",\"label\":\"Phòng ban\",\"inputType\":\"text\"},{\"name\":\"leaveType\",\"label\":\"Loại nghỉ phép\",\"inputType\":\"select\",\"options\":[\"Nghỉ phép năm\",\"Nghỉ ốm\",\"Nghỉ việc riêng\",\"Nghỉ không lương\"]},{\"name\":\"startDate\",\"label\":\"Ngày bắt đầu nghỉ\",\"inputType\":\"date\"},{\"name\":\"endDate\",\"label\":\"Ngày kết thúc nghỉ\",\"inputType\":\"date\"},{\"name\":\"days\",\"label\":\"Số ngày nghỉ\",\"inputType\":\"number\"},{\"name\":\"reason\",\"label\":\"Lý do nghỉ phép\",\"inputType\":\"text\"},{\"name\":\"email\",\"label\":\"Email liên hệ\",\"inputType\":\"email\"}],\"submitLabel\":\"Gửi đơn xin nghỉ phép\"}]}"
+  ]
+}

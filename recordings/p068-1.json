@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p068-1",
+  "promptId": "p068",
+  "sample": 1,
+  "userPrompt": "Lịch trình du lịch Huế 2 ngày.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3133,
+    "outputTokens": 447,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:41:14.550Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Lịch trình du lịch Huế 2 ngày\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Gợi ý nhịp độ vừa phải, kết hợp di tích, ẩm thực và thư giãn. Giờ giấc có thể điều chỉnh theo thời tiết và lịch mở cửa.\",\"variant\":\"body\"},{\"type\":\"Card\",\"title\":\"Ngày 1 — Đại Nội và trung tâm\",\"body\":\"07:30 • Ăn sáng bún bò Huế.\\n08:30 • Tham quan Đại Nội, Ngọ Môn và các cung điện.\\n12:00 • Ăn trưa với cơm hến hoặc bánh bèo, nậm, lọc.\\n14:00 • Ghé chùa Thiên Mụ, ngắm sông Hương.\\n16:30 • Dạo cầu Trường Tiền và phố đi bộ.\\n18:30 • Ăn tối, thử chè Huế.\"},{\"type\":\"Card\",\"title\":\"Ngày 2 — Lăng tẩm và sông Hương\",\"body\":\"07:30 • Ăn sáng nhẹ, thuê xe hoặc đặt xe tham quan.\\n08:30 • Thăm lăng Minh Mạng.\\n10:30 • Thăm lăng Khải Định.\\n12:30 • Ăn trưa tại khu vực trung tâm.\\n14:00 • Ghé lăng Tự Đức hoặc làng hương Thủy Xuân.\\n16:30 • Trở về nghỉ ngơi, mua đặc sản.\\n18:00 • Dạo thuyền trên sông Hương nếu phù hợp.\"},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Nên mang nước, mũ và giày thoải mái; kiểm tra giờ mở cửa, thời tiết và phương tiện trước khi đi.\"},{\"type\":\"List\",\"items\":[\"Đại Nội và các lăng tẩm có thể cần vé riêng.\",\"Ưu tiên đặt xe cho các điểm xa trung tâm.\",\"Đặc sản gợi ý: mè xửng, trà cung đình và bánh Huế.\"]}]}"
+  ]
+}

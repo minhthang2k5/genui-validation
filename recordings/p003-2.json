@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p003-2",
+  "promptId": "p003",
+  "sample": 2,
+  "userPrompt": "Tạo bảng điều khiển cho quản lý kho, có hàng sắp hết và lượng nhập xuất trong tuần.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3147,
+    "outputTokens": 298,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:42:20.769Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Bảng điều khiển quản lý kho\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Tổng quan hàng tồn và hoạt động nhập xuất trong tuần\"},{\"type\":\"Alert\",\"level\":\"warning\",\"message\":\"Có 3 mặt hàng sắp hết, cần bổ sung sớm.\"},{\"type\":\"Table\",\"columns\":[\"Mặt hàng\",\"Tồn kho\",\"Ngưỡng tối thiểu\",\"Trạng thái\"],\"rows\":[[\"Cà phê Arabica\",8,20,\"Sắp hết\"],[\"Trà xanh túi lọc\",12,25,\"Sắp hết\"],[\"Sữa đặc\",6,15,\"Sắp hết\"]]},{\"type\":\"Chart\",\"kind\":\"bar\",\"title\":\"Lượng nhập và xuất trong tuần (đơn vị: sản phẩm)\",\"points\":[{\"label\":\"T2 nhập\",\"value\":45},{\"label\":\"T2 xuất\",\"value\":32},{\"label\":\"T3 nhập\",\"value\":38},{\"label\":\"T3 xuất\",\"value\":41},{\"label\":\"T4 nhập\",\"value\":52},{\"label\":\"T4 xuất\",\"value\":36},{\"label\":\"T5 nhập\",\"value\":30},{\"label\":\"T5 xuất\",\"value\":44},{\"label\":\"T6 nhập\",\"value\":47},{\"label\":\"T6 xuất\",\"value\":39},{\"label\":\"T7 nhập\",\"value\":25},{\"label\":\"T7 xuất\",\"value\":28}]}]}"
+  ]
+}

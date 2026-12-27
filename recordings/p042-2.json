@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p042-2",
+  "promptId": "p042",
+  "sample": 2,
+  "userPrompt": "Làm trang hướng dẫn nấu phở bò cho người mới.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3136,
+    "outputTokens": 607,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:43:17.350Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Hướng dẫn nấu phở bò cho người mới\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Công thức dễ làm tại nhà · 4 người ăn · Thời gian khoảng 3 giờ\",\"variant\":\"body\"},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Mẹo cho người mới: ninh nước dùng nhỏ lửa và hớt bọt thường xuyên để nước phở trong, ngọt thanh.\"},{\"type\":\"Card\",\"title\":\"Nguyên liệu\",\"body\":\"500 g bánh phở tươi\\n600 g xương bò\\n400 g thịt bò (bắp hoặc nạm)\\n1 củ hành tây, 1 củ gừng\\n2 hoa hồi, 1 thanh quế, 3 đinh hương\\nHành lá, rau thơm, giá, chanh, ớt\\nMuối, nước mắm, đường phèn\",\"footer\":\"Chuẩn bị: rửa sạch rau; nướng thơm hành tây và gừng.\"},{\"type\":\"Text\",\"text\":\"Các bước thực hiện\",\"variant\":\"heading\"},{\"type\":\"List\",\"ordered\":true,\"items\":[\"Chần xương bò trong nước sôi 5 phút, đổ bỏ nước và rửa sạch xương.\",\"Cho xương vào nồi với khoảng 3 lít nước. Ninh liu riu 2–2,5 giờ, thường xuyên hớt bọt.\",\"Nướng hành tây và gừng cho thơm. Rang nhẹ hoa hồi, quế và đinh hương; cho tất cả vào nồi nước dùng khoảng 45 phút cuối.\",\"Nêm muối, một ít nước mắm và đường phèn. Nếm thử rồi điều chỉnh cho vừa miệng.\",\"Luộc thịt bò đến độ chín mong muốn, vớt ra để nguội rồi thái lát mỏng. Nếu dùng thịt bò tái, thái thật mỏng và xếp vào tô.\",\"Trụng bánh phở nhanh qua nước nóng, cho vào tô cùng thịt và hành lá.\",\"Chan nước dùng đang sôi vào tô. Ăn kèm rau thơm, giá, chanh và ớt.\"]},{\"type\":\"Alert\",\"level\":\"warning\",\"message\":\"Cẩn thận với nước dùng và nồi nóng. Nếu dùng thịt bò tái, hãy chọn thịt tươi, bảo quản lạnh và dùng ngay sau khi chan nước sôi.\"},{\"type\":\"Text\",\"text\":\"Thời gian tham khảo\",\"variant\":\"heading\"},{\"type\":\"Table\",\"columns\":[\"Công đoạn\",\"Thời gian\"],\"rows\":[[\"Sơ chế, chần xương\",\"15 phút\"],[\"Ninh xương\",\"2–2,5 giờ\"],[\"Nêm và hoàn thiện\",\"30–45 phút\"]]},{\"type\":\"Button\",\"label\":\"Bắt đầu nấu\",\"variant\":\"primary\"}]}"
+  ]
+}

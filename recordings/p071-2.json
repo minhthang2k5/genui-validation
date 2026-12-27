@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p071-2",
+  "promptId": "p071",
+  "sample": 2,
+  "userPrompt": "Tạo trang chi tiết sản phẩm cho một chiếc tai nghe không dây.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3137,
+    "outputTokens": 328,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:44:08.829Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Tai nghe không dây Sony WH-1000XM5\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Âm thanh sống động, chống ồn đỉnh cao — đồng hành cùng bạn ở mọi nơi.\",\"variant\":\"body\"},{\"type\":\"Alert\",\"level\":\"success\",\"message\":\"Còn hàng · Miễn phí vận chuyển cho đơn từ 1.000.000₫\"},{\"type\":\"Card\",\"title\":\"Giá bán\",\"body\":\"7.490.000₫\",\"footer\":\"Trả góp từ 624.167₫/tháng\"},{\"type\":\"List\",\"items\":[\"Chống ồn chủ động thông minh\",\"Thời lượng pin lên đến 30 giờ\",\"Sạc nhanh: 3 phút dùng khoảng 3 giờ\",\"Kết nối Bluetooth đa điểm\",\"Micro tích hợp, đàm thoại rõ nét\"],\"ordered\":false},{\"type\":\"Table\",\"columns\":[\"Thông số\",\"Chi tiết\"],\"rows\":[[\"Loại tai nghe\",\"Over-ear, không dây\"],[\"Kết nối\",\"Bluetooth 5.2, USB-C\"],[\"Trọng lượng\",\"250 g\"],[\"Màu sắc\",\"Đen\"],[\"Bảo hành\",\"12 tháng\"]]},{\"type\":\"Form\",\"fields\":[{\"name\":\"color\",\"label\":\"Màu sắc\",\"inputType\":\"select\",\"options\":[\"Đen\",\"Bạc\"]},{\"name\":\"quantity\",\"label\":\"Số lượng\",\"inputType\":\"number\"}],\"submitLabel\":\"Thêm vào giỏ hàng\"},{\"type\":\"Button\",\"label\":\"Mua ngay\",\"variant\":\"primary\"}]}"
+  ]
+}

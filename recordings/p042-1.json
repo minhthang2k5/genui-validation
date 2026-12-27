@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p042-1",
+  "promptId": "p042",
+  "sample": 1,
+  "userPrompt": "Làm trang hướng dẫn nấu phở bò cho người mới.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3136,
+    "outputTokens": 512,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:40:29.697Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Hướng dẫn nấu phở bò cho người mới\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Công thức dễ làm tại nhà • 4 phần ăn • Thời gian khoảng 3 giờ\",\"variant\":\"body\"},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Mẹo: Ninh nước dùng liu riu để nước trong và thơm. Có thể chuẩn bị nước dùng từ hôm trước.\"},{\"type\":\"Card\",\"title\":\"Nguyên liệu\",\"body\":\"500 g xương bò; 300 g thịt bò (nạm hoặc tái); 400 g bánh phở; 1 củ hành tây; 1 củ gừng; 2 hoa hồi; 1 thanh quế; 3 nhánh đinh hương; 1 thìa canh nước mắm; muối, đường phèn; hành lá, rau thơm, giá và chanh.\",\"footer\":\"Khẩu phần: 4 người\"},{\"type\":\"List\",\"ordered\":true,\"items\":[\"Rửa xương, chần trong nước sôi 5 phút rồi rửa sạch để nước dùng bớt đục.\",\"Nướng hành tây và gừng đến khi thơm. Rang nhẹ hồi, quế và đinh hương.\",\"Cho xương vào nồi với khoảng 3 lít nước. Ninh nhỏ lửa 2 giờ, hớt bọt thường xuyên.\",\"Thêm hành, gừng và gia vị thơm vào nồi; nêm nước mắm, muối và chút đường phèn. Ninh thêm 30 phút rồi lọc nước dùng.\",\"Trụng bánh phở theo hướng dẫn trên gói. Thái thịt bò thật mỏng; nếu dùng thịt tái, xếp thịt sống lên bánh phở.\",\"Chan nước dùng đang sôi vào tô để làm chín thịt. Thêm hành lá, rau thơm và dùng cùng giá, chanh.\"]},{\"type\":\"Card\",\"title\":\"Nêm nếm dễ nhớ\",\"body\":\"Nếm nước dùng trước khi chan. Nếu nhạt, thêm chút muối hoặc nước mắm; nếu đậm, thêm nước nóng. Thêm từng ít một để dễ điều chỉnh.\",\"footer\":\"An toàn: Dùng thịt bò tươi và chan nước dùng sôi khi ăn tái.\"},{\"type\":\"Button\",\"label\":\"Bắt đầu nấu\",\"variant\":\"primary\"}]}"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p002-1",
+  "promptId": "p002",
+  "sample": 1,
+  "userPrompt": "Làm dashboard theo dõi đơn hàng hôm nay của một shop quần áo online.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3142,
+    "outputTokens": 474,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:39:31.895Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Dashboard đơn hàng hôm nay\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Shop quần áo online · Cập nhật lúc 14:30, 27/12/2026\",\"variant\":\"body\"},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Có 8 đơn mới cần xác nhận và 3 đơn giao hàng đang chậm tiến độ.\"},{\"type\":\"Card\",\"title\":\"Tổng đơn hôm nay\",\"body\":\"48 đơn\",\"footer\":\"Tăng 12% so với hôm qua\"},{\"type\":\"Card\",\"title\":\"Doanh thu hôm nay\",\"body\":\"18.450.000 ₫\",\"footer\":\"Giá trị đơn trung bình: 384.375 ₫\"},{\"type\":\"Card\",\"title\":\"Chờ xử lý\",\"body\":\"8 đơn\",\"footer\":\"Cần xác nhận và đóng gói\"},{\"type\":\"Card\",\"title\":\"Đang giao\",\"body\":\"21 đơn\",\"footer\":\"3 đơn có thể giao trễ\"},{\"type\":\"Chart\",\"kind\":\"bar\",\"title\":\"Đơn hàng theo giờ\",\"points\":[{\"label\":\"08:00\",\"value\":3},{\"label\":\"10:00\",\"value\":7},{\"label\":\"12:00\",\"value\":11},{\"label\":\"14:00\",\"value\":9},{\"label\":\"16:00\",\"value\":12},{\"label\":\"18:00\",\"value\":6}]},{\"type\":\"Text\",\"text\":\"Đơn hàng cần theo dõi\",\"variant\":\"heading\"},{\"type\":\"Table\",\"columns\":[\"Mã đơn\",\"Khách hàng\",\"Sản phẩm\",\"Trạng thái\",\"Tổng tiền\"],\"rows\":[[\"#DH2048\",\"Nguyễn Hà\",\"Áo len cổ lọ · M\",\"Chờ xác nhận\",\"459.000 ₫\"],[\"#DH2045\",\"Trần Minh\",\"Quần jeans ống rộng · L\",\"Đang đóng gói\",\"699.000 ₫\"],[\"#DH2041\",\"Lê Phương\",\"Váy hoa nhí · S\",\"Đang giao\",\"520.000 ₫\"],[\"#DH2038\",\"Phạm An\",\"Áo khoác bomber · M\",\"Đang giao · chậm\",\"890.000 ₫\"]]},{\"type\":\"Button\",\"label\":\"Xem tất cả đơn hàng\",\"variant\":\"primary\"}]}"
+  ]
+}

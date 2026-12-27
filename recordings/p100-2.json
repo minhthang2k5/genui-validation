@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p100-2",
+  "promptId": "p100",
+  "sample": 2,
+  "userPrompt": "Tôi cần xem nhanh lịch thi của mình.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3134,
+    "outputTokens": 170,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:45:02.572Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Lịch thi của tôi\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Xem nhanh các môn thi sắp tới\",\"variant\":\"body\"},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Lịch thi mẫu — vui lòng kiểm tra lại thông báo chính thức của trường.\"},{\"type\":\"Table\",\"columns\":[\"Ngày\",\"Giờ\",\"Môn thi\",\"Địa điểm\"],\"rows\":[[\"12/01/2027\",\"08:00–10:00\",\"Toán\",\"Phòng A101\"],[\"15/01/2027\",\"13:30–15:00\",\"Tiếng Anh\",\"Phòng B203\"],[\"19/01/2027\",\"09:00–11:00\",\"Vật lý\",\"Phòng A105\"]]}]}"
+  ]
+}

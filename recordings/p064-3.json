@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p064-3",
+  "promptId": "p064",
+  "sample": 3,
+  "userPrompt": "Kế hoạch tổ chức sinh nhật cho bé 5 tuổi, có chi phí dự kiến.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3145,
+    "outputTokens": 423,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:46:40.379Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Kế hoạch sinh nhật bé 5 tuổi\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Gợi ý cho buổi tiệc tại nhà khoảng 15 bé và 20 người lớn, kéo dài 2,5 giờ. Chi phí mang tính tham khảo, đơn vị: nghìn đồng.\"},{\"type\":\"Table\",\"columns\":[\"Hạng mục\",\"Dự kiến\",\"Chi phí (nghìn đồng)\"],\"rows\":[[\"Bánh sinh nhật\",\"1 bánh kem 2 kg\",700],[\"Đồ ăn, thức uống\",\"35 phần ăn nhẹ và nước\",1800],[\"Trang trí\",\"Bóng bay, phông nền, bàn tiệc\",1200],[\"Quà cho bé\",\"Túi quà nhỏ cho 15 bé\",900],[\"Trò chơi\",\"Đồ chơi và phần thưởng\",500],[\"Chụp ảnh\",\"Gói chụp 2 giờ\",1200],[\"Dự phòng\",\"Khoảng 10% ngân sách\",630],[\"Tổng dự kiến\",\"\",6930]]},{\"type\":\"List\",\"items\":[\"09:00–09:30: Đón khách, chụp ảnh và chơi tự do\",\"09:30–10:00: Trò chơi vận động nhẹ, đố vui theo chủ đề bé yêu thích\",\"10:00–10:20: Thổi nến, hát mừng sinh nhật và chụp ảnh gia đình\",\"10:20–11:00: Ăn nhẹ, mở quà và trao túi quà\",\"Chuẩn bị trước: đặt bánh, xác nhận khách mời, trang trí và kiểm tra dị ứng thực phẩm\"],\"ordered\":true},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Tổng khoảng 6.930.000 đồng. Có thể tiết kiệm bằng cách tự trang trí, bỏ gói chụp ảnh hoặc tổ chức tại công viên; nên xác nhận số khách và giá dịch vụ trước khi đặt.\"}]}"
+  ]
+}

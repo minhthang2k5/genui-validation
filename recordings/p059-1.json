@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p059-1",
+  "promptId": "p059",
+  "sample": 1,
+  "userPrompt": "Hiển thị trạng thái thanh toán của 5 hóa đơn gần nhất.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3137,
+    "outputTokens": 178,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:40:58.816Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Trạng thái thanh toán hóa đơn gần nhất\",\"variant\":\"heading\"},{\"type\":\"Table\",\"columns\":[\"Mã hóa đơn\",\"Ngày phát hành\",\"Số tiền (₫)\",\"Trạng thái\"],\"rows\":[[\"HD-2026-125\",\"25/12/2026\",2450000,\"Đã thanh toán\"],[\"HD-2026-124\",\"22/12/2026\",1280000,\"Chưa thanh toán\"],[\"HD-2026-123\",\"19/12/2026\",3750000,\"Đã thanh toán\"],[\"HD-2026-122\",\"16/12/2026\",890000,\"Quá hạn\"],[\"HD-2026-121\",\"12/12/2026\",2100000,\"Đang xử lý\"]]}]}"
+  ]
+}

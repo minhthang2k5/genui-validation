@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p017-2",
+  "promptId": "p017",
+  "sample": 2,
+  "userPrompt": "Form đặt lịch khám răng, có chọn bác sĩ và ngày khám.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3137,
+    "outputTokens": 152,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:42:43.566Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Đặt lịch khám răng\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Chọn bác sĩ và thời gian phù hợp với bạn.\",\"variant\":\"body\"},{\"type\":\"Form\",\"fields\":[{\"name\":\"fullName\",\"label\":\"Họ và tên\",\"inputType\":\"text\"},{\"name\":\"phone\",\"label\":\"Số điện thoại\",\"inputType\":\"text\"},{\"name\":\"dentist\",\"label\":\"Bác sĩ\",\"inputType\":\"select\",\"options\":[\"BS. Nguyễn Minh Anh\",\"BS. Trần Quốc Bảo\",\"BS. Lê Thu Hà\"]},{\"name\":\"appointmentDate\",\"label\":\"Ngày khám\",\"inputType\":\"date\"}],\"submitLabel\":\"Đặt lịch khám\"}]}"
+  ]
+}

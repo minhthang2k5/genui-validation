@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p050-3",
+  "promptId": "p050",
+  "sample": 3,
+  "userPrompt": "Làm trang giới thiệu tour Phú Quốc 3 ngày 2 đêm.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3137,
+    "outputTokens": 515,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:46:17.032Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Khám phá Phú Quốc\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Tour 3 ngày 2 đêm • Biển xanh, cát trắng và những trải nghiệm đáng nhớ\",\"variant\":\"body\"},{\"type\":\"Alert\",\"level\":\"success\",\"message\":\"Khởi hành hằng tuần từ TP. Hồ Chí Minh — chỉ từ 3.990.000₫/khách.\"},{\"type\":\"Card\",\"title\":\"Ngày 1 — Chào đảo Ngọc\",\"body\":\"Đến Phú Quốc, nhận phòng và nghỉ ngơi. Buổi chiều tham quan Dinh Cậu, ngắm hoàng hôn bên biển; tối tự do khám phá chợ đêm Phú Quốc.\",\"footer\":\"Nghỉ đêm tại khách sạn 3 sao\"},{\"type\":\"Card\",\"title\":\"Ngày 2 — Biển xanh vẫy gọi\",\"body\":\"Trải nghiệm tour cano 4 đảo, lặn ngắm san hô và thư giãn trên bãi biển. Thưởng thức bữa trưa hải sản, chiều ghé Sunset Town check-in.\",\"footer\":\"Bao gồm cano, hướng dẫn viên và bữa trưa\"},{\"type\":\"Card\",\"title\":\"Ngày 3 — Hương vị Phú Quốc\",\"body\":\"Tham quan cơ sở sản xuất nước mắm và vườn tiêu địa phương. Mua đặc sản làm quà, sau đó ra sân bay hoặc bến tàu kết thúc hành trình.\",\"footer\":\"Lịch trình có thể thay đổi theo thời tiết\"},{\"type\":\"List\",\"items\":[\"Vé máy bay khứ hồi hoặc tàu cao tốc theo gói\",\"2 đêm khách sạn, ăn uống theo chương trình\",\"Xe tham quan, hướng dẫn viên và vé điểm đến\",\"Chưa bao gồm chi phí cá nhân và phụ thu phòng đơn\"],\"ordered\":false},{\"type\":\"Text\",\"text\":\"Sẵn sàng cho chuyến đi?\",\"variant\":\"heading\"},{\"type\":\"Form\",\"fields\":[{\"name\":\"name\",\"label\":\"Họ và tên\",\"inputType\":\"text\"},{\"name\":\"phone\",\"label\":\"Số điện thoại\",\"inputType\":\"text\"},{\"name\":\"departureDate\",\"label\":\"Ngày khởi hành mong muốn\",\"inputType\":\"date\"},{\"name\":\"travelers\",\"label\":\"Số khách\",\"inputType\":\"number\"}],\"submitLabel\":\"Nhận tư vấn tour\"},{\"type\":\"Button\",\"label\":\"Đặt tour ngay\",\"variant\":\"primary\"}]}"
+  ]
+}

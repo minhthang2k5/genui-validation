@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p048-2",
+  "promptId": "p048",
+  "sample": 2,
+  "userPrompt": "Trang tóm tắt lợi ích của việc ngủ đủ giấc.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3141,
+    "outputTokens": 327,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:43:29.641Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Ngủ đủ giấc: lợi ích cho sức khỏe và tinh thần\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Một giấc ngủ chất lượng giúp cơ thể phục hồi, trí óc minh mẫn và nâng cao chất lượng cuộc sống.\",\"variant\":\"body\"},{\"type\":\"Card\",\"title\":\"Tăng khả năng tập trung\",\"body\":\"Ngủ đủ giúp cải thiện sự chú ý, trí nhớ và khả năng học tập.\"},{\"type\":\"Card\",\"title\":\"Hỗ trợ sức khỏe thể chất\",\"body\":\"Giấc ngủ góp phần phục hồi cơ bắp, điều hòa miễn dịch và duy trì năng lượng.\"},{\"type\":\"Card\",\"title\":\"Cân bằng cảm xúc\",\"body\":\"Nghỉ ngơi tốt giúp tâm trạng ổn định hơn và hỗ trợ ứng phó với căng thẳng.\"},{\"type\":\"Card\",\"title\":\"Tốt cho tim mạch và chuyển hóa\",\"body\":\"Thói quen ngủ lành mạnh hỗ trợ điều hòa huyết áp, đường huyết và cảm giác đói.\"},{\"type\":\"List\",\"items\":[\"Người trưởng thành thường cần khoảng 7–9 giờ mỗi đêm.\",\"Duy trì giờ ngủ và giờ thức đều đặn.\",\"Hạn chế caffeine vào buổi chiều tối và giảm ánh sáng màn hình trước khi ngủ.\"],\"ordered\":false},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Nếu thường xuyên khó ngủ hoặc mệt mỏi kéo dài dù đã nghỉ ngơi, hãy cân nhắc trao đổi với chuyên gia y tế.\"}]}"
+  ]
+}

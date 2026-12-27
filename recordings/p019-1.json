@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p019-1",
+  "promptId": "p019",
+  "sample": 1,
+  "userPrompt": "Form tính chỉ số BMI, nhập chiều cao và cân nặng.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3138,
+    "outputTokens": 136,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:39:59.707Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Tính chỉ số BMI\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Nhập chiều cao và cân nặng để tính chỉ số khối cơ thể (BMI).\",\"variant\":\"body\"},{\"type\":\"Form\",\"fields\":[{\"name\":\"height\",\"label\":\"Chiều cao (cm)\",\"inputType\":\"number\"},{\"name\":\"weight\",\"label\":\"Cân nặng (kg)\",\"inputType\":\"number\"}],\"submitLabel\":\"Tính BMI\"},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"BMI = cân nặng (kg) ÷ [chiều cao (m)]²\"}]}"
+  ]
+}

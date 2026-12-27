@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p092-3",
+  "promptId": "p092",
+  "sample": 3,
+  "userPrompt": "Cho tôi cái gì đó để quản lý thư viện nhỏ.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3136,
+    "outputTokens": 386,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:47:33.474Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Quản lý thư viện nhỏ\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Theo dõi sách, tình trạng mượn trả và thông tin bạn đọc.\",\"variant\":\"body\"},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Hiện có 128 cuốn sách, 34 cuốn đang được mượn và 3 cuốn cần trả hôm nay.\"},{\"type\":\"Button\",\"label\":\"Thêm sách mới\",\"variant\":\"primary\"},{\"type\":\"Button\",\"label\":\"Ghi nhận mượn sách\",\"variant\":\"secondary\"},{\"type\":\"Table\",\"columns\":[\"Mã sách\",\"Tên sách\",\"Tác giả\",\"Tình trạng\"],\"rows\":[[\"S001\",\"Dế Mèn phiêu lưu ký\",\"Tô Hoài\",\"Có sẵn\"],[\"S002\",\"Cho tôi xin một vé đi tuổi thơ\",\"Nguyễn Nhật Ánh\",\"Đang mượn\"],[\"S003\",\"Những tấm lòng cao cả\",\"Edmondo De Amicis\",\"Có sẵn\"],[\"S004\",\"Tuổi thơ dữ dội\",\"Phùng Quán\",\"Đang mượn\"]]},{\"type\":\"Form\",\"fields\":[{\"name\":\"bookTitle\",\"label\":\"Tên sách\",\"inputType\":\"text\"},{\"name\":\"author\",\"label\":\"Tác giả\",\"inputType\":\"text\"},{\"name\":\"copies\",\"label\":\"Số bản\",\"inputType\":\"number\"}],\"submitLabel\":\"Lưu sách\"},{\"type\":\"Chart\",\"kind\":\"bar\",\"title\":\"Lượt mượn trong tuần\",\"points\":[{\"label\":\"T2\",\"value\":8},{\"label\":\"T3\",\"value\":12},{\"label\":\"T4\",\"value\":7},{\"label\":\"T5\",\"value\":15},{\"label\":\"T6\",\"value\":10},{\"label\":\"T7\",\"value\":18},{\"label\":\"CN\",\"value\":9}]}]}"
+  ]
+}

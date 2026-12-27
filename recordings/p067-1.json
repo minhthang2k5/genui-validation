@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p067-1",
+  "promptId": "p067",
+  "sample": 1,
+  "userPrompt": "Danh sách việc cần làm trước khi chuyển nhà.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3134,
+    "outputTokens": 240,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:41:14.284Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Danh sách việc cần làm trước khi chuyển nhà\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Checklist để bạn chuẩn bị gọn gàng và tránh bỏ sót.\",\"variant\":\"body\"},{\"type\":\"List\",\"ordered\":true,\"items\":[\"Chốt ngày chuyển nhà và đặt dịch vụ vận chuyển\",\"Lọc đồ đạc: giữ lại, quyên góp hoặc thanh lý\",\"Chuẩn bị thùng, băng keo và vật liệu đóng gói\",\"Đóng gói từng phòng, ghi nhãn rõ ràng lên thùng\",\"Báo đổi địa chỉ với bưu điện, ngân hàng và các dịch vụ liên quan\",\"Sắp xếp ngắt hoặc chuyển điện, nước, internet\",\"Chụp ảnh hiện trạng nhà cũ và kiểm tra các ngăn tủ\",\"Chuẩn bị túi đồ thiết yếu cho ngày đầu ở nhà mới\",\"Kiểm tra lại nhà cũ, bàn giao chìa khóa và nhận nhà mới\"]},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Nên bắt đầu chuẩn bị trước ngày chuyển nhà khoảng 3–4 tuần.\"}]}"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p100-1",
+  "promptId": "p100",
+  "sample": 1,
+  "userPrompt": "Tôi cần xem nhanh lịch thi của mình.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3134,
+    "outputTokens": 139,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:42:15.076Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Lịch thi của bạn\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Các lịch thi sắp tới\",\"variant\":\"body\"},{\"type\":\"Table\",\"columns\":[\"Ngày\",\"Giờ\",\"Môn thi\",\"Địa điểm\"],\"rows\":[[\"15/01/2027\",\"08:00–10:00\",\"Toán\",\"Phòng A201\"],[\"18/01/2027\",\"13:30–15:00\",\"Ngữ văn\",\"Phòng B105\"],[\"21/01/2027\",\"09:00–11:00\",\"Tiếng Anh\",\"Phòng A103\"]]}]}"
+  ]
+}

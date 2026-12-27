@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p087-2",
+  "promptId": "p087",
+  "sample": 2,
+  "userPrompt": "Báo cáo tồn kho cuối tháng kèm đề xuất nhập hàng.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3137,
+    "outputTokens": 367,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:44:37.597Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Báo cáo tồn kho cuối tháng\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Tháng 12/2026 · Đơn vị: sản phẩm\",\"variant\":\"body\"},{\"type\":\"Alert\",\"level\":\"warning\",\"message\":\"3 mặt hàng đang dưới mức tồn kho an toàn, cần ưu tiên nhập bổ sung.\"},{\"type\":\"Table\",\"columns\":[\"Mặt hàng\",\"Tồn kho\",\"Mức an toàn\",\"Đề xuất nhập\"],\"rows\":[[\"Cà phê rang xay\",42,60,50],[\"Trà xanh\",28,40,30],[\"Sữa đặc\",18,25,20],[\"Ly giấy\",320,200,0],[\"Đường\",75,50,0]]},{\"type\":\"Chart\",\"kind\":\"bar\",\"title\":\"Tồn kho hiện tại theo mặt hàng\",\"points\":[{\"label\":\"Cà phê\",\"value\":42},{\"label\":\"Trà xanh\",\"value\":28},{\"label\":\"Sữa đặc\",\"value\":18},{\"label\":\"Ly giấy\",\"value\":320},{\"label\":\"Đường\",\"value\":75}]},{\"type\":\"Card\",\"title\":\"Tổng quan\",\"body\":\"5 mặt hàng được theo dõi. Tổng lượng đề xuất nhập: 100 sản phẩm. Ưu tiên đặt hàng sớm cho cà phê, trà xanh và sữa đặc.\",\"footer\":\"Số liệu mẫu — cập nhật theo kiểm kê thực tế.\"},{\"type\":\"List\",\"items\":[\"Cà phê rang xay: nhập 50 sản phẩm\",\"Trà xanh: nhập 30 sản phẩm\",\"Sữa đặc: nhập 20 sản phẩm\"],\"ordered\":true},{\"type\":\"Button\",\"label\":\"Tạo đơn nhập hàng\",\"variant\":\"primary\"}]}"
+  ]
+}

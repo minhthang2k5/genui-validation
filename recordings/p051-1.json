@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p051-1",
+  "promptId": "p051",
+  "sample": 1,
+  "userPrompt": "Hiển thị thông báo thanh toán thành công kèm chi tiết đơn hàng.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3140,
+    "outputTokens": 166,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:40:49.071Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Alert\",\"level\":\"success\",\"message\":\"Thanh toán thành công! Cảm ơn bạn đã đặt hàng.\"},{\"type\":\"Text\",\"text\":\"Chi tiết đơn hàng\",\"variant\":\"heading\"},{\"type\":\"Card\",\"title\":\"Đơn hàng #DH-20261227-0842\",\"body\":\"Ngày đặt: 27/12/2026\\nPhương thức thanh toán: Thẻ ngân hàng\\nTrạng thái: Đã thanh toán\",\"footer\":\"Tổng cộng: 1.250.000 ₫\"},{\"type\":\"Table\",\"columns\":[\"Sản phẩm\",\"Số lượng\",\"Đơn giá\",\"Thành tiền\"],\"rows\":[[\"Tai nghe không dây\",1,\"1.250.000 ₫\",\"1.250.000 ₫\"]]}]}"
+  ]
+}

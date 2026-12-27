@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p060-1",
+  "promptId": "p060",
+  "sample": 1,
+  "userPrompt": "Màn hình chào mừng sau khi đăng ký thành công, gợi ý bước tiếp theo.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3147,
+    "outputTokens": 191,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:40:59.145Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Đăng ký thành công!\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Chào mừng bạn đến với hành trình mới. Hãy hoàn thiện hồ sơ để bắt đầu nhé!\",\"variant\":\"body\"},{\"type\":\"Alert\",\"level\":\"success\",\"message\":\"Tài khoản của bạn đã được tạo thành công.\"},{\"type\":\"Card\",\"title\":\"Bước tiếp theo\",\"body\":\"Thêm ảnh đại diện và một vài thông tin cơ bản để cá nhân hóa trải nghiệm của bạn.\",\"footer\":\"Mất khoảng 2 phút\"},{\"type\":\"List\",\"items\":[\"Hoàn thiện hồ sơ cá nhân\",\"Khám phá các tính năng nổi bật\",\"Thiết lập tùy chọn thông báo\"],\"ordered\":true},{\"type\":\"Button\",\"label\":\"Hoàn thiện hồ sơ\",\"variant\":\"primary\"},{\"type\":\"Button\",\"label\":\"Để sau\",\"variant\":\"secondary\"}]}"
+  ]
+}

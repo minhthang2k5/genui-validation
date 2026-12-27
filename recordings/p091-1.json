@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p091-1",
+  "promptId": "p091",
+  "sample": 1,
+  "userPrompt": "Tôi muốn theo dõi việc uống nước mỗi ngày.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3138,
+    "outputTokens": 322,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:41:57.474Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Theo dõi uống nước\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Ghi lại lượng nước uống hôm nay và duy trì thói quen đều đặn.\"},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Mục tiêu hôm nay: 2.000 ml\"},{\"type\":\"Card\",\"title\":\"Hôm nay\",\"body\":\"Đã uống 750 ml / 2.000 ml\",\"footer\":\"Còn 1.250 ml để đạt mục tiêu\"},{\"type\":\"Chart\",\"kind\":\"bar\",\"title\":\"Lượng nước trong 7 ngày (ml)\",\"points\":[{\"label\":\"T2\",\"value\":1600},{\"label\":\"T3\",\"value\":1900},{\"label\":\"T4\",\"value\":1400},{\"label\":\"T5\",\"value\":2100},{\"label\":\"T6\",\"value\":1750},{\"label\":\"T7\",\"value\":2000},{\"label\":\"CN\",\"value\":750}]},{\"type\":\"Form\",\"fields\":[{\"name\":\"amount\",\"label\":\"Lượng nước (ml)\",\"inputType\":\"number\"},{\"name\":\"time\",\"label\":\"Thời gian\",\"inputType\":\"text\"},{\"name\":\"drink\",\"label\":\"Loại đồ uống\",\"inputType\":\"select\",\"options\":[\"Nước lọc\",\"Trà\",\"Khác\"]}],\"submitLabel\":\"Ghi nhận\"},{\"type\":\"List\",\"items\":[\"08:00 — 250 ml nước lọc\",\"10:30 — 250 ml nước lọc\",\"13:00 — 250 ml nước lọc\"]}]}"
+  ]
+}

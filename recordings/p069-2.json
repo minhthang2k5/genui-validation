@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p069-2",
+  "promptId": "p069",
+  "sample": 2,
+  "userPrompt": "Kế hoạch ôn thi cuối kỳ cho 5 môn trong 3 tuần.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3141,
+    "outputTokens": 418,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:44:03.080Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Kế hoạch ôn thi cuối kỳ 3 tuần\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Lịch mẫu cho 5 môn: Toán, Ngữ văn, Tiếng Anh, Vật lý và Hóa học. Mỗi ngày học 2 phiên, mỗi phiên 60–90 phút; dành buổi tối để nghỉ hoặc ôn nhẹ.\",\"variant\":\"body\"},{\"type\":\"Table\",\"columns\":[\"Tuần\",\"Thứ 2\",\"Thứ 3\",\"Thứ 4\",\"Thứ 5\",\"Thứ 6\",\"Cuối tuần\"],\"rows\":[[\"1 · Củng cố\",\"Toán: rà soát kiến thức\",\"Văn: hệ thống tác phẩm\",\"Anh: ngữ pháp\",\"Lý: công thức & dạng bài\",\"Hóa: nền tảng\",\"Ôn Toán, Anh; làm bài tập\"],[\"2 · Luyện tập\",\"Toán: đề theo chuyên đề\",\"Văn: lập dàn ý\",\"Anh: đọc hiểu & viết\",\"Lý: bài tập tổng hợp\",\"Hóa: bài tập tổng hợp\",\"Làm đề Lý, Hóa; chữa lỗi\"],[\"3 · Tổng ôn\",\"Toán: đề thi thử\",\"Văn: viết bài có bấm giờ\",\"Anh: đề thi thử\",\"Lý: đề thi thử\",\"Hóa: đề thi thử\",\"Ôn lỗi sai, công thức; nghỉ ngơi\"] ]},{\"type\":\"List\",\"items\":[\"Mỗi ngày: 10 phút nhắc lại bài cũ trước khi bắt đầu.\",\"Sau mỗi đề: ghi lỗi sai và chọn 2–3 điểm cần cải thiện.\",\"Ngày trước thi: ôn tóm tắt, chuẩn bị đồ dùng và ngủ đủ giấc.\"],\"ordered\":false},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Điều chỉnh thứ tự môn theo lịch thi thực tế; ưu tiên môn còn yếu và xen kẽ môn nặng với môn nhẹ.\"}]}"
+  ]
+}

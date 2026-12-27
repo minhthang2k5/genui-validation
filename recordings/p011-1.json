@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p011-1",
+  "promptId": "p011",
+  "sample": 1,
+  "userPrompt": "Tạo form đăng ký tài khoản gồm họ tên, email và ngày sinh.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3144,
+    "outputTokens": 85,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:39:46.783Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Đăng ký tài khoản\",\"variant\":\"heading\"},{\"type\":\"Form\",\"fields\":[{\"name\":\"fullName\",\"label\":\"Họ và tên\",\"inputType\":\"text\"},{\"name\":\"email\",\"label\":\"Email\",\"inputType\":\"email\"},{\"name\":\"birthDate\",\"label\":\"Ngày sinh\",\"inputType\":\"date\"}],\"submitLabel\":\"Đăng ký\"}]}"
+  ]
+}

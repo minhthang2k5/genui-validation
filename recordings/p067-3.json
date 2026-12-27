@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p067-3",
+  "promptId": "p067",
+  "sample": 3,
+  "userPrompt": "Danh sách việc cần làm trước khi chuyển nhà.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3132,
+    "outputTokens": 288,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:46:48.481Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Việc cần làm trước khi chuyển nhà\",\"variant\":\"heading\"},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Lên kế hoạch sớm để việc chuyển nhà diễn ra nhẹ nhàng và không bỏ sót đồ đạc.\"},{\"type\":\"List\",\"ordered\":true,\"items\":[\"Chốt ngày chuyển nhà và đặt xe vận chuyển\",\"Phân loại đồ đạc: giữ lại, quyên góp, bán hoặc bỏ\",\"Mua thùng carton, băng keo và vật liệu đóng gói\",\"Đóng gói từng phòng, ghi nhãn rõ nội dung và phòng nhận\",\"Bọc riêng đồ dễ vỡ, chuẩn bị túi đồ dùng thiết yếu\",\"Thông báo đổi địa chỉ cho ngân hàng, nơi làm việc và các dịch vụ\",\"Chuyển hoặc đăng ký điện, nước, internet tại nhà mới\",\"Chụp ảnh công tơ điện nước và kiểm tra tình trạng nhà cũ\",\"Dọn vệ sinh nhà cũ và bàn giao chìa khóa\",\"Kiểm tra đồ đạc khi đến nhà mới\"]},{\"type\":\"Card\",\"title\":\"Đồ cần để riêng trong ngày chuyển\",\"body\":\"Giấy tờ quan trọng, thuốc men, sạc điện thoại, nước uống, đồ vệ sinh cá nhân và quần áo thay.\",\"footer\":\"Đựng trong một túi dễ mang theo\"}]}"
+  ]
+}

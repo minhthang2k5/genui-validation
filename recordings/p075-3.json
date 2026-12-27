@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p075-3",
+  "promptId": "p075",
+  "sample": 3,
+  "userPrompt": "Trang so sánh giá một chiếc điện thoại ở 4 cửa hàng.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3135,
+    "outputTokens": 244,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:47:02.807Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"So sánh giá điện thoại\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"iPhone 15 128GB • Giá tham khảo, cập nhật hôm nay\"},{\"type\":\"Table\",\"columns\":[\"Cửa hàng\",\"Giá bán\",\"Tình trạng\",\"Giao hàng\"],\"rows\":[[\"Store A\",\"19.490.000₫\",\"Còn hàng\",\"Miễn phí\"],[\"Store B\",\"19.990.000₫\",\"Còn hàng\",\"Miễn phí\"],[\"Store C\",\"20.290.000₫\",\"Còn hàng\",\"35.000₫\"],[\"Store D\",\"20.490.000₫\",\"Sắp hết hàng\",\"Miễn phí\"]]},{\"type\":\"Alert\",\"level\":\"success\",\"message\":\"Giá tốt nhất: Store A — tiết kiệm đến 1.000.000₫ so với mức giá cao nhất.\"},{\"type\":\"Button\",\"label\":\"Xem ưu đãi tại Store A\",\"variant\":\"primary\"},{\"type\":\"Text\",\"text\":\"Giá có thể thay đổi tùy màu sắc, chương trình khuyến mãi và thời điểm mua.\"}]}"
+  ]
+}

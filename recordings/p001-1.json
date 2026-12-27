@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p001-1",
+  "promptId": "p001",
+  "sample": 1,
+  "userPrompt": "Tạo trang tổng quan doanh thu tháng 11 cho quán cà phê.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3139,
+    "outputTokens": 397,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:39:31.884Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Tổng quan doanh thu tháng 11\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Quán Cà phê Mộc · Tháng 11/2026\"},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Số liệu mẫu tổng hợp từ hoạt động bán hàng trong tháng.\"},{\"type\":\"Card\",\"title\":\"Tổng doanh thu\",\"body\":\"128.500.000 ₫\",\"footer\":\"Tăng 12,4% so với tháng 10\"},{\"type\":\"Card\",\"title\":\"Đơn hàng\",\"body\":\"2.486 đơn\",\"footer\":\"Trung bình 83 đơn mỗi ngày\"},{\"type\":\"Card\",\"title\":\"Giá trị đơn trung bình\",\"body\":\"51.690 ₫\",\"footer\":\"Tăng 3,2% so với tháng trước\"},{\"type\":\"Chart\",\"kind\":\"bar\",\"title\":\"Doanh thu theo tuần (₫)\",\"points\":[{\"label\":\"Tuần 1\",\"value\":28700000},{\"label\":\"Tuần 2\",\"value\":31200000},{\"label\":\"Tuần 3\",\"value\":33400000},{\"label\":\"Tuần 4\",\"value\":35200000}]},{\"type\":\"Table\",\"columns\":[\"Chỉ số\",\"Kết quả\"],\"rows\":[[\"Doanh thu tại quán\",\"82.400.000 ₫\"],[\"Doanh thu mang đi\",\"31.600.000 ₫\"],[\"Doanh thu giao hàng\",\"14.500.000 ₫\"],[\"Ngày doanh thu cao nhất\",\"29/11 · 6.250.000 ₫\"]]},{\"type\":\"List\",\"items\":[\"Cà phê sữa đá — 684 ly\",\"Bạc xỉu — 412 ly\",\"Cà phê đen — 356 ly\"],\"ordered\":true},{\"type\":\"Button\",\"label\":\"Xuất báo cáo tháng 11\",\"variant\":\"primary\"}]}"
+  ]
+}

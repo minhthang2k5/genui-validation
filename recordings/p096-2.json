@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p096-2",
+  "promptId": "p096",
+  "sample": 2,
+  "userPrompt": "Trang bình chọn món ăn trưa cho cả nhóm.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3133,
+    "outputTokens": 262,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:44:54.737Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Bình chọn món ăn trưa\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Cùng chọn món cho bữa trưa hôm nay nhé!\",\"variant\":\"body\"},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Bình chọn kết thúc lúc 11:00. Mỗi người chọn một món.\"},{\"type\":\"List\",\"items\":[\"Cơm gà — 4 lượt\",\"Bún bò — 3 lượt\",\"Phở bò — 2 lượt\",\"Cơm tấm — 1 lượt\"],\"ordered\":false},{\"type\":\"Form\",\"fields\":[{\"name\":\"name\",\"label\":\"Tên của bạn\",\"inputType\":\"text\"},{\"name\":\"lunch\",\"label\":\"Món bạn chọn\",\"inputType\":\"select\",\"options\":[\"Cơm gà\",\"Bún bò\",\"Phở bò\",\"Cơm tấm\"]}],\"submitLabel\":\"Gửi bình chọn\"},{\"type\":\"Chart\",\"kind\":\"bar\",\"title\":\"Kết quả hiện tại\",\"points\":[{\"label\":\"Cơm gà\",\"value\":4},{\"label\":\"Bún bò\",\"value\":3},{\"label\":\"Phở bò\",\"value\":2},{\"label\":\"Cơm tấm\",\"value\":1}]}]}"
+  ]
+}

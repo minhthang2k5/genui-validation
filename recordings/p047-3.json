@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p047-3",
+  "promptId": "p047",
+  "sample": 3,
+  "userPrompt": "Làm trang giới thiệu bản thân của một lập trình viên mới ra trường.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3142,
+    "outputTokens": 365,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:46:15.562Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Xin chào, mình là Minh Anh\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Lập trình viên mới ra trường, yêu thích xây dựng sản phẩm hữu ích và học hỏi công nghệ mới.\"},{\"type\":\"Button\",\"label\":\"Liên hệ với mình\",\"variant\":\"primary\"},{\"type\":\"Card\",\"title\":\"Giới thiệu\",\"body\":\"Mình vừa tốt nghiệp ngành Công nghệ thông tin. Mình có nền tảng về phát triển web, tư duy giải quyết vấn đề và tinh thần chủ động trong công việc.\"},{\"type\":\"Card\",\"title\":\"Kỹ năng\",\"body\":\"JavaScript, TypeScript, React, Node.js, HTML/CSS, Git và làm việc với REST API.\"},{\"type\":\"List\",\"items\":[\"Phát triển giao diện web responsive\",\"Xây dựng API và tích hợp cơ sở dữ liệu\",\"Viết mã dễ đọc, kiểm thử và cộng tác qua Git\"],\"ordered\":false},{\"type\":\"Card\",\"title\":\"Dự án tiêu biểu\",\"body\":\"TaskFlow — ứng dụng quản lý công việc cá nhân với giao diện React, API Node.js và chức năng lọc, tìm kiếm.\",\"footer\":\"Vai trò: phát triển full-stack\"},{\"type\":\"Text\",\"text\":\"Học vấn\",\"variant\":\"heading\"},{\"type\":\"Card\",\"title\":\"Cử nhân Công nghệ thông tin\",\"body\":\"Đại học Công nghệ TP. Hồ Chí Minh · 2022–2026\",\"footer\":\"Tốt nghiệp loại Giỏi\"},{\"type\":\"Text\",\"text\":\"Mình đang tìm kiếm cơ hội đầu tiên để đóng góp và phát triển cùng một đội ngũ sản phẩm.\",\"variant\":\"body\"},{\"type\":\"Button\",\"label\":\"minhanh.dev@example.com\",\"variant\":\"secondary\"}]}"
+  ]
+}

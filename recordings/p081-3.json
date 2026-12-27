@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p081-3",
+  "promptId": "p081",
+  "sample": 3,
+  "userPrompt": "Báo cáo kết quả kinh doanh quý 3 của một cửa hàng sách.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3143,
+    "outputTokens": 373,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:47:13.363Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Báo cáo kết quả kinh doanh quý 3\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Cửa hàng sách Ánh Dương · Tháng 7–9/2026\",\"variant\":\"body\"},{\"type\":\"Alert\",\"level\":\"success\",\"message\":\"Doanh thu quý đạt 540 triệu đồng, tăng 12% so với quý trước.\"},{\"type\":\"Card\",\"title\":\"Tổng quan\",\"body\":\"Doanh thu: 540 triệu đồng\\nChi phí: 405 triệu đồng\\nLợi nhuận: 135 triệu đồng\\nBiên lợi nhuận: 25%\",\"footer\":\"Số liệu mẫu\"},{\"type\":\"Chart\",\"kind\":\"bar\",\"title\":\"Doanh thu theo tháng (triệu đồng)\",\"points\":[{\"label\":\"Tháng 7\",\"value\":165},{\"label\":\"Tháng 8\",\"value\":178},{\"label\":\"Tháng 9\",\"value\":197}]},{\"type\":\"Table\",\"columns\":[\"Chỉ tiêu\",\"Tháng 7\",\"Tháng 8\",\"Tháng 9\",\"Cả quý\"],\"rows\":[[\"Doanh thu (triệu đồng)\",165,178,197,540],[\"Chi phí (triệu đồng)\",128,134,143,405],[\"Lợi nhuận (triệu đồng)\",37,44,54,135],[\"Sách bán ra (cuốn)\",1450,1580,1720,4750]]},{\"type\":\"List\",\"items\":[\"Sách giáo khoa và tham khảo chiếm 42% doanh thu.\",\"Sách văn học chiếm 28%; thiếu nhi và các dòng khác chiếm 30%.\",\"Tháng 9 có doanh thu cao nhất, nhờ mùa tựu trường.\"],\"ordered\":false}]}"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p043-2",
+  "promptId": "p043",
+  "sample": 2,
+  "userPrompt": "Tạo trang câu hỏi thường gặp cho cửa hàng bán giày online.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3137,
+    "outputTokens": 405,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:43:17.546Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Câu hỏi thường gặp\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Thông tin hữu ích về đặt hàng, giao hàng, đổi trả và chăm sóc giày.\"},{\"type\":\"List\",\"items\":[\"Tôi có thể chọn đúng size giày như thế nào? Hãy xem bảng size trên trang sản phẩm và đo chiều dài bàn chân để đối chiếu.\",\"Cửa hàng giao hàng trong bao lâu? Đơn hàng thường được giao trong 2–5 ngày làm việc, tùy khu vực.\",\"Phí giao hàng là bao nhiêu? Phí vận chuyển sẽ được hiển thị khi thanh toán; đơn từ 1.000.000₫ được miễn phí giao hàng.\",\"Tôi có thể đổi size hoặc đổi sản phẩm không? Bạn có thể yêu cầu đổi trong vòng 7 ngày kể từ khi nhận hàng, với sản phẩm chưa qua sử dụng và còn nguyên tem, hộp.\",\"Làm thế nào để theo dõi đơn hàng? Mã vận đơn và liên kết theo dõi sẽ được gửi qua email hoặc tin nhắn sau khi đơn được bàn giao cho đơn vị vận chuyển.\",\"Cửa hàng có nhận thanh toán khi nhận hàng không? Có. Bạn có thể chọn thanh toán khi nhận hàng hoặc thanh toán trực tuyến bằng các phương thức được hỗ trợ.\",\"Làm sao để vệ sinh và bảo quản giày? Lau sạch bằng khăn mềm, để giày khô tự nhiên và tránh phơi trực tiếp dưới nắng gắt.\"],\"ordered\":false},{\"type\":\"Card\",\"title\":\"Cần thêm trợ giúp?\",\"body\":\"Đội ngũ hỗ trợ sẵn sàng giải đáp thắc mắc về sản phẩm và đơn hàng.\",\"footer\":\"Email: hotro@giayonline.vn · Thứ 2–Thứ 7, 8:00–17:00\"},{\"type\":\"Button\",\"label\":\"Liên hệ hỗ trợ\",\"variant\":\"primary\"}]}"
+  ]
+}

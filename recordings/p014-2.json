@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p014-2",
+  "promptId": "p014",
+  "sample": 2,
+  "userPrompt": "Form đăng ký khóa học, cho chọn khóa học và ca học.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3136,
+    "outputTokens": 186,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:42:39.208Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Đăng ký khóa học\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Điền thông tin để chọn khóa học và ca học phù hợp.\",\"variant\":\"body\"},{\"type\":\"Form\",\"fields\":[{\"name\":\"fullName\",\"label\":\"Họ và tên\",\"inputType\":\"text\"},{\"name\":\"email\",\"label\":\"Email\",\"inputType\":\"email\"},{\"name\":\"course\",\"label\":\"Khóa học\",\"inputType\":\"select\",\"options\":[\"Lập trình web cơ bản\",\"Thiết kế UI/UX\",\"Phân tích dữ liệu\"]},{\"name\":\"classTime\",\"label\":\"Ca học\",\"inputType\":\"select\",\"options\":[\"Sáng (08:00–10:00)\",\"Chiều (14:00–16:00)\",\"Tối (19:00–21:00)\"]}],\"submitLabel\":\"Đăng ký\"}]}"
+  ]
+}

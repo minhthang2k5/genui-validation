@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p076-1",
+  "promptId": "p076",
+  "sample": 1,
+  "userPrompt": "Trang đánh giá sản phẩm với điểm trung bình và các nhận xét.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3138,
+    "outputTokens": 291,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:41:28.306Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Đánh giá sản phẩm\",\"variant\":\"heading\"},{\"type\":\"Card\",\"title\":\"Tai nghe không dây SoundBeat Pro\",\"body\":\"Âm thanh sống động, đeo thoải mái và pin dùng lâu. Được khách hàng yêu thích nhờ khả năng chống ồn tốt.\",\"footer\":\"Đã bán 1.248 sản phẩm\"},{\"type\":\"Text\",\"text\":\"Điểm trung bình: 4,7 / 5 ★★★★★\",\"variant\":\"heading\"},{\"type\":\"Chart\",\"kind\":\"bar\",\"title\":\"Phân bố đánh giá\",\"points\":[{\"label\":\"5 sao\",\"value\":82},{\"label\":\"4 sao\",\"value\":13},{\"label\":\"3 sao\",\"value\":3},{\"label\":\"2 sao\",\"value\":1},{\"label\":\"1 sao\",\"value\":1}]},{\"type\":\"Text\",\"text\":\"Nhận xét gần đây\",\"variant\":\"heading\"},{\"type\":\"List\",\"items\":[\"★★★★★ — Minh Anh: Âm thanh rất hay, chống ồn tốt. Pin dùng được gần cả tuần.\",\"★★★★★ — Quốc Bảo: Đeo nhẹ và thoải mái, kết nối nhanh. Đóng gói cẩn thận.\",\"★★★★☆ — Thu Hà: Chất âm tốt, micro rõ. Hộp sạc hơi lớn nhưng nhìn chung rất đáng tiền.\" ]},{\"type\":\"Button\",\"label\":\"Viết nhận xét\",\"variant\":\"primary\"}]}"
+  ]
+}

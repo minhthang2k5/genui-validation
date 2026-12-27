@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p044-2",
+  "promptId": "p044",
+  "sample": 2,
+  "userPrompt": "Trang giới thiệu câu lạc bộ nhiếp ảnh của trường.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3135,
+    "outputTokens": 500,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:43:17.814Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Câu lạc bộ Nhiếp ảnh\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Nhìn thế giới theo cách của bạn — cùng ghi lại những khoảnh khắc đáng nhớ trong và ngoài trường.\",\"variant\":\"body\"},{\"type\":\"Button\",\"label\":\"Đăng ký tham gia\",\"variant\":\"primary\"},{\"type\":\"Card\",\"title\":\"Về chúng mình\",\"body\":\"Một cộng đồng dành cho những bạn yêu nhiếp ảnh, từ người mới bắt đầu đến những tay máy giàu kinh nghiệm. Cùng học hỏi, sáng tạo và kể chuyện bằng hình ảnh.\",\"footer\":\"Gặp gỡ mỗi thứ Sáu · Phòng Truyền thông\"},{\"type\":\"List\",\"items\":[\"Workshop kỹ năng chụp ảnh và chỉnh sửa\",\"Photo walk khám phá khuôn viên trường\",\"Triển lãm ảnh và dự án sáng tạo theo chủ đề\"],\"ordered\":false},{\"type\":\"Text\",\"text\":\"Hoạt động nổi bật\",\"variant\":\"heading\"},{\"type\":\"Table\",\"columns\":[\"Hoạt động\",\"Thời gian\",\"Địa điểm\"],\"rows\":[[\"Workshop: Ánh sáng tự nhiên\",\"Thứ Sáu, 16:00\",\"Phòng Truyền thông\"],[\"Photo walk mùa thu\",\"Thứ Bảy, 08:00\",\"Sân trường\"],[\"Góc ảnh tháng này\",\"Cuối mỗi tháng\",\"Sảnh thư viện\"]]},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Không cần máy ảnh chuyên nghiệp — điện thoại và niềm yêu thích nhiếp ảnh là đủ để bắt đầu.\"},{\"type\":\"Text\",\"text\":\"Đăng ký tham gia\",\"variant\":\"heading\"},{\"type\":\"Form\",\"fields\":[{\"name\":\"name\",\"label\":\"Họ và tên\",\"inputType\":\"text\"},{\"name\":\"email\",\"label\":\"Email\",\"inputType\":\"email\"},{\"name\":\"year\",\"label\":\"Bạn đang học năm\",\"inputType\":\"select\",\"options\":[\"Năm 1\",\"Năm 2\",\"Năm 3\",\"Năm 4\"]},{\"name\":\"experience\",\"label\":\"Kinh nghiệm nhiếp ảnh\",\"inputType\":\"select\",\"options\":[\"Mới bắt đầu\",\"Đã có một chút kinh nghiệm\",\"Đam mê lâu năm\"]}],\"submitLabel\":\"Gửi đăng ký\"},{\"type\":\"Text\",\"text\":\"Theo dõi câu lạc bộ để cập nhật lịch hoạt động và xem ảnh mới nhất!\",\"variant\":\"body\"}]}"
+  ]
+}

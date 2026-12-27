@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p007-3",
+  "promptId": "p007",
+  "sample": 3,
+  "userPrompt": "Cho tôi xem tổng quan chi tiêu gia đình tháng này theo từng nhóm.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3139,
+    "outputTokens": 303,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:45:15.266Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Tổng quan chi tiêu gia đình\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Tháng 12/2026 · Số liệu mẫu\",\"variant\":\"body\"},{\"type\":\"Card\",\"title\":\"Tổng chi tiêu\",\"body\":\"32.500.000 ₫\",\"footer\":\"Tăng 4% so với tháng trước\"},{\"type\":\"Chart\",\"kind\":\"bar\",\"title\":\"Chi tiêu theo nhóm (triệu ₫)\",\"points\":[{\"label\":\"Nhà ở\",\"value\":12},{\"label\":\"Ăn uống\",\"value\":7.5},{\"label\":\"Đi lại\",\"value\":3.2},{\"label\":\"Hóa đơn\",\"value\":2.8},{\"label\":\"Giáo dục\",\"value\":3},{\"label\":\"Khác\",\"value\":4}]},{\"type\":\"Table\",\"columns\":[\"Nhóm chi tiêu\",\"Số tiền\",\"Tỷ trọng\"],\"rows\":[[\"Nhà ở\",\"12.000.000 ₫\",\"36,9%\"],[\"Ăn uống\",\"7.500.000 ₫\",\"23,1%\"],[\"Khác\",\"4.000.000 ₫\",\"12,3%\"],[\"Giáo dục\",\"3.000.000 ₫\",\"9,2%\"],[\"Đi lại\",\"3.200.000 ₫\",\"9,8%\"],[\"Hóa đơn\",\"2.800.000 ₫\",\"8,6%\"]]}]}"
+  ]
+}

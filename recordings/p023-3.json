@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p023-3",
+  "promptId": "p023",
+  "sample": 3,
+  "userPrompt": "Tạo bảng điểm của 8 sinh viên với ba môn học.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3138,
+    "outputTokens": 164,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:45:37.885Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Bảng điểm 8 sinh viên\",\"variant\":\"heading\"},{\"type\":\"Table\",\"columns\":[\"Sinh viên\",\"Toán\",\"Ngữ văn\",\"Tiếng Anh\"],\"rows\":[[\"Nguyễn An\",8.5,7.5,9],[\"Trần Bình\",7,8,7.5],[\"Lê Chi\",9,8.5,8],[\"Phạm Dũng\",6.5,7,8],[\"Hoàng Giang\",8,9,8.5],[\"Vũ Huy\",7.5,6.5,7],[\"Đỗ Lan\",9.5,9,9.5],[\"Bùi Minh\",8,7.5,8]]}]}"
+  ]
+}

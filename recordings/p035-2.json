@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p035-2",
+  "promptId": "p035",
+  "sample": 2,
+  "userPrompt": "Vẽ biểu đồ số bước chân mỗi ngày trong tuần này và nhận xét ngắn.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3142,
+    "outputTokens": 239,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:43:09.412Z",
+  "finishReason": null,
+  "chunks": [
+    "{ \"components\": [ { \"type\": \"Text\", \"text\": \"Số bước chân mỗi ngày trong tuần này\", \"variant\": \"heading\" }, { \"type\": \"Chart\", \"kind\": \"bar\", \"title\": \"Bước chân/ngày\", \"points\": [ { \"label\": \"Thứ 2\", \"value\": 6200 }, { \"label\": \"Thứ 3\", \"value\": 8100 }, { \"label\": \"Thứ 4\", \"value\": 7400 }, { \"label\": \"Thứ 5\", \"value\": 9300 }, { \"label\": \"Thứ 6\", \"value\": 6800 }, { \"label\": \"Thứ 7\", \"value\": 10500 }, { \"label\": \"Chủ nhật\", \"value\": 8700 } ] }, { \"type\": \"Text\", \"text\": \"Bạn đi bộ nhiều nhất vào Thứ 7 (10.500 bước) và ít nhất vào Thứ 2 (6.200 bước). Trung bình khoảng 8.100 bước mỗi ngày.\" } ] }"
+  ]
+}

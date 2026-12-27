@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p090-1",
+  "promptId": "p090",
+  "sample": 1,
+  "userPrompt": "Tổng kết giải bóng đá sinh viên với kết quả và cầu thủ ghi bàn.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3141,
+    "outputTokens": 341,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:41:55.516Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Tổng kết giải bóng đá sinh viên 2026\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Vòng chung kết khép lại với những trận cầu sôi nổi và nhiều bàn thắng đẹp mắt.\"},{\"type\":\"Table\",\"columns\":[\"Trận đấu\",\"Kết quả\",\"Cầu thủ ghi bàn\"],\"rows\":[[\"ĐH Bách khoa – ĐH Kinh tế\",\"2–1\",\"Minh Quân (2); Hoàng Nam\"],[\"ĐH Sư phạm – ĐH Công nghệ\",\"1–3\",\"Gia Huy; Đức Anh (2), Tuấn Kiệt\"],[\"ĐH Bách khoa – ĐH Công nghệ\",\"2–2\",\"Minh Quân, Quốc Bảo; Đức Anh, Tuấn Kiệt\"]]},{\"type\":\"Card\",\"title\":\"Nhà vô địch: ĐH Bách khoa\",\"body\":\"ĐH Bách khoa giành cúp sau trận chung kết hòa 2–2 với ĐH Công nghệ và chiến thắng 4–3 trên loạt sút luân lưu.\",\"footer\":\"Á quân: ĐH Công nghệ\"},{\"type\":\"List\",\"items\":[\"Vua phá lưới: Đức Anh (ĐH Công nghệ) — 5 bàn\",\"Cầu thủ xuất sắc nhất: Minh Quân (ĐH Bách khoa)\",\"Thủ môn xuất sắc nhất: Hải Đăng (ĐH Sư phạm)\"],\"ordered\":false},{\"type\":\"Alert\",\"level\":\"success\",\"message\":\"Giải đấu quy tụ 8 đội, ghi nhận 24 trận và 67 bàn thắng.\"}]}"
+  ]
+}

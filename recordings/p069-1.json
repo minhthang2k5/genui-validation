@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p069-1",
+  "promptId": "p069",
+  "sample": 1,
+  "userPrompt": "Kế hoạch ôn thi cuối kỳ cho 5 môn trong 3 tuần.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3141,
+    "outputTokens": 442,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:41:14.876Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Kế hoạch ôn thi cuối kỳ 3 tuần\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Lịch mẫu cho 5 môn: Toán, Ngữ văn, Tiếng Anh, Vật lý và Hóa học. Mỗi ngày học 2–3 phiên, dành thời gian nghỉ và điều chỉnh theo lịch thi thực tế.\",\"variant\":\"body\"},{\"type\":\"Table\",\"columns\":[\"Tuần\",\"Trọng tâm\",\"Kế hoạch\"],\"rows\":[[\"1\",\"Ôn nền tảng\",\"Mỗi môn 2 buổi: rà soát đề cương, hệ thống kiến thức và ghi lại phần còn yếu.\"],[\"2\",\"Luyện tập chuyên đề\",\"Mỗi môn 2 buổi: làm bài tập theo chủ đề, chữa lỗi và ôn lại nội dung khó.\"],[\"3\",\"Tổng ôn và thi thử\",\"Mỗi môn 1 đề thi thử có bấm giờ; xem lại lỗi, công thức và ý chính trước ngày thi.\"]]},{\"type\":\"List\",\"ordered\":true,\"items\":[\"Thứ Hai: Toán và Tiếng Anh\",\"Thứ Ba: Ngữ văn và Vật lý\",\"Thứ Tư: Hóa học và Toán\",\"Thứ Năm: Tiếng Anh và Vật lý\",\"Thứ Sáu: Ngữ văn và Hóa học\",\"Thứ Bảy: Ôn môn yếu nhất, làm bài tổng hợp\",\"Chủ Nhật: Nghỉ ngơi hoặc ôn nhẹ 30–45 phút\"]},{\"type\":\"Card\",\"title\":\"Khung học mỗi ngày\",\"body\":\"3 phiên, mỗi phiên 50 phút, nghỉ 10 phút giữa các phiên. Bắt đầu bằng môn khó hoặc phần cần tập trung nhất; cuối ngày dành 15 phút tự kiểm tra kiến thức.\",\"footer\":\"Ngủ đủ và giữ ít nhất nửa ngày nghỉ mỗi tuần.\"},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Ưu tiên môn thi sớm và phần kiến thức còn yếu; nếu lịch thi khác nhau, chuyển các buổi ôn tương ứng lên trước.\"}]}"
+  ]
+}

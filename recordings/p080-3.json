@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p080-3",
+  "promptId": "p080",
+  "sample": 3,
+  "userPrompt": "Trang lịch sử mua hàng của một khách quen.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3134,
+    "outputTokens": 428,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:47:10.865Z",
+  "finishReason": null,
+  "chunks": [
+    "{ \"components\": [ { \"type\": \"Text\", \"text\": \"Lịch sử mua hàng\", \"variant\": \"heading\" }, { \"type\": \"Text\", \"text\": \"Khách quen · Nguyễn Minh Anh\", \"variant\": \"body\" }, { \"type\": \"Card\", \"title\": \"Tổng quan khách hàng\", \"body\": \"12 đơn hàng · Tổng chi tiêu 8.450.000 ₫ · Đơn gần nhất: 20/12/2026\", \"footer\": \"Hạng thành viên: Vàng\" }, { \"type\": \"Alert\", \"level\": \"success\", \"message\": \"Khách hàng thân thiết — tích lũy thêm 1.550.000 ₫ để lên hạng Kim Cương.\" }, { \"type\": \"Table\", \"columns\": [ \"Mã đơn\", \"Ngày mua\", \"Sản phẩm\", \"Tổng tiền\", \"Trạng thái\" ], \"rows\": [ [ \"DH-1208\", \"20/12/2026\", \"Cà phê Arabica 500g\", \"680.000 ₫\", \"Đã giao\" ], [ \"DH-1176\", \"05/12/2026\", \"Máy xay cà phê\", \"2.450.000 ₫\", \"Đã giao\" ], [ \"DH-1132\", \"18/11/2026\", \"Cà phê blend 1kg\", \"920.000 ₫\", \"Đã giao\" ], [ \"DH-1094\", \"02/11/2026\", \"Bộ lọc và giấy lọc\", \"350.000 ₫\", \"Đã giao\" ], [ \"DH-1041\", \"15/10/2026\", \"Cà phê Ethiopia 500g\", \"780.000 ₫\", \"Đã giao\" ] ] }, { \"type\": \"Button\", \"label\": \"Xem tất cả đơn hàng\", \"variant\": \"primary\" } ] }"
+  ]
+}

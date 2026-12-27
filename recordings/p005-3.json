@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p005-3",
+  "promptId": "p005",
+  "sample": 3,
+  "userPrompt": "Làm trang tổng quan lớp học: sĩ số, điểm trung bình từng môn, học sinh cần chú ý.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3147,
+    "outputTokens": 302,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:45:08.928Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Tổng quan lớp học\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Tình hình học tập và sĩ số học kỳ I\",\"variant\":\"body\"},{\"type\":\"Card\",\"title\":\"Sĩ số lớp 10A1\",\"body\":\"36 học sinh · 18 nam · 18 nữ\",\"footer\":\"Cập nhật ngày 27/12/2026\"},{\"type\":\"Chart\",\"kind\":\"bar\",\"title\":\"Điểm trung bình từng môn\",\"points\":[{\"label\":\"Toán\",\"value\":7.8},{\"label\":\"Ngữ văn\",\"value\":7.2},{\"label\":\"Tiếng Anh\",\"value\":8.1},{\"label\":\"Vật lý\",\"value\":7.5},{\"label\":\"Hóa học\",\"value\":7.6}]},{\"type\":\"Alert\",\"level\":\"warning\",\"message\":\"Có 3 học sinh cần được quan tâm và hỗ trợ thêm.\"},{\"type\":\"Table\",\"columns\":[\"Học sinh\",\"Lý do cần chú ý\",\"Đề xuất\"],\"rows\":[[\"Nguyễn Minh An\",\"Điểm Toán dưới 5\",\"Trao đổi và phụ đạo\"],[\"Trần Gia Bảo\",\"Nghỉ học 4 buổi\",\"Liên hệ gia đình\"],[\"Lê Phương Chi\",\"Điểm giảm ở nhiều môn\",\"Theo dõi tiến độ học tập\"]]},{\"type\":\"Button\",\"label\":\"Xem danh sách học sinh\",\"variant\":\"primary\"}]}"
+  ]
+}

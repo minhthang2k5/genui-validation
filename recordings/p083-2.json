@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p083-2",
+  "promptId": "p083",
+  "sample": 2,
+  "userPrompt": "Báo cáo lượng rác thải nhựa của một phường trong năm.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3140,
+    "outputTokens": 404,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:44:29.848Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Báo cáo rác thải nhựa năm 2026\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Tổng hợp lượng rác thải nhựa phát sinh và thu gom tại phường theo từng quý.\",\"variant\":\"body\"},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Số liệu dưới đây là mẫu minh họa, đơn vị tính: tấn.\"},{\"type\":\"Card\",\"title\":\"Tổng lượng phát sinh\",\"body\":\"120 tấn\",\"footer\":\"Ước tính cả năm 2026\"},{\"type\":\"Card\",\"title\":\"Đã thu gom, tái chế\",\"body\":\"78 tấn\",\"footer\":\"Đạt 65% lượng phát sinh\"},{\"type\":\"Chart\",\"kind\":\"bar\",\"title\":\"Rác thải nhựa theo quý (tấn)\",\"points\":[{\"label\":\"Quý I\",\"value\":26},{\"label\":\"Quý II\",\"value\":29},{\"label\":\"Quý III\",\"value\":31},{\"label\":\"Quý IV\",\"value\":34}]},{\"type\":\"Table\",\"columns\":[\"Quý\",\"Phát sinh (tấn)\",\"Thu gom, tái chế (tấn)\",\"Tỷ lệ thu gom\"],\"rows\":[[\"Quý I\",26,17,\"65%\"],[\"Quý II\",29,19,\"66%\"],[\"Quý III\",31,20,\"65%\"],[\"Quý IV\",34,22,\"65%\"],[\"Cả năm\",120,78,\"65%\"]]},{\"type\":\"List\",\"items\":[\"Quý IV có lượng phát sinh cao nhất: 34 tấn.\",\"Còn khoảng 42 tấn chưa được thu gom, tái chế theo số liệu mẫu.\",\"Ưu tiên tuyên truyền phân loại tại nguồn và tăng điểm thu gom nhựa tái chế.\"],\"ordered\":false},{\"type\":\"Button\",\"label\":\"Xuất báo cáo\",\"variant\":\"primary\"}]}"
+  ]
+}

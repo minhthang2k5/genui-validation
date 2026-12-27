@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p095-2",
+  "promptId": "p095",
+  "sample": 2,
+  "userPrompt": "Theo dõi cây cảnh trong nhà.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3132,
+    "outputTokens": 428,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:44:53.654Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Theo dõi cây cảnh trong nhà\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Quản lý lịch chăm sóc và theo dõi tình trạng cây của bạn.\",\"variant\":\"body\"},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Hôm nay có 2 cây cần được tưới nước.\"},{\"type\":\"Card\",\"title\":\"Monstera\",\"body\":\"Vị trí: Phòng khách\\nTình trạng: Khỏe mạnh\\nTưới lần cuối: 24/12/2026\",\"footer\":\"Tưới nước sau 2 ngày\"},{\"type\":\"Card\",\"title\":\"Lưỡi hổ\",\"body\":\"Vị trí: Phòng ngủ\\nTình trạng: Khỏe mạnh\\nTưới lần cuối: 20/12/2026\",\"footer\":\"Đến lịch tưới hôm nay\"},{\"type\":\"Card\",\"title\":\"Trầu bà\",\"body\":\"Vị trí: Góc làm việc\\nTình trạng: Cần chú ý\\nTưới lần cuối: 19/12/2026\",\"footer\":\"Kiểm tra độ ẩm đất\"},{\"type\":\"Table\",\"columns\":[\"Cây\",\"Lịch tưới\",\"Lần tưới gần nhất\",\"Trạng thái\"],\"rows\":[[\"Monstera\",\"Mỗi 7 ngày\",\"24/12/2026\",\"Khỏe mạnh\"],[\"Lưỡi hổ\",\"Mỗi 10 ngày\",\"20/12/2026\",\"Đến lịch\"],[\"Trầu bà\",\"Mỗi 7 ngày\",\"19/12/2026\",\"Cần kiểm tra\"]]},{\"type\":\"Form\",\"fields\":[{\"name\":\"plantName\",\"label\":\"Tên cây\",\"inputType\":\"text\"},{\"name\":\"location\",\"label\":\"Vị trí đặt cây\",\"inputType\":\"text\"},{\"name\":\"wateringInterval\",\"label\":\"Chu kỳ tưới (ngày)\",\"inputType\":\"number\"},{\"name\":\"lastWatered\",\"label\":\"Ngày tưới gần nhất\",\"inputType\":\"date\"}],\"submitLabel\":\"Thêm cây\"}]}"
+  ]
+}

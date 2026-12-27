@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p049-1",
+  "promptId": "p049",
+  "sample": 1,
+  "userPrompt": "Tạo trang thông báo tuyển thực tập sinh marketing.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3135,
+    "outputTokens": 482,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:40:41.889Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Cơ hội thực tập Marketing\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Bạn yêu thích sáng tạo nội dung, tìm hiểu khách hàng và muốn biến ý tưởng thành chiến dịch thực tế? Hãy gia nhập đội ngũ của chúng tôi!\",\"variant\":\"body\"},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Đang tuyển Thực tập sinh Marketing — làm việc tại TP. Hồ Chí Minh, linh hoạt theo lịch học.\"},{\"type\":\"Card\",\"title\":\"Bạn sẽ làm gì?\",\"body\":\"Hỗ trợ lên ý tưởng và sản xuất nội dung cho các kênh mạng xã hội; tìm hiểu xu hướng, đối tượng khách hàng; phối hợp triển khai chiến dịch và theo dõi kết quả.\",\"footer\":\"Được hướng dẫn trực tiếp bởi đội ngũ Marketing.\"},{\"type\":\"Card\",\"title\":\"Chúng tôi tìm kiếm\",\"body\":\"Sinh viên yêu thích Marketing hoặc Truyền thông; chủ động, ham học hỏi, giao tiếp tốt. Biết sử dụng Canva hoặc có kinh nghiệm quản lý mạng xã hội là một lợi thế.\",\"footer\":\"Không yêu cầu kinh nghiệm — thái độ và tinh thần học hỏi là quan trọng nhất.\"},{\"type\":\"List\",\"items\":[\"Hỗ trợ thực tập: 3.000.000 đồng/tháng\",\"Thời gian: 3–5 ngày/tuần, linh hoạt theo lịch học\",\"Thời lượng: tối thiểu 3 tháng\",\"Cơ hội tham gia chiến dịch thực tế và nhận chứng nhận thực tập\"],\"ordered\":false},{\"type\":\"Text\",\"text\":\"Ứng tuyển ngay\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Gửi thông tin để chúng tôi liên hệ và trao đổi thêm về vị trí.\",\"variant\":\"body\"},{\"type\":\"Form\",\"fields\":[{\"name\":\"fullName\",\"label\":\"Họ và tên\",\"inputType\":\"text\"},{\"name\":\"email\",\"label\":\"Email\",\"inputType\":\"email\"},{\"name\":\"phone\",\"label\":\"Số điện thoại\",\"inputType\":\"text\"},{\"name\":\"availability\",\"label\":\"Thời gian có thể bắt đầu\",\"inputType\":\"date\"}],\"submitLabel\":\"Gửi hồ sơ\"},{\"type\":\"Text\",\"text\":\"Hạn nhận hồ sơ: 31/01/2027 · Email: tuyendung@example.com\",\"variant\":\"body\"}]}"
+  ]
+}

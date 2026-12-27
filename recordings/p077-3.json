@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p077-3",
+  "promptId": "p077",
+  "sample": 3,
+  "userPrompt": "Trang bán vé hòa nhạc với các hạng ghế.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3137,
+    "outputTokens": 276,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:47:04.986Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Vé hòa nhạc mùa hè 2027\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Chọn hạng vé phù hợp và đặt chỗ ngay hôm nay.\"},{\"type\":\"Card\",\"title\":\"VIP\",\"body\":\"Khu vực gần sân khấu, lối vào ưu tiên và quà lưu niệm độc quyền.\",\"footer\":\"2.500.000₫ / vé\"},{\"type\":\"Card\",\"title\":\"Vàng\",\"body\":\"Chỗ ngồi trung tâm, tầm nhìn đẹp và lối vào riêng.\",\"footer\":\"1.500.000₫ / vé\"},{\"type\":\"Card\",\"title\":\"Tiêu chuẩn\",\"body\":\"Khu vực khán đài với trải nghiệm hòa nhạc trọn vẹn.\",\"footer\":\"800.000₫ / vé\"},{\"type\":\"Form\",\"fields\":[{\"name\":\"ticketTier\",\"label\":\"Hạng vé\",\"inputType\":\"select\",\"options\":[\"VIP — 2.500.000₫\",\"Vàng — 1.500.000₫\",\"Tiêu chuẩn — 800.000₫\"]},{\"name\":\"quantity\",\"label\":\"Số lượng vé\",\"inputType\":\"number\"},{\"name\":\"email\",\"label\":\"Email nhận vé\",\"inputType\":\"email\"}],\"submitLabel\":\"Đặt vé ngay\"}]}"
+  ]
+}

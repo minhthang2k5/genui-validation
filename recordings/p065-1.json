@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p065-1",
+  "promptId": "p065",
+  "sample": 1,
+  "userPrompt": "Lên lịch tập gym 5 buổi một tuần.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3136,
+    "outputTokens": 341,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:41:05.807Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Lịch tập gym 5 buổi/tuần\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Lịch mẫu cân bằng giữa các nhóm cơ; dành thứ Tư và Chủ Nhật để nghỉ hoặc vận động nhẹ.\"},{\"type\":\"Table\",\"columns\":[\"Ngày\",\"Nhóm cơ\",\"Bài tập gợi ý\"],\"rows\":[[\"Thứ Hai\",\"Ngực, tay sau\",\"Đẩy ngực nằm, đẩy ngực dốc, ép ngực, kéo cáp tay sau\"],[\"Thứ Ba\",\"Lưng, tay trước\",\"Kéo xô, chèo cáp, chèo tạ đơn, cuốn tay trước\"],[\"Thứ Tư\",\"Nghỉ\",\"Đi bộ nhẹ, giãn cơ\"],[\"Thứ Năm\",\"Chân, mông\",\"Squat, Romanian deadlift, leg press, hip thrust, nâng bắp chân\"],[\"Thứ Sáu\",\"Vai, bụng\",\"Đẩy vai, nâng vai ngang, nâng vai sau, plank, gập bụng\"],[\"Thứ Bảy\",\"Toàn thân\",\"Deadlift nhẹ, kéo xô, đẩy ngực, split squat, bài tập core\"],[\"Chủ Nhật\",\"Nghỉ\",\"Phục hồi, ngủ đủ và uống đủ nước\"]]}},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Mỗi bài 3 hiệp, khoảng 8–12 lần lặp; khởi động 5–10 phút và chọn mức tạ giữ được kỹ thuật tốt. Điều chỉnh theo thể lực, ưu tiên nghỉ nếu đau bất thường.\"}]}"
+  ]
+}

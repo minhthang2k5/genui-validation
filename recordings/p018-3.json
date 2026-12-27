@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p018-3",
+  "promptId": "p018",
+  "sample": 3,
+  "userPrompt": "Tạo form thêm sản phẩm mới vào kho với tên, giá, số lượng và danh mục.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3144,
+    "outputTokens": 135,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:45:32.324Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Thêm sản phẩm mới vào kho\",\"variant\":\"heading\"},{\"type\":\"Form\",\"fields\":[{\"name\":\"ten_san_pham\",\"label\":\"Tên sản phẩm\",\"inputType\":\"text\"},{\"name\":\"gia\",\"label\":\"Giá (₫)\",\"inputType\":\"number\"},{\"name\":\"so_luong\",\"label\":\"Số lượng\",\"inputType\":\"number\"},{\"name\":\"danh_muc\",\"label\":\"Danh mục\",\"inputType\":\"select\",\"options\":[\"Điện tử\",\"Gia dụng\",\"Thời trang\",\"Thực phẩm\",\"Khác\"]}],\"submitLabel\":\"Thêm sản phẩm\"}]}"
+  ]
+}

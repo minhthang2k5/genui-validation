@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p080-1",
+  "promptId": "p080",
+  "sample": 1,
+  "userPrompt": "Trang lịch sử mua hàng của một khách quen.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3132,
+    "outputTokens": 299,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:41:35.526Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Lịch sử mua hàng\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Khách quen · Nguyễn Minh Anh · Thành viên Vàng\",\"variant\":\"body\"},{\"type\":\"Card\",\"title\":\"Tổng quan mua sắm\",\"body\":\"Tổng chi tiêu: 12.450.000 ₫\\nĐơn hàng: 18\\nGiá trị đơn trung bình: 691.667 ₫\",\"footer\":\"Khách hàng từ tháng 03/2024\"},{\"type\":\"Table\",\"columns\":[\"Mã đơn\",\"Ngày mua\",\"Sản phẩm\",\"Tổng tiền\",\"Trạng thái\"],\"rows\":[[\"DH-2048\",\"20/12/2026\",\"Máy xay mini, bình giữ nhiệt\",850000,\"Đã giao\"],[\"DH-1987\",\"02/12/2026\",\"Bộ hộp đựng thực phẩm\",420000,\"Đã giao\"],[\"DH-1873\",\"18/11/2026\",\"Nồi chiên không dầu\",2150000,\"Đã giao\"],[\"DH-1751\",\"29/10/2026\",\"Ấm siêu tốc\",690000,\"Đã giao\"],[\"DH-1612\",\"12/10/2026\",\"Máy lọc không khí\",3890000,\"Đã giao\"]]},{\"type\":\"Button\",\"label\":\"Xem thêm đơn hàng\",\"variant\":\"secondary\"}]}"
+  ]
+}

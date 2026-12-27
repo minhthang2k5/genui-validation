@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p028-2",
+  "promptId": "p028",
+  "sample": 2,
+  "userPrompt": "Lập bảng lịch chiếu phim cuối tuần của một rạp.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3138,
+    "outputTokens": 217,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:42:58.146Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Lịch chiếu phim cuối tuần\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Thứ Bảy & Chủ Nhật · Rạp Ánh Sao\",\"variant\":\"body\"},{\"type\":\"Table\",\"columns\":[\"Phim\",\"Ngày\",\"Giờ chiếu\",\"Phòng\",\"Định dạng\"],\"rows\":[[\"Hành Trình Sao Băng\",\"Thứ Bảy\",\"09:00\",\"1\",\"2D\"],[\"Bí Mật Khu Rừng\",\"Thứ Bảy\",\"13:30\",\"2\",\"3D\"],[\"Thành Phố Trên Mây\",\"Thứ Bảy\",\"19:00\",\"1\",\"2D\"],[\"Bí Mật Khu Rừng\",\"Chủ Nhật\",\"10:00\",\"2\",\"3D\"],[\"Hành Trình Sao Băng\",\"Chủ Nhật\",\"15:00\",\"1\",\"2D\"],[\"Thành Phố Trên Mây\",\"Chủ Nhật\",\"20:00\",\"3\",\"IMAX\"]]}]}"
+  ]
+}

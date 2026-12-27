@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p081-1",
+  "promptId": "p081",
+  "sample": 1,
+  "userPrompt": "Báo cáo kết quả kinh doanh quý 3 của một cửa hàng sách.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3139,
+    "outputTokens": 378,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:41:36.592Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Báo cáo kết quả kinh doanh quý 3 — Cửa hàng sách\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Số liệu mẫu | Thời gian: 01/07–30/09/2026\"},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Doanh thu tăng trưởng nhờ sách giáo khoa, sách thiếu nhi và chương trình ưu đãi mùa tựu trường.\"},{\"type\":\"Table\",\"columns\":[\"Chỉ tiêu\",\"Quý 3\",\"So với quý 2\"],\"rows\":[[\"Doanh thu\",485000000,\"+12%\"],[\"Giá vốn hàng bán\",291000000,\"+9%\"],[\"Lợi nhuận gộp\",194000000,\"+17%\"],[\"Chi phí vận hành\",126000000,\"+6%\"],[\"Lợi nhuận ròng\",68000000,\"+22%\"]]},{\"type\":\"Chart\",\"kind\":\"bar\",\"title\":\"Doanh thu theo tháng (triệu đồng)\",\"points\":[{\"label\":\"Tháng 7\",\"value\":145},{\"label\":\"Tháng 8\",\"value\":158},{\"label\":\"Tháng 9\",\"value\":182}]},{\"type\":\"Card\",\"title\":\"Tóm tắt\",\"body\":\"Cửa hàng đạt doanh thu 485 triệu đồng và lợi nhuận ròng 68 triệu đồng trong quý 3. Biên lợi nhuận gộp đạt khoảng 40%.\",\"footer\":\"Số liệu minh họa\"},{\"type\":\"List\",\"items\":[\"Sách giáo khoa và dụng cụ học tập là nhóm bán chạy nhất.\",\"Doanh thu tháng 9 cao nhất, đạt 182 triệu đồng.\",\"Chi phí vận hành tăng chậm hơn doanh thu, hỗ trợ cải thiện lợi nhuận.\"],\"ordered\":false}]}"
+  ]
+}

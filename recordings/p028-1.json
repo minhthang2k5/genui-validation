@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p028-1",
+  "promptId": "p028",
+  "sample": 1,
+  "userPrompt": "Lập bảng lịch chiếu phim cuối tuần của một rạp.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3138,
+    "outputTokens": 260,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:40:11.257Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Lịch chiếu phim cuối tuần\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Rạp Ánh Sao • Thứ Bảy & Chủ Nhật, 28–29/12/2026\",\"variant\":\"body\"},{\"type\":\"Table\",\"columns\":[\"Phim\",\"Thể loại\",\"Thứ Bảy\",\"Chủ Nhật\",\"Phòng\"],\"rows\":[[\"Hành Trình Sao Băng\",\"Phiêu lưu\",\"09:00, 14:00, 19:30\",\"10:00, 15:00, 20:00\",\"1\"],[\"Bí Mật Khu Vườn\",\"Hoạt hình\",\"09:30, 13:30, 17:30\",\"09:30, 13:30, 17:30\",\"2\"],[\"Đêm Thành Phố\",\"Tâm lý\",\"11:00, 16:00, 21:00\",\"11:00, 16:00, 21:00\",\"3\"],[\"Đại Chiến Robot\",\"Hành động\",\"10:30, 15:30, 20:30\",\"10:30, 15:30, 20:30\",\"4\"]]}]}"
+  ]
+}

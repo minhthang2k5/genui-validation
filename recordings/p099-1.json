@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p099-1",
+  "promptId": "p099",
+  "sample": 1,
+  "userPrompt": "Ứng dụng ghi lại thói quen đọc sách.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3135,
+    "outputTokens": 350,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:42:11.778Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Theo dõi thói quen đọc sách\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Ghi lại tiến độ mỗi ngày và duy trì nhịp đọc đều đặn.\",\"variant\":\"body\"},{\"type\":\"Card\",\"title\":\"Hôm nay\",\"body\":\"Bạn đã đọc 25 phút. Thêm một buổi đọc nữa để hoàn thành mục tiêu 30 phút!\",\"footer\":\"Chuỗi hiện tại: 5 ngày\"},{\"type\":\"Button\",\"label\":\"Ghi buổi đọc\",\"variant\":\"primary\"},{\"type\":\"Chart\",\"kind\":\"bar\",\"title\":\"Số phút đọc trong tuần\",\"points\":[{\"label\":\"T2\",\"value\":20},{\"label\":\"T3\",\"value\":35},{\"label\":\"T4\",\"value\":15},{\"label\":\"T5\",\"value\":40},{\"label\":\"T6\",\"value\":25},{\"label\":\"T7\",\"value\":50},{\"label\":\"CN\",\"value\":25}]},{\"type\":\"Table\",\"columns\":[\"Sách\",\"Tiến độ\",\"Thời gian đọc\"],\"rows\":[[\"Đắc nhân tâm\",\"120/320 trang\",\"25 phút\"],[\"Nhà giả kim\",\"80/208 trang\",\"15 phút\"],[\"Tư duy nhanh và chậm\",\"45/512 trang\",\"10 phút\"]]},{\"type\":\"Form\",\"fields\":[{\"name\":\"book\",\"label\":\"Tên sách\",\"inputType\":\"text\"},{\"name\":\"pages\",\"label\":\"Số trang đã đọc\",\"inputType\":\"number\"},{\"name\":\"minutes\",\"label\":\"Thời gian đọc (phút)\",\"inputType\":\"number\"},{\"name\":\"date\",\"label\":\"Ngày đọc\",\"inputType\":\"date\"}],\"submitLabel\":\"Lưu tiến độ\"}]}"
+  ]
+}

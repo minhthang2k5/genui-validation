@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p051-3",
+  "promptId": "p051",
+  "sample": 3,
+  "userPrompt": "Hiển thị thông báo thanh toán thành công kèm chi tiết đơn hàng.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3142,
+    "outputTokens": 153,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:46:24.645Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Thanh toán thành công\",\"variant\":\"heading\"},{\"type\":\"Alert\",\"level\":\"success\",\"message\":\"Cảm ơn bạn! Thanh toán đã được xác nhận và đơn hàng đang được chuẩn bị.\"},{\"type\":\"Card\",\"title\":\"Chi tiết đơn hàng\",\"body\":\"Mã đơn: DH-20261227-0842\\nNgày đặt: 27/12/2026\\nSản phẩm: Tai nghe Bluetooth × 1\\nTạm tính: 850.000 ₫\\nPhí giao hàng: 30.000 ₫\\nTổng thanh toán: 880.000 ₫\",\"footer\":\"Phương thức thanh toán: Thẻ ngân hàng\"}]}"
+  ]
+}

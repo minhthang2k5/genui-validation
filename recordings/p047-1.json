@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p047-1",
+  "promptId": "p047",
+  "sample": 1,
+  "userPrompt": "Làm trang giới thiệu bản thân của một lập trình viên mới ra trường.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3140,
+    "outputTokens": 434,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:40:39.578Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Xin chào, mình là Minh\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Lập trình viên mới ra trường, yêu thích xây dựng sản phẩm web hữu ích và không ngừng học hỏi.\",\"variant\":\"body\"},{\"type\":\"Button\",\"label\":\"Liên hệ với mình\",\"variant\":\"primary\"},{\"type\":\"Card\",\"title\":\"Giới thiệu\",\"body\":\"Mình vừa tốt nghiệp ngành Công nghệ thông tin. Mình có nền tảng về phát triển web, làm việc nhóm và giải quyết vấn đề; hiện đang tìm cơ hội đầu tiên để phát triển sự nghiệp.\",\"footer\":\"TP. Hồ Chí Minh\"},{\"type\":\"Text\",\"text\":\"Kỹ năng\",\"variant\":\"heading\"},{\"type\":\"List\",\"items\":[\"JavaScript, HTML và CSS\",\"React và xây dựng giao diện responsive\",\"Node.js và REST API cơ bản\",\"Git, làm việc nhóm và giao tiếp\"],\"ordered\":false},{\"type\":\"Text\",\"text\":\"Dự án tiêu biểu\",\"variant\":\"heading\"},{\"type\":\"Card\",\"title\":\"Ứng dụng quản lý công việc\",\"body\":\"Ứng dụng web giúp người dùng tạo, theo dõi và sắp xếp công việc. Xây dựng giao diện bằng React và kết nối API để lưu dữ liệu.\",\"footer\":\"React · Node.js · REST API\"},{\"type\":\"Card\",\"title\":\"Website giới thiệu sản phẩm\",\"body\":\"Thiết kế website responsive với bố cục rõ ràng, tối ưu trải nghiệm trên điện thoại và máy tính.\",\"footer\":\"HTML · CSS · JavaScript\"},{\"type\":\"Text\",\"text\":\"Học vấn\",\"variant\":\"heading\"},{\"type\":\"Card\",\"title\":\"Cử nhân Công nghệ thông tin\",\"body\":\"Tốt nghiệp năm 2026. Tập trung vào phát triển phần mềm và ứng dụng web.\",\"footer\":\"Đại học tại Việt Nam\"},{\"type\":\"Text\",\"text\":\"Kết nối\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Email: minh.dev@example.com · GitHub: github.com/minh-dev · LinkedIn: linkedin.com/in/minh-dev\",\"variant\":\"body\"}]}"
+  ]
+}

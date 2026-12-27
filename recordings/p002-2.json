@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p002-2",
+  "promptId": "p002",
+  "sample": 2,
+  "userPrompt": "Làm dashboard theo dõi đơn hàng hôm nay của một shop quần áo online.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3142,
+    "outputTokens": 480,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:42:19.099Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Dashboard đơn hàng hôm nay\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Cập nhật lúc 14:30 · Chủ nhật, 27/12/2026\",\"variant\":\"body\"},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Bạn có 128 đơn hàng mới hôm nay. 12 đơn đang chờ xác nhận.\"},{\"type\":\"Card\",\"title\":\"Tổng đơn hàng\",\"body\":\"128 đơn\",\"footer\":\"+18% so với hôm qua\"},{\"type\":\"Card\",\"title\":\"Doanh thu hôm nay\",\"body\":\"32.450.000 ₫\",\"footer\":\"Giá trị trung bình: 253.516 ₫/đơn\"},{\"type\":\"Card\",\"title\":\"Chờ xử lý\",\"body\":\"12 đơn\",\"footer\":\"Cần xác nhận và đóng gói\"},{\"type\":\"Card\",\"title\":\"Đã giao cho đơn vị vận chuyển\",\"body\":\"76 đơn\",\"footer\":\"Đang trên đường đến khách\"},{\"type\":\"Chart\",\"kind\":\"bar\",\"title\":\"Đơn hàng theo khung giờ\",\"points\":[{\"label\":\"08:00\",\"value\":9},{\"label\":\"10:00\",\"value\":18},{\"label\":\"12:00\",\"value\":24},{\"label\":\"14:00\",\"value\":31},{\"label\":\"16:00\",\"value\":27},{\"label\":\"18:00\",\"value\":19}]},{\"type\":\"Table\",\"columns\":[\"Mã đơn\",\"Khách hàng\",\"Sản phẩm\",\"Tổng tiền\",\"Trạng thái\"],\"rows\":[[\"DH-260127\",\"Nguyễn Minh Anh\",\"Áo sơ mi linen\",\"459.000 ₫\",\"Chờ xác nhận\"],[\"DH-260126\",\"Trần Thu Hà\",\"Váy midi hoa\",\"689.000 ₫\",\"Đang đóng gói\"],[\"DH-260125\",\"Lê Hoàng Nam\",\"Áo thun basic × 2\",\"398.000 ₫\",\"Đang giao\"],[\"DH-260124\",\"Phạm Ngọc Mai\",\"Quần jeans ống rộng\",\"599.000 ₫\",\"Đang giao\"],[\"DH-260123\",\"Đỗ Thanh Tâm\",\"Áo khoác denim\",\"899.000 ₫\",\"Hoàn tất\"]]},{\"type\":\"Button\",\"label\":\"Xem tất cả đơn hàng\",\"variant\":\"primary\"}]}"
+  ]
+}

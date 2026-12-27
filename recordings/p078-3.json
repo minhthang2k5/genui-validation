@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p078-3",
+  "promptId": "p078",
+  "sample": 3,
+  "userPrompt": "Trang cho thuê xe máy, có bảng giá và form đặt xe.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3136,
+    "outputTokens": 275,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:47:09.501Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Thuê xe máy dễ dàng\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Chọn xe phù hợp, đặt nhanh và nhận xe ngay tại điểm hẹn.\"},{\"type\":\"Table\",\"columns\":[\"Loại xe\",\"Giá/ngày\",\"Giá/tuần\"],\"rows\":[[\"Xe số phổ thông\",\"120.000đ\",\"700.000đ\"],[\"Xe tay ga\",\"180.000đ\",\"1.050.000đ\"],[\"Xe côn tay\",\"250.000đ\",\"1.500.000đ\"] ]},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Giá đã bao gồm mũ bảo hiểm. Vui lòng mang theo CCCD và bằng lái khi nhận xe.\"},{\"type\":\"Form\",\"fields\":[{\"name\":\"name\",\"label\":\"Họ và tên\",\"inputType\":\"text\"},{\"name\":\"phone\",\"label\":\"Số điện thoại\",\"inputType\":\"text\"},{\"name\":\"vehicle\",\"label\":\"Loại xe\",\"inputType\":\"select\",\"options\":[\"Xe số phổ thông\",\"Xe tay ga\",\"Xe côn tay\"]},{\"name\":\"pickupDate\",\"label\":\"Ngày nhận xe\",\"inputType\":\"date\"},{\"name\":\"days\",\"label\":\"Số ngày thuê\",\"inputType\":\"number\"}],\"submitLabel\":\"Đặt xe ngay\"}]}"
+  ]
+}

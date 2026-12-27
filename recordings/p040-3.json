@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p040-3",
+  "promptId": "p040",
+  "sample": 3,
+  "userPrompt": "Vẽ biểu đồ lượng mưa theo tháng, đánh dấu tháng mưa nhiều nhất bằng một ghi chú.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3144,
+    "outputTokens": 214,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:46:01.817Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Lượng mưa theo tháng (mm)\",\"variant\":\"heading\"},{\"type\":\"Chart\",\"kind\":\"bar\",\"title\":\"Lượng mưa trung bình\",\"points\":[{\"label\":\"Tháng 1\",\"value\":22},{\"label\":\"Tháng 2\",\"value\":18},{\"label\":\"Tháng 3\",\"value\":35},{\"label\":\"Tháng 4\",\"value\":68},{\"label\":\"Tháng 5\",\"value\":145},{\"label\":\"Tháng 6\",\"value\":210},{\"label\":\"Tháng 7\",\"value\":265},{\"label\":\"Tháng 8\",\"value\":290},{\"label\":\"Tháng 9\",\"value\":240},{\"label\":\"Tháng 10\",\"value\":125},{\"label\":\"Tháng 11\",\"value\":55},{\"label\":\"Tháng 12\",\"value\":28}]},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Ghi chú: Tháng 8 mưa nhiều nhất, với lượng mưa 290 mm.\"}]}"
+  ]
+}

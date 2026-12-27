@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p074-2",
+  "promptId": "p074",
+  "sample": 2,
+  "userPrompt": "Trang thanh toán gồm thông tin giao hàng và tóm tắt đơn.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3139,
+    "outputTokens": 255,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:44:13.707Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Thanh toán\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Thông tin giao hàng\",\"variant\":\"heading\"},{\"type\":\"Form\",\"fields\":[{\"name\":\"fullName\",\"label\":\"Họ và tên\",\"inputType\":\"text\"},{\"name\":\"email\",\"label\":\"Email\",\"inputType\":\"email\"},{\"name\":\"phone\",\"label\":\"Số điện thoại\",\"inputType\":\"text\"},{\"name\":\"address\",\"label\":\"Địa chỉ giao hàng\",\"inputType\":\"text\"},{\"name\":\"city\",\"label\":\"Tỉnh/Thành phố\",\"inputType\":\"select\",\"options\":[\"Hồ Chí Minh\",\"Hà Nội\",\"Đà Nẵng\",\"Cần Thơ\"]}],\"submitLabel\":\"Tiếp tục thanh toán\"},{\"type\":\"Text\",\"text\":\"Tóm tắt đơn hàng\",\"variant\":\"heading\"},{\"type\":\"Table\",\"columns\":[\"Sản phẩm\",\"Số lượng\",\"Thành tiền\"],\"rows\":[[\"Áo thun cotton\",\"2\",\"398.000₫\"],[\"Túi tote canvas\",\"1\",\"149.000₫\"],[\"Phí giao hàng\",\"—\",\"25.000₫\"],[\"Tổng cộng\",\"—\",\"572.000₫\"]]}]}"
+  ]
+}

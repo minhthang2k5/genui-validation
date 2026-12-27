@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p087-1",
+  "promptId": "p087",
+  "sample": 1,
+  "userPrompt": "Báo cáo tồn kho cuối tháng kèm đề xuất nhập hàng.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3139,
+    "outputTokens": 466,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:41:48.447Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Báo cáo tồn kho cuối tháng\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Thời điểm chốt: 30/11/2026 · Đề xuất nhập hàng dựa trên tồn kho hiện tại và nhu cầu dự kiến 30 ngày tới.\"},{\"type\":\"Alert\",\"level\":\"warning\",\"message\":\"Có 2 mặt hàng dưới mức tồn kho an toàn, cần ưu tiên đặt hàng.\"},{\"type\":\"Table\",\"columns\":[\"Mặt hàng\",\"Tồn kho\",\"Tồn an toàn\",\"Nhu cầu 30 ngày\",\"Đề xuất nhập\"],\"rows\":[[\"Cà phê rang xay 500g\",42,60,95,53],[\"Trà xanh túi lọc\",118,80,70,0],[\"Sữa đặc lon\",26,40,85,59],[\"Ly giấy 500ml\",240,150,180,0],[\"Đường túi 1kg\",55,50,65,10]]},{\"type\":\"Chart\",\"kind\":\"bar\",\"title\":\"Tồn kho hiện tại theo mặt hàng\",\"points\":[{\"label\":\"Cà phê\",\"value\":42},{\"label\":\"Trà xanh\",\"value\":118},{\"label\":\"Sữa đặc\",\"value\":26},{\"label\":\"Ly giấy\",\"value\":240},{\"label\":\"Đường\",\"value\":55}]},{\"type\":\"Card\",\"title\":\"Tổng quan\",\"body\":\"5 mặt hàng được rà soát. Tổng đề xuất nhập: 122 đơn vị. Ưu tiên cà phê rang xay và sữa đặc do tồn kho thấp hơn mức an toàn.\",\"footer\":\"Số liệu minh họa; điều chỉnh theo quy cách đóng gói và thời gian giao hàng thực tế.\"},{\"type\":\"List\",\"items\":[\"Đặt 53 gói cà phê rang xay 500g.\",\"Đặt 59 lon sữa đặc.\",\"Đặt 10 túi đường 1kg; có thể gộp đơn nếu nhà cung cấp yêu cầu số lượng tối thiểu.\"],\"ordered\":true},{\"type\":\"Button\",\"label\":\"Tạo đề nghị nhập hàng\",\"variant\":\"primary\"},{\"type\":\"Button\",\"label\":\"Xuất báo cáo\",\"variant\":\"secondary\"}]}"
+  ]
+}

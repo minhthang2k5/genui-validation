@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p029-3",
+  "promptId": "p029",
+  "sample": 3,
+  "userPrompt": "Bảng kê hóa đơn điện 6 tháng gần nhất gồm số kWh và số tiền.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3143,
+    "outputTokens": 147,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:45:44.628Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Bảng kê hóa đơn điện 6 tháng gần nhất\",\"variant\":\"heading\"},{\"type\":\"Table\",\"columns\":[\"Tháng\",\"Điện năng tiêu thụ (kWh)\",\"Số tiền (đồng)\"],\"rows\":[[\"Tháng 7/2026\",238,521400],[\"Tháng 8/2026\",251,554800],[\"Tháng 9/2026\",226,495600],[\"Tháng 10/2026\",264,583200],[\"Tháng 11/2026\",247,545300],[\"Tháng 12/2026\",279,618500]]}]}"
+  ]
+}

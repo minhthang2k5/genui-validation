@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p081-2",
+  "promptId": "p081",
+  "sample": 2,
+  "userPrompt": "Báo cáo kết quả kinh doanh quý 3 của một cửa hàng sách.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3141,
+    "outputTokens": 355,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:44:26.095Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Báo cáo kết quả kinh doanh quý 3\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Cửa hàng sách • Tháng 7–9/2026\"},{\"type\":\"Alert\",\"level\":\"success\",\"message\":\"Doanh thu quý đạt 480 triệu đồng, tăng 12% so với quý trước.\"},{\"type\":\"Card\",\"title\":\"Tổng quan\",\"body\":\"Doanh thu: 480 triệu đồng\\nChi phí: 350 triệu đồng\\nLợi nhuận: 130 triệu đồng\",\"footer\":\"Biên lợi nhuận: 27,1%\"},{\"type\":\"Chart\",\"kind\":\"bar\",\"title\":\"Doanh thu theo tháng (triệu đồng)\",\"points\":[{\"label\":\"Tháng 7\",\"value\":145},{\"label\":\"Tháng 8\",\"value\":158},{\"label\":\"Tháng 9\",\"value\":177}]},{\"type\":\"Table\",\"columns\":[\"Chỉ số\",\"Quý 3\",\"So với quý 2\"],\"rows\":[[\"Số đơn hàng\",3200,\"+9%\"],[\"Giá trị đơn trung bình\",150000,\"+3%\"],[\"Sách bán ra\",4100,\"+11%\"],[\"Lợi nhuận gộp\",210000000,\"+14%\"]]},{\"type\":\"List\",\"items\":[\"Thể loại bán chạy: văn học, kỹ năng sống và thiếu nhi.\",\"Tháng 9 có doanh thu cao nhất, đạt 177 triệu đồng.\",\"Chi phí nhập hàng chiếm tỷ trọng lớn nhất trong tổng chi phí.\",\"Đề xuất tăng cường ưu đãi sách thiếu nhi và bán theo bộ trong quý 4.\"],\"ordered\":false}]}"
+  ]
+}

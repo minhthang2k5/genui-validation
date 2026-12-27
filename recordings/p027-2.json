@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p027-2",
+  "promptId": "p027",
+  "sample": 2,
+  "userPrompt": "Bảng xếp hạng 6 đội bóng với số trận, thắng, hòa, thua và điểm.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3147,
+    "outputTokens": 167,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:42:56.706Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Bảng xếp hạng bóng đá\",\"variant\":\"heading\"},{\"type\":\"Table\",\"columns\":[\"Hạng\",\"Đội bóng\",\"Số trận\",\"Thắng\",\"Hòa\",\"Thua\",\"Điểm\"],\"rows\":[[1,\"Hà Nội FC\",10,7,2,1,23],[2,\"Thể Công - Viettel\",10,6,3,1,21],[3,\"Nam Định\",10,6,2,2,20],[4,\"Công An Hà Nội\",10,5,2,3,17],[5,\"Bình Định\",10,3,3,4,12],[6,\"Hoàng Anh Gia Lai\",10,1,2,7,5]]}]}"
+  ]
+}

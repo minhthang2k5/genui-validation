@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p064-1",
+  "promptId": "p064",
+  "sample": 1,
+  "userPrompt": "Kế hoạch tổ chức sinh nhật cho bé 5 tuổi, có chi phí dự kiến.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3143,
+    "outputTokens": 474,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:41:05.345Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Kế hoạch sinh nhật bé 5 tuổi\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Quy mô dự kiến: 15 bé và 20 người lớn · Thời lượng: 3 giờ · Địa điểm: tại nhà\",\"variant\":\"body\"},{\"type\":\"Card\",\"title\":\"Lịch trình gợi ý\",\"body\":\"15:00–15:30: Đón khách, chơi tự do\\n15:30–16:00: Trò chơi vận động và giao lưu\\n16:00–16:30: Ăn nhẹ, chụp ảnh\\n16:30–17:00: Thổi nến, hát mừng sinh nhật\\n17:00–18:00: Dùng tiệc, trao quà và kết thúc\",\"footer\":\"Chọn trò chơi ngắn, an toàn và phù hợp với trẻ 5 tuổi.\"},{\"type\":\"Table\",\"columns\":[\"Hạng mục\",\"Dự kiến (VNĐ)\"],\"rows\":[[\"Bánh sinh nhật\",\"700.000\"],[\"Đồ ăn nhẹ và nước uống\",\"2.500.000\"],[\"Trang trí bóng, phông nền\",\"1.200.000\"],[\"Quà nhỏ cho khách\",\"750.000\"],[\"Đồ dùng trò chơi, vật dụng tiệc\",\"500.000\"],[\"Chụp ảnh hoặc thuê thiết bị\",\"800.000\"],[\"Dự phòng phát sinh\",\"600.000\"],[\"Tổng cộng\",\"7.050.000\"]]},{\"type\":\"List\",\"items\":[\"Gửi lời mời trước 1–2 tuần, xác nhận số khách trước 3 ngày.\",\"Kiểm tra dị ứng thực phẩm và chuẩn bị khu vực vui chơi an toàn.\",\"Đặt bánh, mua đồ trang trí và quà nhỏ trước 3–5 ngày.\",\"Chuẩn bị nến số 5, bật lửa, khăn giấy và túi đựng quà.\",\"Có thể giảm chi phí bằng cách tự trang trí và nhờ người thân chụp ảnh.\"],\"ordered\":true},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Chi phí là ước tính tham khảo cho tiệc tại nhà; giá thực tế thay đổi theo địa phương, số khách và lựa chọn dịch vụ.\"}]}"
+  ]
+}

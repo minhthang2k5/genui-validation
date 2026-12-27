@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p063-2",
+  "promptId": "p063",
+  "sample": 2,
+  "userPrompt": "Lập thực đơn ăn uống cho 7 ngày.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3137,
+    "outputTokens": 386,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:43:52.919Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Thực đơn ăn uống 7 ngày\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Gợi ý cân bằng với món Việt quen thuộc; khẩu phần điều chỉnh theo nhu cầu cá nhân.\",\"variant\":\"body\"},{\"type\":\"Table\",\"columns\":[\"Ngày\",\"Bữa sáng\",\"Bữa trưa\",\"Bữa tối\"],\"rows\":[[\"Thứ 2\",\"Phở gà, trái cây\",\"Cơm, cá kho, rau luộc, canh bí\",\"Ức gà áp chảo, khoai lang, salad\"],[\"Thứ 3\",\"Yến mạch sữa, chuối\",\"Cơm, thịt nạc rim, canh rau ngót\",\"Đậu hũ sốt cà, cơm gạo lứt, rau xào\"],[\"Thứ 4\",\"Bánh mì trứng, dưa leo\",\"Bún thịt nướng, nhiều rau sống\",\"Cá hấp gừng, cơm, canh cải\"],[\"Thứ 5\",\"Sữa chua, granola, trái cây\",\"Cơm, tôm rim, canh chua\",\"Bò xào rau củ, cơm\"],[\"Thứ 6\",\"Bún riêu, rau sống\",\"Cơm, gà luộc, rau củ luộc\",\"Trứng hấp, đậu hũ, canh nấm\"],[\"Thứ 7\",\"Khoai lang, trứng luộc, sữa\",\"Cơm, cá chiên áp chảo, canh mồng tơi\",\"Miến gà, rau xanh\"],[\"Chủ nhật\",\"Phở bò, rau thơm\",\"Cơm, thịt heo nạc, canh bí đỏ\",\"Salad cá ngừ, bánh mì nguyên cám\"]]}]}"
+  ]
+}

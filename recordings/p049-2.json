@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p049-2",
+  "promptId": "p049",
+  "sample": 2,
+  "userPrompt": "Tạo trang thông báo tuyển thực tập sinh marketing.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3133,
+    "outputTokens": 565,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:43:29.706Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"CƠ HỘI THỰC TẬP MARKETING\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Gia nhập đội ngũ sáng tạo của chúng tôi — cùng học hỏi, thử nghiệm và tạo nên những chiến dịch ý nghĩa.\",\"variant\":\"body\"},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Đang nhận hồ sơ đến hết ngày 31/01/2027.\"},{\"type\":\"Card\",\"title\":\"Thực tập sinh Marketing\",\"body\":\"Bạn sẽ hỗ trợ xây dựng nội dung, nghiên cứu khách hàng và triển khai các chiến dịch trên mạng xã hội. Chưa có nhiều kinh nghiệm? Đừng lo, chúng tôi sẵn sàng hướng dẫn!\",\"footer\":\"Địa điểm: TP. Hồ Chí Minh · Hình thức: Toàn thời gian\"},{\"type\":\"Text\",\"text\":\"Bạn sẽ làm gì?\",\"variant\":\"heading\"},{\"type\":\"List\",\"items\":[\"Lên ý tưởng và viết nội dung cho các kênh mạng xã hội\",\"Hỗ trợ chuẩn bị và theo dõi chiến dịch marketing\",\"Tìm hiểu xu hướng thị trường và tổng hợp insight khách hàng\",\"Phối hợp cùng các thành viên trong nhóm sáng tạo\"],\"ordered\":false},{\"type\":\"Text\",\"text\":\"Chúng tôi tìm kiếm\",\"variant\":\"heading\"},{\"type\":\"List\",\"items\":[\"Sinh viên năm cuối hoặc mới tốt nghiệp ngành Marketing, Truyền thông hay lĩnh vực liên quan\",\"Có khả năng viết và giao tiếp tốt\",\"Chủ động, ham học hỏi và làm việc nhóm hiệu quả\",\"Biết sử dụng Canva hoặc các công cụ mạng xã hội là một lợi thế\"],\"ordered\":false},{\"type\":\"Card\",\"title\":\"Quyền lợi\",\"body\":\"Được hướng dẫn trực tiếp, tham gia dự án thực tế, phát triển kỹ năng chuyên môn và nhận hỗ trợ thực tập.\",\"footer\":\"Thời gian: 3 tháng · Có cơ hội trở thành nhân viên chính thức\"},{\"type\":\"Text\",\"text\":\"Ứng tuyển ngay\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Gửi thông tin của bạn, chúng tôi sẽ liên hệ nếu hồ sơ phù hợp.\",\"variant\":\"body\"},{\"type\":\"Form\",\"fields\":[{\"name\":\"fullName\",\"label\":\"Họ và tên\",\"inputType\":\"text\"},{\"name\":\"email\",\"label\":\"Email\",\"inputType\":\"email\"},{\"name\":\"phone\",\"label\":\"Số điện thoại\",\"inputType\":\"text\"},{\"name\":\"experience\",\"label\":\"Bạn biết đến cơ hội này qua đâu?\",\"inputType\":\"select\",\"options\":[\"Facebook\",\"LinkedIn\",\"Bạn bè giới thiệu\",\"Khác\"]}],\"submitLabel\":\"Gửi hồ sơ\"},{\"type\":\"Button\",\"label\":\"Ứng tuyển ngay\",\"variant\":\"primary\"}]}"
+  ]
+}

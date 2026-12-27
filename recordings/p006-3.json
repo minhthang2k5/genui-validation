@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p006-3",
+  "promptId": "p006",
+  "sample": 3,
+  "userPrompt": "Tạo dashboard cho chủ phòng gym xem số hội viên mới theo tháng.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3141,
+    "outputTokens": 288,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:45:14.816Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Dashboard hội viên mới\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Thống kê số hội viên đăng ký theo tháng trong năm 2026.\"},{\"type\":\"Chart\",\"kind\":\"bar\",\"title\":\"Hội viên mới theo tháng\",\"points\":[{\"label\":\"Tháng 1\",\"value\":42},{\"label\":\"Tháng 2\",\"value\":38},{\"label\":\"Tháng 3\",\"value\":51},{\"label\":\"Tháng 4\",\"value\":47},{\"label\":\"Tháng 5\",\"value\":63},{\"label\":\"Tháng 6\",\"value\":58},{\"label\":\"Tháng 7\",\"value\":71},{\"label\":\"Tháng 8\",\"value\":66},{\"label\":\"Tháng 9\",\"value\":74},{\"label\":\"Tháng 10\",\"value\":69},{\"label\":\"Tháng 11\",\"value\":82},{\"label\":\"Tháng 12\",\"value\":77}]},{\"type\":\"Card\",\"title\":\"Tổng hội viên mới\",\"body\":\"738 hội viên\",\"footer\":\"Tính từ tháng 1 đến tháng 12 năm 2026\"},{\"type\":\"Card\",\"title\":\"Tháng cao nhất\",\"body\":\"82 hội viên\",\"footer\":\"Tháng 11\"},{\"type\":\"Card\",\"title\":\"Trung bình mỗi tháng\",\"body\":\"61,5 hội viên\",\"footer\":\"Dựa trên 12 tháng\"}]}"
+  ]
+}

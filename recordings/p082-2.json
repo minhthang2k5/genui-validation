@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p082-2",
+  "promptId": "p082",
+  "sample": 2,
+  "userPrompt": "Báo cáo khảo sát 200 sinh viên về việc đi làm thêm.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3138,
+    "outputTokens": 488,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:44:26.460Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Báo cáo khảo sát việc đi làm thêm\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Khảo sát mẫu 200 sinh viên về tình hình, thời lượng và lý do đi làm thêm.\",\"variant\":\"body\"},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Số liệu dưới đây là mẫu minh họa, có thể điều chỉnh theo kết quả khảo sát thực tế.\"},{\"type\":\"Card\",\"title\":\"Tóm tắt\",\"body\":\"120 sinh viên (60%) đang đi làm thêm; 80 sinh viên (40%) chưa đi làm. Trong nhóm đang làm, thu nhập trung bình khoảng 3,2 triệu đồng/tháng.\"},{\"type\":\"Table\",\"columns\":[\"Tình trạng\",\"Số sinh viên\",\"Tỷ lệ\"],\"rows\":[[\"Đang đi làm thêm\",120,\"60%\"],[\"Chưa đi làm thêm\",80,\"40%\"],[\"Tổng cộng\",200,\"100%\"]]},{\"type\":\"Chart\",\"kind\":\"bar\",\"title\":\"Lý do đi làm thêm (trong 120 sinh viên đang làm)\",\"points\":[{\"label\":\"Tăng thu nhập\",\"value\":52},{\"label\":\"Tích lũy kinh nghiệm\",\"value\":38},{\"label\":\"Trang trải học phí\",\"value\":20},{\"label\":\"Lý do khác\",\"value\":10}]},{\"type\":\"Table\",\"columns\":[\"Thời lượng làm/tuần\",\"Số sinh viên\",\"Tỷ lệ trong nhóm đang làm\"],\"rows\":[[\"Dưới 10 giờ\",36,\"30%\"],[\"10–20 giờ\",60,\"50%\"],[\"Trên 20 giờ\",24,\"20%\"]]},{\"type\":\"List\",\"items\":[\"Đa số sinh viên đi làm thêm từ 10–20 giờ mỗi tuần.\",\"Tăng thu nhập là lý do phổ biến nhất.\",\"Cần cân bằng lịch làm với việc học và nghỉ ngơi.\"],\"ordered\":false},{\"type\":\"Text\",\"text\":\"Kết luận và đề xuất\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Việc làm thêm giúp sinh viên cải thiện tài chính và tích lũy kinh nghiệm. Nhà trường có thể tăng cường tư vấn tìm việc phù hợp, đồng thời khuyến khích sinh viên theo dõi thời gian làm để hạn chế ảnh hưởng đến học tập.\",\"variant\":\"body\"}]}"
+  ]
+}

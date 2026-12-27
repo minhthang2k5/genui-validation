@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p025-3",
+  "promptId": "p025",
+  "sample": 3,
+  "userPrompt": "Bảng danh sách 10 nhân viên gồm mã, họ tên, phòng ban và ngày vào làm.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3143,
+    "outputTokens": 259,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:45:43.651Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Danh sách nhân viên\",\"variant\":\"heading\"},{\"type\":\"Table\",\"columns\":[\"Mã nhân viên\",\"Họ tên\",\"Phòng ban\",\"Ngày vào làm\"],\"rows\":[[\"NV001\",\"Nguyễn Minh Anh\",\"Kinh doanh\",\"2021-03-15\"],[\"NV002\",\"Trần Quốc Bảo\",\"Kỹ thuật\",\"2020-07-20\"],[\"NV003\",\"Lê Thu Hà\",\"Nhân sự\",\"2022-01-10\"],[\"NV004\",\"Phạm Hoàng Nam\",\"Tài chính\",\"2019-11-05\"],[\"NV005\",\"Vũ Ngọc Lan\",\"Marketing\",\"2023-04-18\"],[\"NV006\",\"Đặng Tuấn Kiệt\",\"Kỹ thuật\",\"2021-09-01\"],[\"NV007\",\"Bùi Thanh Tâm\",\"Kinh doanh\",\"2020-12-14\"],[\"NV008\",\"Hoàng Gia Huy\",\"Vận hành\",\"2022-06-27\"],[\"NV009\",\"Đỗ Khánh Linh\",\"Nhân sự\",\"2023-02-06\"],[\"NV010\",\"Ngô Đức Thịnh\",\"Tài chính\",\"2018-08-13\"]]}]}"
+  ]
+}

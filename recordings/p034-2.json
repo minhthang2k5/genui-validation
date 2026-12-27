@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p034-2",
+  "promptId": "p034",
+  "sample": 2,
+  "userPrompt": "Biểu đồ so sánh dân số 5 thành phố lớn.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3140,
+    "outputTokens": 126,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:43:06.749Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"So sánh dân số 5 thành phố lớn\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Số liệu mẫu, đơn vị: triệu người\",\"variant\":\"body\"},{\"type\":\"Chart\",\"kind\":\"bar\",\"title\":\"Dân số theo thành phố\",\"points\":[{\"label\":\"Tokyo\",\"value\":37.2},{\"label\":\"Delhi\",\"value\":33.8},{\"label\":\"Thượng Hải\",\"value\":29.2},{\"label\":\"Dhaka\",\"value\":23.9},{\"label\":\"São Paulo\",\"value\":22.8}]}]}"
+  ]
+}

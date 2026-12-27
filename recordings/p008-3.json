@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p008-3",
+  "promptId": "p008",
+  "sample": 3,
+  "userPrompt": "Làm trang theo dõi tiến độ dự án phần mềm gồm việc đã xong, đang làm và bị trễ.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3147,
+    "outputTokens": 351,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:45:15.383Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Theo dõi tiến độ dự án\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Tổng quan công việc và các hạng mục cần chú ý\",\"variant\":\"body\"},{\"type\":\"Alert\",\"level\":\"warning\",\"message\":\"Có 2 công việc đang bị trễ. Vui lòng kiểm tra và cập nhật kế hoạch.\"},{\"type\":\"Table\",\"columns\":[\"Công việc\",\"Trạng thái\",\"Người phụ trách\",\"Hạn hoàn thành\"],\"rows\":[[\"Thiết kế API đăng nhập\",\"Đã xong\",\"Minh Anh\",\"20/12/2026\"],[\"Xây dựng giao diện dashboard\",\"Đang làm\",\"Quốc Bảo\",\"30/12/2026\"],[\"Tích hợp thanh toán\",\"Bị trễ\",\"Thanh Hà\",\"22/12/2026\"],[\"Kiểm thử phân quyền\",\"Bị trễ\",\"Gia Huy\",\"24/12/2026\"],[\"Tối ưu truy vấn dữ liệu\",\"Đang làm\",\"Phương Linh\",\"02/01/2027\"]]},{\"type\":\"Chart\",\"kind\":\"bar\",\"title\":\"Tiến độ công việc\",\"points\":[{\"label\":\"Đã xong\",\"value\":8},{\"label\":\"Đang làm\",\"value\":5},{\"label\":\"Bị trễ\",\"value\":2}]},{\"type\":\"Card\",\"title\":\"Tóm tắt dự án\",\"body\":\"15 công việc tổng cộng: 8 đã xong, 5 đang làm và 2 bị trễ.\",\"footer\":\"Cập nhật lần cuối: 27/12/2026\"},{\"type\":\"Button\",\"label\":\"Cập nhật tiến độ\",\"variant\":\"primary\"}]}"
+  ]
+}

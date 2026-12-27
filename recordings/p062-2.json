@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p062-2",
+  "promptId": "p062",
+  "sample": 2,
+  "userPrompt": "Tạo danh sách đồ cần mang khi đi cắm trại.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3136,
+    "outputTokens": 194,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:43:52.306Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Danh sách đồ cần mang khi đi cắm trại\",\"variant\":\"heading\"},{\"type\":\"List\",\"items\":[\"Lều, cọc và bạt trải\",\"Túi ngủ, gối nhỏ và chăn mỏng\",\"Đèn pin hoặc đèn đội đầu, kèm pin dự phòng\",\"Nước uống và bình đựng nước\",\"Đồ ăn, đồ nấu nướng và dụng cụ ăn uống\",\"Bật lửa hoặc diêm chống nước\",\"Quần áo phù hợp thời tiết, áo mưa và giày thoải mái\",\"Bộ sơ cứu, thuốc cá nhân và thuốc chống côn trùng\",\"Kem chống nắng, mũ và kính râm\",\"Điện thoại, sạc dự phòng và bản đồ\",\"Túi đựng rác\",\"Giấy tờ tùy thân và tiền mặt\"],\"ordered\":false}]}"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p050-1",
+  "promptId": "p050",
+  "sample": 1,
+  "userPrompt": "Làm trang giới thiệu tour Phú Quốc 3 ngày 2 đêm.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3143,
+    "outputTokens": 535,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:40:42.200Z",
+  "finishReason": null,
+  "chunks": [
+    "{ \"components\": [ { \"type\": \"Text\", \"text\": \"Khám phá Phú Quốc\", \"variant\": \"heading\" }, { \"type\": \"Text\", \"text\": \"Tour 3 ngày 2 đêm · Biển xanh, cát trắng và những trải nghiệm đáng nhớ\", \"variant\": \"body\" }, { \"type\": \"Button\", \"label\": \"Đặt tour ngay\", \"variant\": \"primary\" }, { \"type\": \"Card\", \"title\": \"Trải nghiệm nổi bật\", \"body\": \"Thư giãn trên bãi Sao, khám phá quần đảo An Thới, ghé thăm nhà thùng nước mắm và thưởng thức hải sản địa phương.\", \"footer\": \"Khởi hành hằng tuần · Nhóm từ 2 khách\" }, { \"type\": \"Text\", \"text\": \"Lịch trình dự kiến\", \"variant\": \"heading\" }, { \"type\": \"Table\", \"columns\": [ \"Ngày\", \"Lịch trình\" ], \"rows\": [ [ \"Ngày 1\", \"Đón khách · Dinh Cậu · Chợ đêm Phú Quốc\" ], [ \"Ngày 2\", \"Khám phá Nam đảo · Bãi Sao · Cáp treo Hòn Thơm\" ], [ \"Ngày 3\", \"Tham quan cơ sở đặc sản · Mua sắm · Tiễn khách\" ] ] }, { \"type\": \"Card\", \"title\": \"Giá tour tham khảo\", \"body\": \"Từ 3.290.000₫/khách\", \"footer\": \"Bao gồm khách sạn 2 đêm, xe tham quan và hướng dẫn viên\" }, { \"type\": \"Alert\", \"level\": \"info\", \"message\": \"Giá có thể thay đổi theo ngày khởi hành và hạng khách sạn. Liên hệ để nhận lịch trống mới nhất.\" }, { \"type\": \"Form\", \"fields\": [ { \"name\": \"name\", \"label\": \"Họ và tên\", \"inputType\": \"text\" }, { \"name\": \"phone\", \"label\": \"Số điện thoại\", \"inputType\": \"text\" }, { \"name\": \"departureDate\", \"label\": \"Ngày khởi hành mong muốn\", \"inputType\": \"date\" }, { \"name\": \"guests\", \"label\": \"Số khách\", \"inputType\": \"number\" } ], \"submitLabel\": \"Nhận tư vấn & báo giá\" } ] }"
+  ]
+}

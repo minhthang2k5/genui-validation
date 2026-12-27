@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p041-2",
+  "promptId": "p041",
+  "sample": 2,
+  "userPrompt": "Tạo trang giới thiệu một quán ăn gia đình ở Hội An.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3137,
+    "outputTokens": 262,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:43:16.684Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Bếp Nhà Hội An\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Món ngon quê nhà, ấm lòng như bữa cơm gia đình giữa phố cổ.\"},{\"type\":\"Card\",\"title\":\"Hương vị Hội An thân thuộc\",\"body\":\"Thưởng thức cao lầu, cơm gà Hội An và những món nhà nấu từ nguyên liệu tươi mỗi ngày. Không gian mộc mạc, gần gũi, phù hợp cho cả gia đình.\",\"footer\":\"📍 12 Trần Phú, Hội An · Mở cửa 10:00–21:30\"},{\"type\":\"List\",\"items\":[\"Cao lầu đặc biệt — 65.000đ\",\"Cơm gà Hội An — 55.000đ\",\"Mâm cơm gia đình — từ 220.000đ\"],\"ordered\":false},{\"type\":\"Alert\",\"level\":\"success\",\"message\":\"Chào mừng bạn ghé Bếp Nhà — đặt bàn trước để gia đình mình có chỗ ngồi thật thoải mái nhé!\"},{\"type\":\"Button\",\"label\":\"Đặt bàn ngay\",\"variant\":\"primary\"},{\"type\":\"Button\",\"label\":\"Xem thực đơn\",\"variant\":\"secondary\"}]}"
+  ]
+}

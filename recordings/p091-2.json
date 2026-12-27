@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p091-2",
+  "promptId": "p091",
+  "sample": 2,
+  "userPrompt": "Tôi muốn theo dõi việc uống nước mỗi ngày.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3132,
+    "outputTokens": 250,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:44:47.080Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Theo dõi uống nước\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Ghi lại lượng nước uống hôm nay và xây dựng thói quen đều đặn.\",\"variant\":\"body\"},{\"type\":\"Card\",\"title\":\"Mục tiêu hôm nay\",\"body\":\"Đã uống 1.200 ml / 2.000 ml\",\"footer\":\"Còn 800 ml để đạt mục tiêu\"},{\"type\":\"Chart\",\"kind\":\"bar\",\"title\":\"Lượng nước trong tuần (ml)\",\"points\":[{\"label\":\"T2\",\"value\":1800},{\"label\":\"T3\",\"value\":2100},{\"label\":\"T4\",\"value\":1500},{\"label\":\"T5\",\"value\":2000},{\"label\":\"T6\",\"value\":1200},{\"label\":\"T7\",\"value\":1700},{\"label\":\"CN\",\"value\":1200}]},{\"type\":\"Form\",\"fields\":[{\"name\":\"amount\",\"label\":\"Lượng nước (ml)\",\"inputType\":\"number\"},{\"name\":\"time\",\"label\":\"Thời gian\",\"inputType\":\"text\"}],\"submitLabel\":\"Ghi nhận\"},{\"type\":\"Button\",\"label\":\"Thêm 250 ml\",\"variant\":\"primary\"}]}"
+  ]
+}

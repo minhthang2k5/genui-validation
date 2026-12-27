@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p066-1",
+  "promptId": "p066",
+  "sample": 1,
+  "userPrompt": "Lập kế hoạch tiết kiệm 50 triệu trong một năm.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3138,
+    "outputTokens": 493,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:41:10.030Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Kế hoạch tiết kiệm 50 triệu trong 12 tháng\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Mục tiêu: dành ra khoảng 4,17 triệu đồng mỗi tháng. Nếu thu nhập không đều, hãy ưu tiên mức tối thiểu 4 triệu và bù phần còn thiếu vào tháng có thu nhập tốt.\",\"variant\":\"body\"},{\"type\":\"Card\",\"title\":\"Mục tiêu theo quý\",\"body\":\"Quý 1: 12,5 triệu • Quý 2: 25 triệu lũy kế • Quý 3: 37,5 triệu lũy kế • Quý 4: 50 triệu lũy kế\",\"footer\":\"Tự động chuyển tiền tiết kiệm ngay sau ngày nhận lương.\"},{\"type\":\"Table\",\"columns\":[\"Tháng\",\"Tiết kiệm tháng này\",\"Lũy kế\"],\"rows\":[[\"1\",4170000,4170000],[\"2\",4170000,8340000],[\"3\",4170000,12510000],[\"4\",4170000,16680000],[\"5\",4170000,20850000],[\"6\",4170000,25020000],[\"7\",4170000,29190000],[\"8\",4170000,33360000],[\"9\",4170000,37530000],[\"10\",4170000,41700000],[\"11\",4170000,45870000],[\"12\",4130000,50000000]]},{\"type\":\"List\",\"items\":[\"Tách tài khoản tiết kiệm khỏi tài khoản chi tiêu; đặt lệnh chuyển tự động khoảng 4,17 triệu đồng/tháng.\",\"Theo dõi chi tiêu trong 30 ngày, đặt hạn mức cho ăn uống, mua sắm và giải trí.\",\"Dành tiền thưởng hoặc thu nhập thêm để bù tháng hụt, không rút quỹ cho mục tiêu ngắn hạn khác.\",\"Rà soát tiến độ vào cuối mỗi tháng và điều chỉnh mức góp nếu cần.\"],\"ordered\":true},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Đây là kế hoạch mẫu, chưa tính lãi. Nếu gửi tiết kiệm có kỳ hạn, hãy chọn sản phẩm phù hợp với thời điểm cần dùng tiền và kiểm tra điều kiện rút trước hạn.\"}]}"
+  ]
+}

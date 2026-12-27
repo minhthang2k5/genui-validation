@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p043-1",
+  "promptId": "p043",
+  "sample": 1,
+  "userPrompt": "Tạo trang câu hỏi thường gặp cho cửa hàng bán giày online.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3137,
+    "outputTokens": 343,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:40:29.956Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Câu hỏi thường gặp\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Thông tin hữu ích về đơn hàng, giao hàng, đổi trả và sản phẩm tại cửa hàng giày của chúng tôi.\"},{\"type\":\"List\",\"items\":[\"Làm sao để chọn đúng size giày?\",\"Bạn có thể tham khảo bảng quy đổi kích cỡ trên trang sản phẩm. Nếu còn phân vân, hãy liên hệ đội ngũ hỗ trợ để được tư vấn.\",\"Cửa hàng có giao hàng toàn quốc không?\",\"Có. Chúng tôi giao hàng toàn quốc, thời gian dự kiến từ 2–5 ngày làm việc tùy khu vực.\",\"Tôi có thể đổi hoặc trả giày không?\",\"Bạn có thể yêu cầu đổi size hoặc trả hàng trong vòng 7 ngày kể từ khi nhận hàng, với điều kiện sản phẩm chưa qua sử dụng và còn nguyên hộp, nhãn.\",\"Làm sao theo dõi đơn hàng?\",\"Sau khi đơn được gửi đi, chúng tôi sẽ cung cấp mã vận đơn qua email hoặc tin nhắn để bạn theo dõi.\",\"Có thể thanh toán khi nhận hàng không?\",\"Có. Cửa hàng hỗ trợ thanh toán khi nhận hàng và các phương thức thanh toán trực tuyến.\"],\"ordered\":false},{\"type\":\"Card\",\"title\":\"Bạn vẫn cần trợ giúp?\",\"body\":\"Đội ngũ chăm sóc khách hàng sẵn sàng hỗ trợ bạn về sản phẩm và đơn hàng.\",\"footer\":\"Thời gian hỗ trợ: 8:00–21:00 mỗi ngày\"},{\"type\":\"Button\",\"label\":\"Liên hệ hỗ trợ\",\"variant\":\"primary\"}]}"
+  ]
+}

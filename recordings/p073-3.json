@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p073-3",
+  "promptId": "p073",
+  "sample": 3,
+  "userPrompt": "Trang khuyến mãi cuối năm của siêu thị điện máy.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3136,
+    "outputTokens": 517,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:47:00.598Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"ĐẠI TIỆC CUỐI NĂM\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Săn ưu đãi công nghệ, đón năm mới tiện nghi hơn! Khuyến mãi áp dụng đến 31/12/2026.\",\"variant\":\"body\"},{\"type\":\"Alert\",\"level\":\"success\",\"message\":\"Miễn phí giao hàng cho đơn từ 2.000.000₫ · Trả góp 0% · Tặng quà hấp dẫn\"},{\"type\":\"Card\",\"title\":\"TV 4K Samsung 55 inch\",\"body\":\"Hình ảnh sắc nét, âm thanh sống động. Giá ưu đãi chỉ 9.990.000₫, tiết kiệm 3.000.000₫.\",\"footer\":\"Ưu đãi đến hết 31/12\"},{\"type\":\"Card\",\"title\":\"Tủ lạnh LG Inverter 335L\",\"body\":\"Tiết kiệm điện, làm lạnh đồng đều. Giá khuyến mãi 11.490.000₫, giảm 2.500.000₫.\",\"footer\":\"Tặng voucher mua sắm 500.000₫\"},{\"type\":\"Card\",\"title\":\"Máy giặt cửa trước 9kg\",\"body\":\"Giặt sạch dịu nhẹ, vận hành êm ái. Giá cuối năm 7.990.000₫, giảm 2.000.000₫.\",\"footer\":\"Miễn phí lắp đặt tại nhà\"},{\"type\":\"Text\",\"text\":\"Ưu đãi nổi bật\",\"variant\":\"heading\"},{\"type\":\"List\",\"items\":[\"Giảm đến 40% cho thiết bị gia dụng chọn lọc\",\"Mua combo TV và loa, giảm thêm 1.000.000₫\",\"Tặng phiếu mua hàng cho hóa đơn từ 10.000.000₫\"],\"ordered\":false},{\"type\":\"Button\",\"label\":\"Khám phá sản phẩm ưu đãi\",\"variant\":\"primary\"},{\"type\":\"Text\",\"text\":\"Đăng ký nhận ưu đãi\",\"variant\":\"heading\"},{\"type\":\"Form\",\"fields\":[{\"name\":\"name\",\"label\":\"Họ và tên\",\"inputType\":\"text\"},{\"name\":\"email\",\"label\":\"Email\",\"inputType\":\"email\"},{\"name\":\"category\",\"label\":\"Danh mục quan tâm\",\"inputType\":\"select\",\"options\":[\"TV & âm thanh\",\"Điện lạnh\",\"Gia dụng\",\"Điện thoại & laptop\"]}],\"submitLabel\":\"Nhận thông tin khuyến mãi\"}]}"
+  ]
+}

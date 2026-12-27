@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p038-3",
+  "promptId": "p038",
+  "sample": 3,
+  "userPrompt": "Hai biểu đồ: doanh thu theo quý và lợi nhuận theo quý.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3137,
+    "outputTokens": 132,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:45:58.925Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Chart\",\"kind\":\"bar\",\"title\":\"Doanh thu theo quý (triệu đồng)\",\"points\":[{\"label\":\"Q1\",\"value\":120},{\"label\":\"Q2\",\"value\":145},{\"label\":\"Q3\",\"value\":132},{\"label\":\"Q4\",\"value\":168}]},{\"type\":\"Chart\",\"kind\":\"line\",\"title\":\"Lợi nhuận theo quý (triệu đồng)\",\"points\":[{\"label\":\"Q1\",\"value\":24},{\"label\":\"Q2\",\"value\":31},{\"label\":\"Q3\",\"value\":28},{\"label\":\"Q4\",\"value\":39}]}]}"
+  ]
+}

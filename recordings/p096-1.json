@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p096-1",
+  "promptId": "p096",
+  "sample": 1,
+  "userPrompt": "Trang bình chọn món ăn trưa cho cả nhóm.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3135,
+    "outputTokens": 288,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:42:06.643Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Bình chọn món ăn trưa\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Cùng chọn món cho bữa trưa hôm nay nhé!\",\"variant\":\"body\"},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Bình chọn đóng lúc 11:00. Mỗi người chọn một món.\"},{\"type\":\"Form\",\"fields\":[{\"name\":\"name\",\"label\":\"Tên của bạn\",\"inputType\":\"text\"},{\"name\":\"dish\",\"label\":\"Món muốn ăn\",\"inputType\":\"select\",\"options\":[\"Cơm tấm\",\"Phở bò\",\"Bún chả\",\"Mì Ý\"]}],\"submitLabel\":\"Gửi bình chọn\"},{\"type\":\"Chart\",\"kind\":\"bar\",\"title\":\"Kết quả hiện tại\",\"points\":[{\"label\":\"Cơm tấm\",\"value\":8},{\"label\":\"Phở bò\",\"value\":6},{\"label\":\"Bún chả\",\"value\":5},{\"label\":\"Mì Ý\",\"value\":3}]},{\"type\":\"Text\",\"text\":\"Danh sách món ăn\",\"variant\":\"heading\"},{\"type\":\"List\",\"items\":[\"Cơm tấm — 8 lượt\",\"Phở bò — 6 lượt\",\"Bún chả — 5 lượt\",\"Mì Ý — 3 lượt\"],\"ordered\":false},{\"type\":\"Button\",\"label\":\"Chia sẻ bình chọn\",\"variant\":\"secondary\"}]}"
+  ]
+}

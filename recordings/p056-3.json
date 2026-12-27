@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p056-3",
+  "promptId": "p056",
+  "sample": 3,
+  "userPrompt": "Hiển thị cảnh báo tài khoản sắp hết dung lượng lưu trữ.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3140,
+    "outputTokens": 55,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:46:30.445Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Alert\",\"level\":\"warning\",\"message\":\"Tài khoản của bạn sắp hết dung lượng lưu trữ. Hãy xóa bớt tệp hoặc nâng cấp gói để tiếp tục lưu trữ.\"}]}"
+  ]
+}

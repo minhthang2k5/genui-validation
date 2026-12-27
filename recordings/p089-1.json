@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p089-1",
+  "promptId": "p089",
+  "sample": 1,
+  "userPrompt": "Báo cáo tiêu thụ nước của tòa nhà theo tầng.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3141,
+    "outputTokens": 362,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:41:52.895Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Báo cáo tiêu thụ nước theo tầng\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Kỳ báo cáo: Tháng 12/2026 · Đơn vị: m³\",\"variant\":\"body\"},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Số liệu mẫu — cập nhật dữ liệu đồng hồ để xem mức tiêu thụ thực tế.\"},{\"type\":\"Chart\",\"kind\":\"bar\",\"title\":\"Tiêu thụ nước theo tầng (m³)\",\"points\":[{\"label\":\"Tầng 1\",\"value\":42},{\"label\":\"Tầng 2\",\"value\":35},{\"label\":\"Tầng 3\",\"value\":38},{\"label\":\"Tầng 4\",\"value\":31},{\"label\":\"Tầng 5\",\"value\":27},{\"label\":\"Tầng 6\",\"value\":33}]},{\"type\":\"Table\",\"columns\":[\"Tầng\",\"Tiêu thụ (m³)\",\"So với tháng trước\"],\"rows\":[[\"Tầng 1\",42,\"+5%\"],[\"Tầng 2\",35,\"-2%\"],[\"Tầng 3\",38,\"+3%\"],[\"Tầng 4\",31,\"-4%\"],[\"Tầng 5\",27,\"-1%\"],[\"Tầng 6\",33,\"+2%\"],[\"Tổng cộng\",206,\"+0,5%\"]]},{\"type\":\"Card\",\"title\":\"Tổng quan\",\"body\":\"Tổng tiêu thụ tháng này là 206 m³. Tầng 1 có mức tiêu thụ cao nhất (42 m³); tầng 5 thấp nhất (27 m³).\",\"footer\":\"Trung bình: 34,3 m³/tầng\"}]}"
+  ]
+}

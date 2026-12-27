@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p046-1",
+  "promptId": "p046",
+  "sample": 1,
+  "userPrompt": "Tạo trang chính sách đổi trả hàng dễ đọc.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3135,
+    "outputTokens": 538,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:40:36.361Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Chính sách đổi trả hàng\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Chúng tôi muốn bạn hài lòng với mỗi đơn hàng. Vui lòng xem các điều kiện và cách gửi yêu cầu đổi trả dưới đây.\",\"variant\":\"body\"},{\"type\":\"Card\",\"title\":\"Thời hạn đổi trả\",\"body\":\"Bạn có thể yêu cầu đổi hoặc trả hàng trong vòng 30 ngày kể từ ngày nhận hàng. Sản phẩm cần còn nguyên vẹn, chưa qua sử dụng và có đầy đủ bao bì, phụ kiện.\",\"footer\":\"Một số sản phẩm đặc biệt có thể áp dụng điều kiện riêng.\"},{\"type\":\"Text\",\"text\":\"Điều kiện áp dụng\",\"variant\":\"heading\"},{\"type\":\"List\",\"items\":[\"Sản phẩm còn nguyên trạng, không bị hư hỏng do sử dụng.\",\"Có mã đơn hàng hoặc hóa đơn mua hàng.\",\"Sản phẩm không thuộc danh mục không hỗ trợ đổi trả.\",\"Nếu hàng bị lỗi hoặc giao sai, vui lòng liên hệ trong vòng 7 ngày kể từ khi nhận.\"],\"ordered\":false},{\"type\":\"Text\",\"text\":\"Cách gửi yêu cầu\",\"variant\":\"heading\"},{\"type\":\"List\",\"items\":[\"Điền thông tin đơn hàng vào biểu mẫu bên dưới.\",\"Chọn lý do và mô tả tình trạng sản phẩm.\",\"Đóng gói sản phẩm cùng phụ kiện và gửi theo hướng dẫn của bộ phận hỗ trợ.\",\"Chúng tôi sẽ kiểm tra và phản hồi trong 3–5 ngày làm việc sau khi nhận hàng.\"],\"ordered\":true},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Phí vận chuyển đổi trả được miễn nếu sản phẩm bị lỗi hoặc giao sai. Với các lý do khác, khách hàng có thể cần thanh toán phí gửi hàng.\"},{\"type\":\"Text\",\"text\":\"Gửi yêu cầu đổi trả\",\"variant\":\"heading\"},{\"type\":\"Form\",\"fields\":[{\"name\":\"order_id\",\"label\":\"Mã đơn hàng\",\"inputType\":\"text\"},{\"name\":\"email\",\"label\":\"Email đặt hàng\",\"inputType\":\"email\"},{\"name\":\"reason\",\"label\":\"Lý do yêu cầu\",\"inputType\":\"select\",\"options\":[\"Sản phẩm bị lỗi\",\"Giao sai sản phẩm\",\"Muốn đổi kích cỡ hoặc màu sắc\",\"Lý do khác\"]},{\"name\":\"details\",\"label\":\"Mô tả thêm\",\"inputType\":\"text\"}],\"submitLabel\":\"Gửi yêu cầu\"},{\"type\":\"Text\",\"text\":\"Cần hỗ trợ? Liên hệ bộ phận chăm sóc khách hàng qua email support@example.com hoặc hotline 1900 1234.\",\"variant\":\"body\"}]}"
+  ]
+}

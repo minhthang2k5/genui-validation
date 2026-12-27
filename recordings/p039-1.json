@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p039-1",
+  "promptId": "p039",
+  "sample": 1,
+  "userPrompt": "Biểu đồ số giờ học của tôi theo từng môn trong tháng.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3138,
+    "outputTokens": 97,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:40:25.207Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Số giờ học theo môn trong tháng\",\"variant\":\"heading\"},{\"type\":\"Chart\",\"kind\":\"bar\",\"title\":\"Giờ học theo từng môn\",\"points\":[{\"label\":\"Toán\",\"value\":18},{\"label\":\"Văn\",\"value\":12},{\"label\":\"Tiếng Anh\",\"value\":15},{\"label\":\"Vật lý\",\"value\":9},{\"label\":\"Hóa học\",\"value\":7}]}]}"
+  ]
+}

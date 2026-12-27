@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p094-1",
+  "promptId": "p094",
+  "sample": 1,
+  "userPrompt": "Giúp tôi chọn chuyến bay đi Hà Nội.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3135,
+    "outputTokens": 178,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:42:02.771Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Chọn chuyến bay đi Hà Nội\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Các chuyến bay mẫu khởi hành từ TP. Hồ Chí Minh · Thứ Bảy, 10/01/2027\",\"variant\":\"body\"},{\"type\":\"Table\",\"columns\":[\"Hãng bay\",\"Khởi hành\",\"Đến nơi\",\"Thời gian\",\"Giá vé\"],\"rows\":[[\"VietJet Air\",\"06:10\",\"08:20\",\"2 giờ 10 phút\",\"1.250.000₫\"],[\"Vietnam Airlines\",\"09:00\",\"11:10\",\"2 giờ 10 phút\",\"2.180.000₫\"],[\"Bamboo Airways\",\"14:35\",\"16:45\",\"2 giờ 10 phút\",\"1.690.000₫\"]]}]}"
+  ]
+}

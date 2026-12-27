@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p079-2",
+  "promptId": "p079",
+  "sample": 2,
+  "userPrompt": "Trang gói thành viên của ứng dụng nghe nhạc.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3134,
+    "outputTokens": 273,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:44:21.592Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Gói thành viên\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Chọn gói phù hợp để nghe nhạc không gián đoạn.\"},{\"type\":\"Card\",\"title\":\"Miễn phí\",\"body\":\"Nghe nhạc có quảng cáo\\nChất lượng âm thanh tiêu chuẩn\\nPhát ngẫu nhiên\",\"footer\":\"0đ / tháng\"},{\"type\":\"Button\",\"label\":\"Gói hiện tại\",\"variant\":\"secondary\"},{\"type\":\"Card\",\"title\":\"Premium cá nhân\",\"body\":\"Nghe nhạc không quảng cáo\\nTải nhạc để nghe offline\\nChất lượng âm thanh cao\\nHủy bất cứ lúc nào\",\"footer\":\"59.000đ / tháng\"},{\"type\":\"Button\",\"label\":\"Dùng thử Premium\",\"variant\":\"primary\"},{\"type\":\"Card\",\"title\":\"Premium gia đình\",\"body\":\"Tối đa 6 tài khoản riêng biệt\\nNghe không quảng cáo, tải nhạc offline\\nDành cho các thành viên trong gia đình\",\"footer\":\"99.000đ / tháng\"},{\"type\":\"Button\",\"label\":\"Chọn gói gia đình\",\"variant\":\"secondary\"},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Dùng thử miễn phí 1 tháng cho tài khoản đủ điều kiện. Bạn có thể hủy bất cứ lúc nào.\"}]}"
+  ]
+}

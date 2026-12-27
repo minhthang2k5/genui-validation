@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p069-3",
+  "promptId": "p069",
+  "sample": 3,
+  "userPrompt": "Kế hoạch ôn thi cuối kỳ cho 5 môn trong 3 tuần.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3141,
+    "outputTokens": 449,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:46:51.230Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Kế hoạch ôn thi cuối kỳ trong 3 tuần\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Lịch mẫu cho 5 môn: Toán, Ngữ văn, Tiếng Anh, Vật lý và Hóa học. Mỗi ngày học 2 phiên 90 phút, nghỉ giữa phiên; điều chỉnh theo lịch thi thực tế.\",\"variant\":\"body\"},{\"type\":\"Table\",\"columns\":[\"Tuần\",\"Trọng tâm\",\"Kế hoạch\"],\"rows\":[[\"Tuần 1\",\"Ôn nền tảng\",\"Chia 5 môn theo ngày; hệ thống kiến thức, công thức và ghi chú phần còn yếu.\"],[\"Tuần 2\",\"Luyện chuyên đề\",\"Mỗi môn làm bài tập theo chủ đề; chữa lỗi và ôn lại nội dung chưa vững.\"],[\"Tuần 3\",\"Tổng ôn và mô phỏng\",\"Làm đề có bấm giờ, rà soát lỗi sai; giảm tải và ngủ đủ trước ngày thi.\"]]},{\"type\":\"List\",\"ordered\":true,\"items\":[\"Thứ Hai: Toán và Tiếng Anh\",\"Thứ Ba: Ngữ văn và Vật lý\",\"Thứ Tư: Hóa học và Toán\",\"Thứ Năm: Tiếng Anh và Ngữ văn\",\"Thứ Sáu: Vật lý và Hóa học\",\"Thứ Bảy: Ôn môn yếu, làm bài tổng hợp\",\"Chủ Nhật: Ôn nhẹ, xem lại ghi chú và nghỉ ngơi\"]},{\"type\":\"Card\",\"title\":\"Khung cho mỗi phiên 90 phút\",\"body\":\"10 phút xem lại mục tiêu; 60 phút học hoặc làm bài; 20 phút chữa lỗi và ghi lại điều cần ôn. Cuối ngày dành 15 phút tự kiểm tra kiến thức.\",\"footer\":\"Luân phiên các môn để mỗi môn được ôn ít nhất 2–3 lần mỗi tuần.\"},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Trong tuần cuối, ưu tiên môn thi sớm và phần kiến thức còn yếu. Giữ thời gian nghỉ, ăn uống và ngủ ổn định.\"}]}"
+  ]
+}

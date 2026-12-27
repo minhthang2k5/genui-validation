@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p021-2",
+  "promptId": "p021",
+  "sample": 2,
+  "userPrompt": "Lập bảng giá các loại trà sữa theo cỡ nhỏ, vừa, lớn.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3142,
+    "outputTokens": 217,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:42:49.389Z",
+  "finishReason": null,
+  "chunks": [
+    "{ \"components\": [ { \"type\": \"Text\", \"text\": \"Bảng giá trà sữa\", \"variant\": \"heading\" }, { \"type\": \"Table\", \"columns\": [ \"Loại trà sữa\", \"Cỡ nhỏ\", \"Cỡ vừa\", \"Cỡ lớn\" ], \"rows\": [ [ \"Trà sữa truyền thống\", \"25.000đ\", \"32.000đ\", \"39.000đ\" ], [ \"Trà sữa matcha\", \"29.000đ\", \"36.000đ\", \"43.000đ\" ], [ \"Trà sữa socola\", \"29.000đ\", \"36.000đ\", \"43.000đ\" ], [ \"Trà sữa khoai môn\", \"30.000đ\", \"37.000đ\", \"44.000đ\" ], [ \"Trà sữa ô long\", \"28.000đ\", \"35.000đ\", \"42.000đ\" ] ] } ] }"
+  ]
+}

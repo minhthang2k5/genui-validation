@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p088-1",
+  "promptId": "p088",
+  "sample": 1,
+  "userPrompt": "Báo cáo hiệu suất đội chăm sóc khách hàng trong tuần.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3138,
+    "outputTokens": 465,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:41:50.428Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Báo cáo hiệu suất đội chăm sóc khách hàng\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Tổng quan tuần 21–27/12/2026\",\"variant\":\"body\"},{\"type\":\"Alert\",\"level\":\"success\",\"message\":\"Đội đạt 94% mục tiêu hài lòng khách hàng; thời gian phản hồi trung bình giảm 8% so với tuần trước.\"},{\"type\":\"Table\",\"columns\":[\"Chỉ số\",\"Kết quả tuần này\",\"So với mục tiêu\"],\"rows\":[[\"Yêu cầu đã xử lý\",1284,\"+7%\"],[\"Thời gian phản hồi đầu tiên\",4.2,\"phút\"],[\"Tỷ lệ giải quyết lần đầu\",\"82%\",\"-3 điểm %\"],[\"Điểm hài lòng khách hàng\",\"4.7/5\",\"+0.2\"],[\"Tỷ lệ yêu cầu đúng hạn\",\"96%\",\"+1 điểm %\"]]},{\"type\":\"Chart\",\"kind\":\"line\",\"title\":\"Yêu cầu xử lý theo ngày\",\"points\":[{\"label\":\"T2\",\"value\":168},{\"label\":\"T3\",\"value\":182},{\"label\":\"T4\",\"value\":176},{\"label\":\"T5\",\"value\":194},{\"label\":\"T6\",\"value\":205},{\"label\":\"T7\",\"value\":201},{\"label\":\"CN\",\"value\":158}]},{\"type\":\"Card\",\"title\":\"Điểm sáng\",\"body\":\"Số yêu cầu xử lý tăng và thời gian phản hồi được cải thiện. Điểm hài lòng duy trì ở mức cao.\",\"footer\":\"Ưu tiên duy trì chất lượng trong giờ cao điểm.\"},{\"type\":\"Card\",\"title\":\"Cần cải thiện\",\"body\":\"Tỷ lệ giải quyết ngay lần đầu thấp hơn mục tiêu 85%. Các trường hợp chuyển tuyến vẫn làm kéo dài thời gian xử lý.\",\"footer\":\"Khuyến nghị: cập nhật hướng dẫn xử lý và chia sẻ tình huống thường gặp.\"},{\"type\":\"List\",\"items\":[\"Rà soát 20 yêu cầu phải chuyển tuyến để tìm nguyên nhân.\",\"Bổ sung hướng dẫn cho các câu hỏi lặp lại nhiều nhất.\",\"Theo dõi thời gian phản hồi theo ca và phân bổ nhân sự giờ cao điểm.\"],\"ordered\":true}]}"
+  ]
+}

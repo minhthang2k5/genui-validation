@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p026-2",
+  "promptId": "p026",
+  "sample": 2,
+  "userPrompt": "So sánh ba mẫu laptop tầm giá 20 triệu.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3135,
+    "outputTokens": 385,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:42:56.241Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"So sánh laptop tầm giá 20 triệu\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Giá tham khảo, có thể thay đổi theo cửa hàng và cấu hình.\",\"variant\":\"body\"},{\"type\":\"Table\",\"columns\":[\"Mẫu laptop\",\"Cấu hình tiêu biểu\",\"Giá tham khảo\",\"Phù hợp với\"],\"rows\":[[\"Lenovo IdeaPad Slim 5 14\",\"Ryzen 5 7530U, RAM 16GB, SSD 512GB\",\"19,5 triệu\",\"Học tập, văn phòng, di chuyển\"],[\"ASUS Vivobook 15 OLED\",\"Core i5-1335U, RAM 16GB, SSD 512GB\",\"20,5 triệu\",\"Làm việc, xem phim, màn hình đẹp\"],[\"Acer Aspire 5 15\",\"Core i5-13420H, RAM 16GB, SSD 512GB\",\"19 triệu\",\"Đa nhiệm, cần hiệu năng CPU\"]]}},{\"type\":\"List\",\"items\":[\"IdeaPad Slim 5: gọn nhẹ, cân bằng tốt cho nhu cầu hằng ngày.\",\"Vivobook 15 OLED: màn hình nổi bật; nên kiểm tra độ sáng và pin nếu thường làm ngoài trời.\",\"Aspire 5: CPU mạnh hơn cho tác vụ nặng, nhưng thường dày và nặng hơn.\"],\"ordered\":false},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Cả ba mẫu dùng đồ họa tích hợp, không lý tưởng cho game AAA hoặc dựng hình 3D nặng. Hãy kiểm tra cấu hình RAM, bảo hành và giá thực tế trước khi mua.\"},{\"type\":\"Text\",\"text\":\"Gợi ý nhanh: ưu tiên tính di động chọn Lenovo; ưu tiên màn hình chọn ASUS; ưu tiên hiệu năng CPU chọn Acer.\",\"variant\":\"body\"}]}"
+  ]
+}

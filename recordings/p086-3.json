@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p086-3",
+  "promptId": "p086",
+  "sample": 3,
+  "userPrompt": "Báo cáo chuyên cần của lớp trong tháng.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3133,
+    "outputTokens": 417,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:47:22.600Z",
+  "finishReason": null,
+  "chunks": [
+    "{ \"components\": [ { \"type\": \"Text\", \"text\": \"Báo cáo chuyên cần lớp — Tháng 12/2026\", \"variant\": \"heading\" }, { \"type\": \"Text\", \"text\": \"Tổng quan tình hình đi học của lớp 10A1 trong tháng.\", \"variant\": \"body\" }, { \"type\": \"Card\", \"title\": \"Tỷ lệ chuyên cần\", \"body\": \"96,8% — 30 học sinh, 20 ngày học\", \"footer\": \"Tăng 1,2% so với tháng trước\" }, { \"type\": \"Chart\", \"kind\": \"bar\", \"title\": \"Số lượt vắng theo tuần\", \"points\": [ { \"label\": \"Tuần 1\", \"value\": 4 }, { \"label\": \"Tuần 2\", \"value\": 6 }, { \"label\": \"Tuần 3\", \"value\": 3 }, { \"label\": \"Tuần 4\", \"value\": 5 } ] }, { \"type\": \"Table\", \"columns\": [ \"Học sinh\", \"Có mặt\", \"Vắng có phép\", \"Vắng không phép\", \"Chuyên cần\" ], \"rows\": [ [ \"Nguyễn Minh Anh\", 20, 0, 0, \"100%\" ], [ \"Trần Gia Bảo\", 19, 1, 0, \"95%\" ], [ \"Lê Hoàng Nam\", 18, 1, 1, \"90%\" ], [ \"Phạm Thu Hà\", 20, 0, 0, \"100%\" ] ] }, { \"type\": \"Alert\", \"level\": \"warning\", \"message\": \"Có 2 học sinh vắng không phép trong tháng. Vui lòng kiểm tra và liên hệ gia đình.\" }, { \"type\": \"Button\", \"label\": \"Xuất báo cáo\", \"variant\": \"primary\" } ] }"
+  ]
+}

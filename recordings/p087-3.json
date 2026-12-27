@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p087-3",
+  "promptId": "p087",
+  "sample": 3,
+  "userPrompt": "Báo cáo tồn kho cuối tháng kèm đề xuất nhập hàng.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3141,
+    "outputTokens": 339,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:47:23.312Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Báo cáo tồn kho cuối tháng\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Tổng quan tồn kho và đề xuất bổ sung hàng cho tháng tới.\"},{\"type\":\"Alert\",\"level\":\"warning\",\"message\":\"Có 2 mặt hàng dưới mức tồn kho tối thiểu cần ưu tiên nhập.\"},{\"type\":\"Card\",\"title\":\"Tổng quan\",\"body\":\"Giá trị tồn kho: 428.500.000 ₫\\nTổng số mặt hàng: 126\\nMặt hàng cần nhập: 2\",\"footer\":\"Số liệu mẫu • Ngày 31/12/2026\"},{\"type\":\"Table\",\"columns\":[\"Mặt hàng\",\"Tồn hiện tại\",\"Tối thiểu\",\"Đề xuất nhập\"],\"rows\":[[\"Cà phê rang xay 500g\",18,40,60],[\"Trà xanh túi lọc\",24,30,40],[\"Bình giữ nhiệt 500ml\",52,20,0],[\"Ly sứ trắng\",35,25,0]]},{\"type\":\"Text\",\"text\":\"Ưu tiên nhập hàng\",\"variant\":\"heading\"},{\"type\":\"List\",\"ordered\":true,\"items\":[\"Nhập 60 gói cà phê rang xay 500g; tồn kho hiện thấp hơn mức tối thiểu.\",\"Nhập 40 hộp trà xanh túi lọc để duy trì lượng dự phòng.\",\"Kiểm tra lại số liệu bán hàng và thời gian giao hàng trước khi xác nhận đơn.\"]},{\"type\":\"Button\",\"label\":\"Tạo đề xuất nhập hàng\",\"variant\":\"primary\"}]}"
+  ]
+}

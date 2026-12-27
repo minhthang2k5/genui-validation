@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p045-1",
+  "promptId": "p045",
+  "sample": 1,
+  "userPrompt": "Viết trang hướng dẫn đổi mật khẩu từng bước.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3133,
+    "outputTokens": 245,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:40:33.788Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Hướng dẫn đổi mật khẩu\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Thực hiện lần lượt các bước dưới đây để cập nhật mật khẩu tài khoản của bạn.\"},{\"type\":\"List\",\"ordered\":true,\"items\":[\"Đăng nhập vào tài khoản của bạn.\",\"Mở mục Cài đặt tài khoản hoặc Hồ sơ cá nhân.\",\"Chọn Bảo mật, sau đó nhấn Đổi mật khẩu.\",\"Nhập mật khẩu hiện tại và mật khẩu mới. Mật khẩu mới nên dài ít nhất 12 ký tự, gồm chữ hoa, chữ thường, số và ký tự đặc biệt.\",\"Nhập lại mật khẩu mới để xác nhận.\",\"Nhấn Lưu thay đổi và đăng nhập lại nếu được yêu cầu.\"]},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Nếu bạn quên mật khẩu hiện tại, hãy chọn “Quên mật khẩu” tại màn hình đăng nhập để đặt lại qua email.\"},{\"type\":\"Alert\",\"level\":\"warning\",\"message\":\"Không chia sẻ mật khẩu hoặc mã xác minh với bất kỳ ai. Hãy dùng mật khẩu riêng, không trùng với các tài khoản khác.\"}]}"
+  ]
+}

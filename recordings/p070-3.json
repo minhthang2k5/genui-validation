@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p070-3",
+  "promptId": "p070",
+  "sample": 3,
+  "userPrompt": "Lập danh sách mua sắm Tết kèm số tiền dự kiến.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3140,
+    "outputTokens": 227,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:46:53.173Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Danh sách mua sắm Tết\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Dự toán tham khảo cho gia đình 4 người, đơn vị: nghìn đồng.\",\"variant\":\"body\"},{\"type\":\"Table\",\"columns\":[\"Mặt hàng\",\"Số lượng\",\"Dự kiến (₫)\"],\"rows\":[[\"Bánh chưng\",2,300000],[\"Thịt heo\",2,400000],[\"Gà\",1,350000],[\"Giò lụa\",1,250000],[\"Rau củ và trái cây\",1,500000],[\"Bánh kẹo, mứt\",1,600000],[\"Nước ngọt, bia\",1,500000],[\"Hoa chưng Tết\",1,300000],[\"Bao lì xì\",1,200000]]},{\"type\":\"Card\",\"title\":\"Tổng dự kiến\",\"body\":\"3.400.000 ₫\",\"footer\":\"Có thể điều chỉnh theo số người và giá tại địa phương.\"}]}"
+  ]
+}

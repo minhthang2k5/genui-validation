@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p024-3",
+  "promptId": "p024",
+  "sample": 3,
+  "userPrompt": "Lập thời khóa biểu từ thứ Hai đến thứ Sáu, sáng và chiều.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3141,
+    "outputTokens": 148,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:45:37.951Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Thời khóa biểu mẫu\",\"variant\":\"heading\"},{\"type\":\"Table\",\"columns\":[\"Ngày\",\"Buổi sáng\",\"Buổi chiều\"],\"rows\":[[\"Thứ Hai\",\"Toán · Ngữ văn\",\"Tiếng Anh · Khoa học\"],[\"Thứ Ba\",\"Lịch sử · Toán\",\"Tin học · Thể dục\"],[\"Thứ Tư\",\"Ngữ văn · Tiếng Anh\",\"Toán · Mỹ thuật\"],[\"Thứ Năm\",\"Khoa học · Địa lý\",\"Ngữ văn · Âm nhạc\"],[\"Thứ Sáu\",\"Toán · Tiếng Anh\",\"Lịch sử · Sinh hoạt lớp\"]]}]}"
+  ]
+}

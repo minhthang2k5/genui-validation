@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p030-3",
+  "promptId": "p030",
+  "sample": 3,
+  "userPrompt": "Tạo bảng quy đổi đơn vị đo thường dùng trong nấu ăn.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3139,
+    "outputTokens": 212,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:45:49.806Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Bảng quy đổi đơn vị nấu ăn\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Các giá trị dưới đây là xấp xỉ; khối lượng theo thể tích có thể thay đổi tùy nguyên liệu.\",\"variant\":\"body\"},{\"type\":\"Table\",\"columns\":[\"Đơn vị\",\"Quy đổi\"],\"rows\":[[\"1 thìa cà phê (tsp)\",\"5 ml\"],[\"1 thìa canh (tbsp)\",\"15 ml\"],[\"1 cốc (cup)\",\"240 ml\"],[\"1 lít (L)\",\"1.000 ml\"],[\"1 kg\",\"1.000 g\"],[\"1 ounce (oz)\",\"28,35 g\"],[\"1 pound (lb)\",\"453,6 g\"],[\"1 cốc nước\",\"khoảng 240 g\"],[\"1 cốc bột mì\",\"khoảng 120 g\"],[\"1 cốc đường cát\",\"khoảng 200 g\"]]}]}"
+  ]
+}

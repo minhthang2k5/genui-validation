@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p002-3",
+  "promptId": "p002",
+  "sample": 3,
+  "userPrompt": "Làm dashboard theo dõi đơn hàng hôm nay của một shop quần áo online.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3142,
+    "outputTokens": 384,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:45:05.324Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Tổng quan đơn hàng hôm nay\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Shop thời trang online · Cập nhật lúc 14:30\"},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Bạn có 8 đơn mới cần xác nhận.\"},{\"type\":\"Table\",\"columns\":[\"Chỉ số\",\"Hôm nay\"],\"rows\":[[\"Tổng đơn\",42],[\"Chờ xác nhận\",8],[\"Đang giao\",19],[\"Đã giao\",12],[\"Đã hủy\",3]]},{\"type\":\"Chart\",\"kind\":\"bar\",\"title\":\"Đơn hàng theo khung giờ\",\"points\":[{\"label\":\"08:00\",\"value\":3},{\"label\":\"10:00\",\"value\":7},{\"label\":\"12:00\",\"value\":11},{\"label\":\"14:00\",\"value\":8},{\"label\":\"16:00\",\"value\":13}]},{\"type\":\"Text\",\"text\":\"Đơn hàng gần đây\",\"variant\":\"heading\"},{\"type\":\"Table\",\"columns\":[\"Mã đơn\",\"Khách hàng\",\"Sản phẩm\",\"Giá trị\",\"Trạng thái\"],\"rows\":[[\"DH-2401\",\"Nguyễn Minh Anh\",\"Áo sơ mi linen\",459000,\"Chờ xác nhận\"],[\"DH-2402\",\"Trần Thu Hà\",\"Váy hoa midi\",689000,\"Đang giao\"],[\"DH-2403\",\"Lê Hoàng Yến\",\"Quần jeans ống rộng\",529000,\"Đã giao\"],[\"DH-2404\",\"Phạm Ngọc Lan\",\"Áo len cardigan\",799000,\"Đang giao\"],[\"DH-2405\",\"Vũ Gia Bảo\",\"Túi tote canvas\",199000,\"Chờ xác nhận\"]]},{\"type\":\"Button\",\"label\":\"Xem tất cả đơn hàng\",\"variant\":\"primary\"}]}"
+  ]
+}

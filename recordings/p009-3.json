@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p009-3",
+  "promptId": "p009",
+  "sample": 3,
+  "userPrompt": "Tạo trang tổng quan lượt truy cập website trong 7 ngày qua.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3137,
+    "outputTokens": 414,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:45:17.594Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Tổng quan lượt truy cập\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Thống kê trong 7 ngày qua · 21–27/12/2026\"},{\"type\":\"Card\",\"title\":\"Tổng lượt truy cập\",\"body\":\"18.642 lượt\",\"footer\":\"Tăng 12,8% so với 7 ngày trước\"},{\"type\":\"Card\",\"title\":\"Người dùng duy nhất\",\"body\":\"12.408 người\",\"footer\":\"Tăng 8,3% so với 7 ngày trước\"},{\"type\":\"Card\",\"title\":\"Thời lượng truy cập trung bình\",\"body\":\"2 phút 48 giây\",\"footer\":\"Tăng 4,1% so với 7 ngày trước\"},{\"type\":\"Chart\",\"kind\":\"line\",\"title\":\"Lượt truy cập theo ngày\",\"points\":[{\"label\":\"21/12\",\"value\":2180},{\"label\":\"22/12\",\"value\":2460},{\"label\":\"23/12\",\"value\":2310},{\"label\":\"24/12\",\"value\":2790},{\"label\":\"25/12\",\"value\":2540},{\"label\":\"26/12\",\"value\":3060},{\"label\":\"27/12\",\"value\":3302}]},{\"type\":\"Table\",\"columns\":[\"Ngày\",\"Lượt truy cập\",\"Người dùng duy nhất\",\"Tỷ lệ thoát\"],\"rows\":[[\"21/12\",2180,1480,\"42,1%\"],[\"22/12\",2460,1630,\"40,8%\"],[\"23/12\",2310,1520,\"41,6%\"],[\"24/12\",2790,1870,\"39,2%\"],[\"25/12\",2540,1710,\"40,1%\"],[\"26/12\",3060,2040,\"37,8%\"],[\"27/12\",3302,2158,\"36,9%\"]]},{\"type\":\"Button\",\"label\":\"Xuất báo cáo\",\"variant\":\"secondary\"}]}"
+  ]
+}

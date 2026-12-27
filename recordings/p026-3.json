@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p026-3",
+  "promptId": "p026",
+  "sample": 3,
+  "userPrompt": "So sánh ba mẫu laptop tầm giá 20 triệu.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3137,
+    "outputTokens": 364,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:45:43.677Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"So sánh laptop tầm 20 triệu\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Giá tham khảo tại Việt Nam; cấu hình và giá có thể thay đổi theo nơi bán.\",\"variant\":\"body\"},{\"type\":\"Table\",\"columns\":[\"Mẫu máy\",\"Giá tham khảo\",\"CPU\",\"RAM / SSD\",\"Màn hình\",\"Phù hợp\"],\"rows\":[[\"Acer Aspire 5\",\"~19,5 triệu\",\"Core i5-1335U\",\"16 GB / 512 GB\",\"15,6 inch, FHD\",\"Học tập, văn phòng đa nhiệm\"],[\"Lenovo IdeaPad Slim 5\",\"~20,5 triệu\",\"Ryzen 5 7530U\",\"16 GB / 512 GB\",\"14 inch, FHD\",\"Di động, làm việc hằng ngày\"],[\"ASUS Vivobook 15\",\"~19 triệu\",\"Core i5-1235U\",\"16 GB / 512 GB\",\"15,6 inch, FHD\",\"Văn phòng, giải trí cơ bản\"]]},{\"type\":\"List\",\"items\":[\"Cần màn hình lớn và nhiều cổng kết nối: cân nhắc Acer Aspire 5.\",\"Ưu tiên gọn nhẹ để mang đi thường xuyên: Lenovo IdeaPad Slim 5.\",\"Muốn tối ưu chi phí cho nhu cầu phổ thông: ASUS Vivobook 15.\",\"Kiểm tra phiên bản cấu hình, chất lượng màn hình, pin và chính sách bảo hành trước khi mua.\"],\"ordered\":false},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Giá và tên cấu hình là mức tham khảo, không phải báo giá trực tiếp. Nên đối chiếu mã máy cụ thể tại cửa hàng trước khi quyết định.\"}]}"
+  ]
+}

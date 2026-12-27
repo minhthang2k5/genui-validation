@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p068-3",
+  "promptId": "p068",
+  "sample": 3,
+  "userPrompt": "Lịch trình du lịch Huế 2 ngày.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3133,
+    "outputTokens": 483,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:46:48.488Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Lịch trình du lịch Huế 2 ngày\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Gợi ý lịch trình kết hợp di tích, ẩm thực và nhịp sống địa phương. Thời gian có thể điều chỉnh theo giờ đến và phương tiện của bạn.\",\"variant\":\"body\"},{\"type\":\"Card\",\"title\":\"Ngày 1 — Đại Nội & trung tâm thành phố\",\"body\":\"07:30 • Ăn sáng bún bò Huế.\\n08:30 • Tham quan Đại Nội, Ngọ Môn và Tử Cấm Thành.\\n12:00 • Ăn trưa với cơm hến hoặc bánh bèo, nậm, lọc.\\n14:00 • Ghé chùa Thiên Mụ, ngắm cảnh bên sông Hương.\\n16:30 • Dạo cầu Trường Tiền và phố đi bộ.\\n18:30 • Ăn tối, thử các món bánh Huế.\\n20:00 • Đi thuyền trên sông Hương, nghe ca Huế.\",\"footer\":\"Di chuyển trong ngày bằng xe máy, taxi hoặc xe đạp.\"},{\"type\":\"Card\",\"title\":\"Ngày 2 — Lăng tẩm & làng hương\",\"body\":\"07:30 • Ăn sáng nhẹ, khởi hành về phía tây nam thành phố.\\n08:30 • Tham quan lăng Minh Mạng.\\n10:30 • Ghé lăng Khải Định, dành thời gian khám phá kiến trúc.\\n12:30 • Ăn trưa tại nhà hàng địa phương.\\n14:00 • Thăm làng hương Thủy Xuân, chụp ảnh và tìm hiểu nghề làm hương.\\n15:30 • Ghé lăng Tự Đức nếu còn thời gian.\\n17:30 • Trở về trung tâm, thưởng thức chè Huế trước khi kết thúc chuyến đi.\",\"footer\":\"Nên đặt xe hoặc thuê xe có tài xế để tiện tham quan các lăng.\"},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Mẹo nhỏ: Mang nước, mũ và giày thoải mái; kiểm tra giờ mở cửa, thời tiết và giá vé trước khi đi.\"}]}"
+  ]
+}

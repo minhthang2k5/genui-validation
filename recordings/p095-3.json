@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p095-3",
+  "promptId": "p095",
+  "sample": 3,
+  "userPrompt": "Theo dõi cây cảnh trong nhà.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3132,
+    "outputTokens": 365,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:47:40.750Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Theo dõi cây cảnh trong nhà\",\"variant\":\"heading\"},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Hôm nay có 2 cây cần tưới nước.\"},{\"type\":\"Card\",\"title\":\"Trầu bà\",\"body\":\"Vị trí: Phòng khách\\nLần tưới gần nhất: 24/12/2026\\nChu kỳ tưới: 5 ngày\",\"footer\":\"Đến hạn tưới hôm nay\"},{\"type\":\"Card\",\"title\":\"Lưỡi hổ\",\"body\":\"Vị trí: Phòng ngủ\\nLần tưới gần nhất: 20/12/2026\\nChu kỳ tưới: 14 ngày\",\"footer\":\"Tưới tiếp theo: 03/01/2027\"},{\"type\":\"Table\",\"columns\":[\"Cây\",\"Vị trí\",\"Ánh sáng\",\"Lần tưới gần nhất\"],\"rows\":[[\"Trầu bà\",\"Phòng khách\",\"Gián tiếp\",\"24/12/2026\"],[\"Lưỡi hổ\",\"Phòng ngủ\",\"Yếu đến vừa\",\"20/12/2026\"],[\"Sen đá\",\"Bệ cửa sổ\",\"Nắng trực tiếp\",\"22/12/2026\"]]},{\"type\":\"Form\",\"fields\":[{\"name\":\"plantName\",\"label\":\"Tên cây\",\"inputType\":\"text\"},{\"name\":\"location\",\"label\":\"Vị trí đặt cây\",\"inputType\":\"text\"},{\"name\":\"wateringInterval\",\"label\":\"Chu kỳ tưới (ngày)\",\"inputType\":\"number\"},{\"name\":\"nextWatering\",\"label\":\"Ngày tưới tiếp theo\",\"inputType\":\"date\"}],\"submitLabel\":\"Thêm cây\"},{\"type\":\"Button\",\"label\":\"Đánh dấu đã tưới\",\"variant\":\"primary\"}]}"
+  ]
+}

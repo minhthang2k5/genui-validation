@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p073-2",
+  "promptId": "p073",
+  "sample": 2,
+  "userPrompt": "Trang khuyến mãi cuối năm của siêu thị điện máy.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3138,
+    "outputTokens": 340,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:44:12.869Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Siêu hội cuối năm\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Giảm sâu thiết bị gia dụng và điện tử — ưu đãi đến hết ngày 31/12/2026.\",\"variant\":\"body\"},{\"type\":\"Alert\",\"level\":\"success\",\"message\":\"Miễn phí giao hàng cho đơn từ 2.000.000₫\"},{\"type\":\"Card\",\"title\":\"Smart TV 55 inch 4K\",\"body\":\"Hình ảnh sắc nét, hỗ trợ Smart TV. Giá ưu đãi chỉ 9.990.000₫, giảm 20%.\",\"footer\":\"Ưu đãi đến 31/12/2026\"},{\"type\":\"Card\",\"title\":\"Máy giặt cửa trước 10 kg\",\"body\":\"Giặt sạch tiết kiệm điện nước. Giá khuyến mãi 7.490.000₫, giảm 25%.\",\"footer\":\"Tặng bộ nước giặt\"},{\"type\":\"Card\",\"title\":\"Tủ lạnh Inverter 300 lít\",\"body\":\"Làm lạnh hiệu quả, vận hành êm. Giá chỉ 8.990.000₫, giảm 15%.\",\"footer\":\"Bảo hành chính hãng\"},{\"type\":\"Button\",\"label\":\"Xem tất cả ưu đãi\",\"variant\":\"primary\"},{\"type\":\"Text\",\"text\":\"Đăng ký nhận khuyến mãi\",\"variant\":\"heading\"},{\"type\":\"Form\",\"fields\":[{\"name\":\"name\",\"label\":\"Họ và tên\",\"inputType\":\"text\"},{\"name\":\"email\",\"label\":\"Email\",\"inputType\":\"email\"}],\"submitLabel\":\"Nhận ưu đãi\"}]}"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p048-3",
+  "promptId": "p048",
+  "sample": 3,
+  "userPrompt": "Trang tóm tắt lợi ích của việc ngủ đủ giấc.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3139,
+    "outputTokens": 333,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:46:15.742Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Ngủ đủ giấc: đầu tư cho sức khỏe mỗi ngày\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Người trưởng thành thường cần khoảng 7–9 giờ ngủ mỗi đêm. Thói quen ngủ đều đặn giúp cơ thể và tinh thần hoạt động tốt hơn.\",\"variant\":\"body\"},{\"type\":\"Card\",\"title\":\"Tăng cường trí nhớ\",\"body\":\"Giấc ngủ hỗ trợ não bộ củng cố thông tin và cải thiện khả năng tập trung, học hỏi.\"},{\"type\":\"Card\",\"title\":\"Cải thiện tâm trạng\",\"body\":\"Ngủ đủ giúp điều hòa cảm xúc, giảm cáu gắt và hỗ trợ tinh thần ổn định hơn.\"},{\"type\":\"Card\",\"title\":\"Hỗ trợ sức khỏe thể chất\",\"body\":\"Trong lúc ngủ, cơ thể phục hồi và điều hòa nhiều chức năng quan trọng như miễn dịch và chuyển hóa.\"},{\"type\":\"Card\",\"title\":\"Nhiều năng lượng hơn\",\"body\":\"Một đêm nghỉ ngơi tốt giúp bạn tỉnh táo, linh hoạt và sẵn sàng cho các hoạt động ban ngày.\"},{\"type\":\"List\",\"items\":[\"Đi ngủ và thức dậy vào giờ cố định\",\"Hạn chế caffeine vào chiều tối\",\"Tạo không gian ngủ yên tĩnh, tối và dễ chịu\"],\"ordered\":false},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Nhu cầu ngủ khác nhau tùy mỗi người. Nếu thường xuyên khó ngủ hoặc mệt mỏi kéo dài, hãy cân nhắc trao đổi với chuyên gia y tế.\"}]}"
+  ]
+}

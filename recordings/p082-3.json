@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p082-3",
+  "promptId": "p082",
+  "sample": 3,
+  "userPrompt": "Báo cáo khảo sát 200 sinh viên về việc đi làm thêm.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3138,
+    "outputTokens": 344,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:47:13.445Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Báo cáo khảo sát việc đi làm thêm\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Khảo sát mẫu 200 sinh viên về tình hình, thời lượng và tác động của việc làm thêm.\",\"variant\":\"body\"},{\"type\":\"Card\",\"title\":\"Tóm tắt kết quả\",\"body\":\"120 sinh viên (60%) hiện đang đi làm thêm; 80 sinh viên (40%) chưa đi làm. Trong nhóm đang làm, thu nhập trung bình là 3,2 triệu đồng/tháng.\",\"footer\":\"Số liệu minh họa\"},{\"type\":\"Chart\",\"kind\":\"bar\",\"title\":\"Tình trạng đi làm thêm\",\"points\":[{\"label\":\"Đang đi làm\",\"value\":120},{\"label\":\"Chưa đi làm\",\"value\":80}]},{\"type\":\"Table\",\"columns\":[\"Chỉ tiêu\",\"Kết quả\"],\"rows\":[[\"Sinh viên tham gia khảo sát\",200],[\"Đang đi làm thêm\",120],[\"Chưa đi làm thêm\",80],[\"Thời gian làm trung bình\",15],[\"Thu nhập trung bình/tháng (triệu đồng)\",3.2]]},{\"type\":\"List\",\"items\":[\"Lý do phổ biến: tăng thu nhập và tích lũy kinh nghiệm.\",\"Công việc thường gặp: gia sư, bán hàng, phục vụ và thực tập.\",\"Khó khăn được ghi nhận: lịch làm việc có thể ảnh hưởng đến thời gian học và nghỉ ngơi.\"],\"ordered\":false},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Số liệu trên là dữ liệu mẫu hợp lý, không phải kết quả khảo sát thực tế.\"}]}"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p090-3",
+  "promptId": "p090",
+  "sample": 3,
+  "userPrompt": "Tổng kết giải bóng đá sinh viên với kết quả và cầu thủ ghi bàn.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3141,
+    "outputTokens": 323,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:47:31.883Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Tổng kết giải bóng đá sinh viên 2026\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Giải đấu khép lại với trận chung kết hấp dẫn và nhiều bàn thắng đẹp.\",\"variant\":\"body\"},{\"type\":\"Card\",\"title\":\"Nhà vô địch: Đại học Khoa học Tự nhiên\",\"body\":\"Đội bóng lên ngôi sau chiến thắng 3–1 trước Đại học Bách khoa trong trận chung kết.\",\"footer\":\"Á quân: Đại học Bách khoa\"},{\"type\":\"Table\",\"columns\":[\"Trận đấu\",\"Kết quả\",\"Cầu thủ ghi bàn\"],\"rows\":[[\"Chung kết: Khoa học Tự nhiên – Bách khoa\",\"3–1\",\"Minh Quân (2), Hoàng Nam; Đức Anh\"],[\"Tranh hạng ba: Kinh tế – Sư phạm\",\"2–0\",\"Tuấn Kiệt, Gia Huy\"]]},{\"type\":\"Text\",\"text\":\"Danh hiệu cá nhân\",\"variant\":\"heading\"},{\"type\":\"List\",\"items\":[\"Vua phá lưới: Minh Quân (Khoa học Tự nhiên) – 6 bàn\",\"Thủ môn xuất sắc: Nhật Long (Bách khoa)\",\"Cầu thủ xuất sắc nhất: Minh Quân (Khoa học Tự nhiên)\"],\"ordered\":false},{\"type\":\"Alert\",\"level\":\"success\",\"message\":\"Chúc mừng các đội bóng và cầu thủ đã thi đấu hết mình, góp phần tạo nên một mùa giải sôi nổi!\"}]}"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p049-3",
+  "promptId": "p049",
+  "sample": 3,
+  "userPrompt": "Tạo trang thông báo tuyển thực tập sinh marketing.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3133,
+    "outputTokens": 397,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:46:15.795Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Cơ hội thực tập Marketing đang chờ bạn!\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Gia nhập đội ngũ sáng tạo, học hỏi từ dự án thực tế và cùng xây dựng những chiến dịch truyền thông thú vị.\",\"variant\":\"body\"},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Mở đơn ứng tuyển đến hết ngày 31/01/2027.\"},{\"type\":\"Card\",\"title\":\"Thực tập sinh Marketing\",\"body\":\"Bạn sẽ hỗ trợ lên ý tưởng nội dung, quản lý các kênh mạng xã hội, phối hợp triển khai chiến dịch và theo dõi hiệu quả truyền thông.\",\"footer\":\"Hình thức: Thực tập toàn thời gian · Địa điểm: TP. Hồ Chí Minh\"},{\"type\":\"Text\",\"text\":\"Bạn sẽ phù hợp nếu\",\"variant\":\"heading\"},{\"type\":\"List\",\"items\":[\"Là sinh viên hoặc mới tốt nghiệp ngành Marketing, Truyền thông hoặc lĩnh vực liên quan\",\"Yêu thích sáng tạo nội dung và cập nhật xu hướng mạng xã hội\",\"Chủ động, ham học hỏi và có tinh thần làm việc nhóm\",\"Biết sử dụng Canva hoặc có kinh nghiệm quản lý mạng xã hội là một lợi thế\"],\"ordered\":false},{\"type\":\"Text\",\"text\":\"Quyền lợi\",\"variant\":\"heading\"},{\"type\":\"List\",\"items\":[\"Được hướng dẫn trực tiếp bởi đội ngũ marketing\",\"Tham gia dự án và chiến dịch thực tế\",\"Hỗ trợ thực tập: 3.000.000 đồng/tháng\",\"Có cơ hội trở thành nhân viên chính thức\"],\"ordered\":false},{\"type\":\"Button\",\"label\":\"Ứng tuyển ngay\",\"variant\":\"primary\"},{\"type\":\"Text\",\"text\":\"Gửi CV và vài dòng giới thiệu về bạn đến careers@example.com. Tiêu đề email: Ứng tuyển Marketing Intern – Họ tên.\",\"variant\":\"body\"}]}"
+  ]
+}

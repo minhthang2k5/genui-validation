@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p061-3",
+  "promptId": "p061",
+  "sample": 3,
+  "userPrompt": "Lập kế hoạch học tiếng Anh trong 4 tuần.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3136,
+    "outputTokens": 429,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:46:37.136Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Kế hoạch học tiếng Anh trong 4 tuần\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Gợi ý học 45–60 phút mỗi ngày, 6 ngày mỗi tuần. Dành ngày thứ 7 để nghỉ hoặc ôn nhẹ.\",\"variant\":\"body\"},{\"type\":\"Table\",\"columns\":[\"Tuần\",\"Trọng tâm\",\"Kế hoạch học\",\"Mục tiêu\"],\"rows\":[[\"1\",\"Từ vựng và nền tảng\",\"Học 10 từ mới/ngày; ôn thì hiện tại đơn và hiện tại tiếp diễn; nghe nội dung ngắn 10 phút/ngày.\",\"Nắm 60 từ và giới thiệu bản thân trong 1 phút.\"],[\"2\",\"Nghe và phát âm\",\"Nghe đoạn hội thoại ngắn; nhại lại câu; luyện âm cuối và trọng âm; viết 5 câu/ngày.\",\"Hiểu ý chính hội thoại cơ bản và nói rõ hơn.\"],[\"3\",\"Đọc và viết\",\"Đọc bài ngắn; ghi lại từ mới; viết đoạn 80–100 từ về chủ đề quen thuộc; ôn quá khứ đơn.\",\"Đọc hiểu nội dung đơn giản và viết được một đoạn ngắn.\"],[\"4\",\"Giao tiếp và tổng ôn\",\"Luyện hỏi đáp theo tình huống; kể về trải nghiệm; ôn từ vựng, ngữ pháp; làm bài tự kiểm tra.\",\"Trò chuyện 3–5 phút về chủ đề quen thuộc.\"]]},{\"type\":\"List\",\"items\":[\"Mỗi buổi: 10 phút ôn bài cũ, 20 phút học nội dung mới, 15 phút luyện nghe/nói hoặc đọc/viết.\",\"Cuối tuần: xem lại từ vựng, ghi nhận phần còn khó và điều chỉnh mục tiêu tuần sau.\",\"Theo dõi tiến độ bằng số ngày học, từ mới đã nhớ và thời lượng có thể giao tiếp.\"],\"ordered\":false},{\"type\":\"Button\",\"label\":\"Bắt đầu tuần 1\",\"variant\":\"primary\"}]}"
+  ]
+}

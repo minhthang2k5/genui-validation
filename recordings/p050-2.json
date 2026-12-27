@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p050-2",
+  "promptId": "p050",
+  "sample": 2,
+  "userPrompt": "Làm trang giới thiệu tour Phú Quốc 3 ngày 2 đêm.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3141,
+    "outputTokens": 388,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:43:31.382Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Khám phá Phú Quốc\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Tour 3 ngày 2 đêm • Biển xanh, cát trắng và những trải nghiệm đáng nhớ\"},{\"type\":\"Button\",\"label\":\"Đặt tour ngay\",\"variant\":\"primary\"},{\"type\":\"Card\",\"title\":\"Hành trình đảo ngọc\",\"body\":\"Thư giãn trên những bãi biển tuyệt đẹp, khám phá thiên nhiên và thưởng thức hải sản tươi ngon tại Phú Quốc.\",\"footer\":\"Khởi hành hằng tuần\"},{\"type\":\"List\",\"items\":[\"Ngày 1: Đón khách, tham quan Dinh Cậu và ngắm hoàng hôn tại Sunset Town\",\"Ngày 2: Khám phá Nam đảo, trải nghiệm cáp treo Hòn Thơm và tắm biển\",\"Ngày 3: Tham quan cơ sở đặc sản địa phương, tự do mua sắm và tiễn khách\"],\"ordered\":true},{\"type\":\"Card\",\"title\":\"Giá tour tham khảo\",\"body\":\"Từ 3.490.000đ/khách. Giá bao gồm 2 đêm khách sạn, xe tham quan, hướng dẫn viên và các bữa ăn theo chương trình.\",\"footer\":\"Vé máy bay và chi phí cá nhân chưa bao gồm\"},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Lịch trình có thể điều chỉnh theo thời tiết và điều kiện thực tế.\"},{\"type\":\"Form\",\"fields\":[{\"name\":\"name\",\"label\":\"Họ và tên\",\"inputType\":\"text\"},{\"name\":\"phone\",\"label\":\"Số điện thoại\",\"inputType\":\"text\"},{\"name\":\"date\",\"label\":\"Ngày khởi hành dự kiến\",\"inputType\":\"date\"},{\"name\":\"guests\",\"label\":\"Số khách\",\"inputType\":\"number\"}],\"submitLabel\":\"Nhận tư vấn\"}}]}"
+  ]
+}

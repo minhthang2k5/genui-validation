@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p077-2",
+  "promptId": "p077",
+  "sample": 2,
+  "userPrompt": "Trang bán vé hòa nhạc với các hạng ghế.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3137,
+    "outputTokens": 277,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:44:18.291Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Vé hòa nhạc\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Chọn hạng vé phù hợp và đặt chỗ ngay hôm nay.\"},{\"type\":\"Card\",\"title\":\"Vé VIP\",\"body\":\"Khu vực gần sân khấu, lối vào ưu tiên và quà lưu niệm độc quyền.\",\"footer\":\"3.500.000 ₫ / vé\"},{\"type\":\"Card\",\"title\":\"Vé Premium\",\"body\":\"Khu vực trung tâm, tầm nhìn đẹp và khu vực check-in riêng.\",\"footer\":\"2.200.000 ₫ / vé\"},{\"type\":\"Card\",\"title\":\"Vé Standard\",\"body\":\"Khu vực khán đài, trải nghiệm trọn vẹn với mức giá hợp lý.\",\"footer\":\"1.200.000 ₫ / vé\"},{\"type\":\"Form\",\"fields\":[{\"name\":\"ticketClass\",\"label\":\"Hạng vé\",\"inputType\":\"select\",\"options\":[\"VIP — 3.500.000 ₫\",\"Premium — 2.200.000 ₫\",\"Standard — 1.200.000 ₫\"]},{\"name\":\"quantity\",\"label\":\"Số lượng vé\",\"inputType\":\"number\"},{\"name\":\"email\",\"label\":\"Email nhận vé\",\"inputType\":\"email\"}],\"submitLabel\":\"Đặt vé ngay\"}]}"
+  ]
+}

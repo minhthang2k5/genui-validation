@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p076-2",
+  "promptId": "p076",
+  "sample": 2,
+  "userPrompt": "Trang đánh giá sản phẩm với điểm trung bình và các nhận xét.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3140,
+    "outputTokens": 278,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:44:17.867Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Đánh giá sản phẩm\",\"variant\":\"heading\"},{\"type\":\"Card\",\"title\":\"Tai nghe Bluetooth SoundWave Pro\",\"body\":\"Âm thanh sống động, pin bền và thiết kế thoải mái cho cả ngày sử dụng.\",\"footer\":\"Mã sản phẩm: SWP-2026\"},{\"type\":\"Card\",\"title\":\"4,6 / 5\",\"body\":\"Dựa trên 128 đánh giá\",\"footer\":\"★★★★★\"},{\"type\":\"Chart\",\"kind\":\"bar\",\"title\":\"Phân bố số sao\",\"points\":[{\"label\":\"5 sao\",\"value\":82},{\"label\":\"4 sao\",\"value\":29},{\"label\":\"3 sao\",\"value\":10},{\"label\":\"2 sao\",\"value\":4},{\"label\":\"1 sao\",\"value\":3}]},{\"type\":\"Button\",\"label\":\"Viết đánh giá\",\"variant\":\"primary\"},{\"type\":\"Text\",\"text\":\"Nhận xét gần đây\",\"variant\":\"heading\"},{\"type\":\"List\",\"items\":[\"★★★★★ — Minh Anh: Âm thanh rõ, đeo lâu vẫn thoải mái. Pin dùng được gần cả tuần.\",\"★★★★☆ — Quốc Bảo: Kết nối nhanh, chất âm tốt; hộp sạc hơi lớn.\",\"★★★★★ — Thu Hà: Đóng gói cẩn thận, sản phẩm đúng mô tả và giao hàng nhanh.\"]}]}"
+  ]
+}

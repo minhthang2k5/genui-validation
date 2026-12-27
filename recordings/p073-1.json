@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p073-1",
+  "promptId": "p073",
+  "sample": 1,
+  "userPrompt": "Trang khuyến mãi cuối năm của siêu thị điện máy.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3138,
+    "outputTokens": 444,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:41:24.441Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"SIÊU HỘI CUỐI NĂM\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Giảm sâu hàng loạt thiết bị điện máy — sắm tiện nghi, đón năm mới!\",\"variant\":\"body\"},{\"type\":\"Alert\",\"level\":\"success\",\"message\":\"Ưu đãi áp dụng từ 20/12 đến 31/12/2026. Số lượng quà tặng có hạn.\"},{\"type\":\"Card\",\"title\":\"TV 4K Smart 55 inch\",\"body\":\"Hình ảnh sắc nét, giải trí sống động cho cả gia đình.\",\"footer\":\"Còn 8.990.000₫ · Giảm 25%\"},{\"type\":\"Card\",\"title\":\"Máy giặt cửa trước 9kg\",\"body\":\"Giặt sạch tiết kiệm điện, vận hành êm ái.\",\"footer\":\"Còn 6.490.000₫ · Tặng nước giặt\"},{\"type\":\"Card\",\"title\":\"Tủ lạnh Inverter 330L\",\"body\":\"Làm lạnh đồng đều, bảo quản thực phẩm tươi lâu.\",\"footer\":\"Còn 7.990.000₫ · Giảm 2.000.000₫\"},{\"type\":\"Button\",\"label\":\"Xem tất cả ưu đãi\",\"variant\":\"primary\"},{\"type\":\"Text\",\"text\":\"Quyền lợi mua sắm\",\"variant\":\"heading\"},{\"type\":\"List\",\"items\":[\"Trả góp 0% lãi suất, thủ tục nhanh gọn\",\"Miễn phí giao hàng và lắp đặt trong khu vực áp dụng\",\"Bảo hành chính hãng, hỗ trợ đổi trả theo chính sách\"],\"ordered\":false},{\"type\":\"Form\",\"fields\":[{\"name\":\"name\",\"label\":\"Họ và tên\",\"inputType\":\"text\"},{\"name\":\"phone\",\"label\":\"Số điện thoại\",\"inputType\":\"text\"},{\"name\":\"interest\",\"label\":\"Bạn quan tâm sản phẩm nào?\",\"inputType\":\"select\",\"options\":[\"TV\",\"Máy giặt\",\"Tủ lạnh\",\"Điện máy khác\"]}],\"submitLabel\":\"Nhận tư vấn ưu đãi\"}]}"
+  ]
+}

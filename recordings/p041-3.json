@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p041-3",
+  "promptId": "p041",
+  "sample": 3,
+  "userPrompt": "Tạo trang giới thiệu một quán ăn gia đình ở Hội An.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3137,
+    "outputTokens": 398,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:46:01.917Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Bếp Nhà Hội An\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Món ngon quê nhà, ấm lòng như bữa cơm gia đình giữa phố cổ.\",\"variant\":\"body\"},{\"type\":\"Button\",\"label\":\"Xem thực đơn\",\"variant\":\"primary\"},{\"type\":\"Button\",\"label\":\"Đặt bàn\",\"variant\":\"secondary\"},{\"type\":\"Card\",\"title\":\"Hương vị Hội An thân thuộc\",\"body\":\"Thưởng thức cao lầu, cơm gà và những món nhà nấu từ nguyên liệu tươi ngon, mang đậm nét ẩm thực xứ Quảng.\",\"footer\":\"Nấu bằng cả tấm lòng\"},{\"type\":\"List\",\"items\":[\"Không gian ấm cúng, thân thiện với gia đình\",\"Nguyên liệu tươi, món ăn chế biến mỗi ngày\",\"Phục vụ tại 12 Trần Phú, Hội An\",\"Mở cửa hằng ngày: 10:00–21:30\"],\"ordered\":false},{\"type\":\"Table\",\"columns\":[\"Món được yêu thích\",\"Giá tham khảo\"],\"rows\":[[\"Cao lầu Hội An\",65000],[\"Cơm gà Hội An\",70000],[\"Mì Quảng tôm thịt\",60000],[\"Bánh xèo giòn rụm\",55000]]},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Ghé quán để cùng nhau thưởng thức một bữa ăn ngon và trọn vẹn ở Hội An nhé!\"},{\"type\":\"Form\",\"fields\":[{\"name\":\"name\",\"label\":\"Tên của bạn\",\"inputType\":\"text\"},{\"name\":\"phone\",\"label\":\"Số điện thoại\",\"inputType\":\"text\"},{\"name\":\"date\",\"label\":\"Ngày đến\",\"inputType\":\"date\"},{\"name\":\"guests\",\"label\":\"Số khách\",\"inputType\":\"number\"}],\"submitLabel\":\"Gửi yêu cầu đặt bàn\"}]}"
+  ]
+}

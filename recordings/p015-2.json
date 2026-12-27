@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p015-2",
+  "promptId": "p015",
+  "sample": 2,
+  "userPrompt": "Tạo form khảo sát mức độ hài lòng của khách sau khi mua hàng.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3141,
+    "outputTokens": 360,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:42:40.425Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Khảo sát mức độ hài lòng sau mua hàng\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Ý kiến của bạn giúp chúng tôi cải thiện sản phẩm và dịch vụ. Khảo sát mất khoảng 2 phút.\",\"variant\":\"body\"},{\"type\":\"Form\",\"fields\":[{\"name\":\"customer_name\",\"label\":\"Họ và tên\",\"inputType\":\"text\"},{\"name\":\"email\",\"label\":\"Email\",\"inputType\":\"email\"},{\"name\":\"purchase_date\",\"label\":\"Ngày mua hàng\",\"inputType\":\"date\"},{\"name\":\"product\",\"label\":\"Sản phẩm đã mua\",\"inputType\":\"text\"},{\"name\":\"overall_satisfaction\",\"label\":\"Mức độ hài lòng tổng thể (1–5)\",\"inputType\":\"select\",\"options\":[\"1 - Rất không hài lòng\",\"2 - Không hài lòng\",\"3 - Bình thường\",\"4 - Hài lòng\",\"5 - Rất hài lòng\"]},{\"name\":\"product_quality\",\"label\":\"Bạn đánh giá chất lượng sản phẩm thế nào?\",\"inputType\":\"select\",\"options\":[\"Rất kém\",\"Kém\",\"Bình thường\",\"Tốt\",\"Rất tốt\"]},{\"name\":\"delivery\",\"label\":\"Bạn hài lòng thế nào về thời gian giao hàng?\",\"inputType\":\"select\",\"options\":[\"Rất không hài lòng\",\"Không hài lòng\",\"Bình thường\",\"Hài lòng\",\"Rất hài lòng\"]},{\"name\":\"recommendation\",\"label\":\"Bạn có sẵn lòng giới thiệu chúng tôi cho người khác?\",\"inputType\":\"select\",\"options\":[\"Có\",\"Chưa chắc\",\"Không\"]},{\"name\":\"feedback\",\"label\":\"Góp ý thêm\",\"inputType\":\"text\"}],\"submitLabel\":\"Gửi khảo sát\"}]}"
+  ]
+}

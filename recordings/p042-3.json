@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p042-3",
+  "promptId": "p042",
+  "sample": 3,
+  "userPrompt": "Làm trang hướng dẫn nấu phở bò cho người mới.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3138,
+    "outputTokens": 465,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:46:04.003Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Hướng dẫn nấu phở bò cho người mới\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Công thức dễ làm tại nhà • 4 phần ăn • Thời gian khoảng 3 giờ\",\"variant\":\"body\"},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Mẹo cho người mới: ninh nước dùng nhỏ lửa và thường xuyên hớt bọt để nước phở trong.\"},{\"type\":\"Card\",\"title\":\"Nguyên liệu chính\",\"body\":\"500 g xương bò; 400 g thịt bò (nạm hoặc bò tái); 400 g bánh phở; 1 củ hành tây; 1 củ gừng; 2 hoa hồi; 1 thanh quế; 3 đinh hương; hành lá, rau thơm, giá và chanh.\",\"footer\":\"Nêm nếm với muối, nước mắm, đường phèn.\"},{\"type\":\"List\",\"ordered\":true,\"items\":[\"Rửa xương, chần trong nước sôi 5 phút rồi đổ bỏ nước và rửa sạch xương.\",\"Nướng hành tây và gừng đến khi thơm. Rang hồi, quế và đinh hương trên chảo khô.\",\"Cho xương vào nồi với khoảng 3 lít nước. Đun sôi rồi hạ nhỏ lửa, hớt bọt.\",\"Thêm hành, gừng và gia vị rang. Ninh liu riu khoảng 2–3 giờ.\",\"Nêm nước dùng với muối, nước mắm và một ít đường phèn. Nếm thử rồi điều chỉnh.\",\"Trụng bánh phở theo hướng dẫn trên bao bì, xếp vào tô cùng thịt bò thái mỏng.\",\"Chan nước dùng đang sôi vào tô. Thêm hành lá, rau thơm, giá và chanh tùy thích.\"]},{\"type\":\"Card\",\"title\":\"Kiểm tra trước khi ăn\",\"body\":\"Nước dùng nóng và vừa miệng; bánh phở mềm nhưng không nát; thịt bò được thái mỏng. Cẩn thận khi chan nước sôi.\",\"footer\":\"Chúc bạn nấu thành công!\"}]}"
+  ]
+}

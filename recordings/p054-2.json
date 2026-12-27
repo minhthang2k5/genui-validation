@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p054-2",
+  "promptId": "p054",
+  "sample": 2,
+  "userPrompt": "Thông báo bảo trì hệ thống tối nay từ 23 giờ đến 2 giờ.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3139,
+    "outputTokens": 84,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:43:41.689Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Thông báo bảo trì hệ thống\",\"variant\":\"heading\"},{\"type\":\"Alert\",\"level\":\"warning\",\"message\":\"Hệ thống sẽ được bảo trì tối nay từ 23:00 đến 02:00. Trong thời gian này, một số dịch vụ có thể tạm thời gián đoạn. Cảm ơn bạn đã thông cảm.\"}]}"
+  ]
+}

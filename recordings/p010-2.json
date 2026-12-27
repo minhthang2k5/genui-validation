@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p010-2",
+  "promptId": "p010",
+  "sample": 2,
+  "userPrompt": "Dashboard cho bệnh viện nhỏ: số bệnh nhân theo khoa và lịch trực hôm nay.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3143,
+    "outputTokens": 244,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:42:31.580Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Tổng quan bệnh viện\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Chủ nhật, 27/12/2026 · Dữ liệu mẫu\",\"variant\":\"body\"},{\"type\":\"Chart\",\"kind\":\"bar\",\"title\":\"Số bệnh nhân theo khoa\",\"points\":[{\"label\":\"Nội\",\"value\":28},{\"label\":\"Ngoại\",\"value\":19},{\"label\":\"Nhi\",\"value\":14},{\"label\":\"Sản\",\"value\":11},{\"label\":\"Cấp cứu\",\"value\":8}]},{\"type\":\"Text\",\"text\":\"Lịch trực hôm nay\",\"variant\":\"heading\"},{\"type\":\"Table\",\"columns\":[\"Ca trực\",\"Khoa\",\"Nhân viên\",\"Thời gian\"],\"rows\":[[\"Sáng\",\"Nội\",\"BS. Nguyễn Minh\",\"07:00–15:00\"],[\"Sáng\",\"Cấp cứu\",\"BS. Trần Lan\",\"07:00–15:00\"],[\"Chiều\",\"Nhi\",\"BS. Phạm Huy\",\"15:00–23:00\"],[\"Đêm\",\"Ngoại\",\"BS. Lê An\",\"23:00–07:00\"]]}]}"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p004-3",
+  "promptId": "p004",
+  "sample": 3,
+  "userPrompt": "Hiển thị tình hình sức khỏe server: CPU, RAM, số request mỗi phút và cảnh báo nếu có.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3143,
+    "outputTokens": 226,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:45:08.057Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Tình hình sức khỏe server\",\"variant\":\"heading\"},{\"type\":\"Alert\",\"level\":\"success\",\"message\":\"Server đang hoạt động bình thường, chưa phát hiện cảnh báo.\"},{\"type\":\"Card\",\"title\":\"CPU\",\"body\":\"Mức sử dụng hiện tại: 42%\",\"footer\":\"Trạng thái: Bình thường\"},{\"type\":\"Card\",\"title\":\"RAM\",\"body\":\"Đang sử dụng: 6,4 GB / 16 GB (40%)\",\"footer\":\"Trạng thái: Bình thường\"},{\"type\":\"Card\",\"title\":\"Request mỗi phút\",\"body\":\"1.240 request/phút\",\"footer\":\"Trung bình 5 phút gần nhất\"},{\"type\":\"Chart\",\"kind\":\"line\",\"title\":\"Request/phút — 5 phút gần nhất\",\"points\":[{\"label\":\"-4 phút\",\"value\":1120},{\"label\":\"-3 phút\",\"value\":1185},{\"label\":\"-2 phút\",\"value\":1210},{\"label\":\"-1 phút\",\"value\":1190},{\"label\":\"Hiện tại\",\"value\":1240}]}]}"
+  ]
+}

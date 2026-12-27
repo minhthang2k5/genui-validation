@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p071-3",
+  "promptId": "p071",
+  "sample": 3,
+  "userPrompt": "Tạo trang chi tiết sản phẩm cho một chiếc tai nghe không dây.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3139,
+    "outputTokens": 352,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:46:55.659Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"Âm thanh sống trọn từng khoảnh khắc\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Tai nghe không dây AirBeat Pro\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"Âm thanh sống động, chống ồn chủ động và thoải mái cả ngày. Kết nối Bluetooth 5.3 ổn định, phù hợp cho công việc, luyện tập và giải trí.\"},{\"type\":\"Text\",\"text\":\"4.8/5 · 1.248 đánh giá\"},{\"type\":\"Text\",\"text\":\"2.490.000 ₫\"},{\"type\":\"Text\",\"text\":\"Màu sắc: Đen than\"},{\"type\":\"List\",\"items\":[\"Chống ồn chủ động ANC\",\"Thời lượng pin lên đến 30 giờ\",\"Chống nước IPX4\",\"Bảo hành chính hãng 12 tháng\"],\"ordered\":false},{\"type\":\"Button\",\"label\":\"Thêm vào giỏ hàng\",\"variant\":\"primary\"},{\"type\":\"Button\",\"label\":\"Mua ngay\",\"variant\":\"secondary\"},{\"type\":\"Card\",\"title\":\"Thông tin sản phẩm\",\"body\":\"Thiết kế over-ear nhẹ nhàng với đệm tai mềm mại. Micro tích hợp giúp đàm thoại rõ nét; hộp sạc nhỏ gọn thuận tiện mang theo.\",\"footer\":\"Miễn phí giao hàng cho đơn từ 500.000 ₫\"},{\"type\":\"Table\",\"columns\":[\"Thông số\",\"Chi tiết\"],\"rows\":[[\"Loại kết nối\",\"Bluetooth 5.3\"],[\"Thời lượng pin\",\"30 giờ\"],[\"Chống ồn\",\"ANC chủ động\"],[\"Trọng lượng\",\"250 g\"],[\"Bảo hành\",\"12 tháng\"]]}]}"
+  ]
+}

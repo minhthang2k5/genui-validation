@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p045-2",
+  "promptId": "p045",
+  "sample": 2,
+  "userPrompt": "Viết trang hướng dẫn đổi mật khẩu từng bước.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3135,
+    "outputTokens": 275,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:43:21.626Z",
+  "finishReason": null,
+  "chunks": [
+    "{ \"components\": [ { \"type\": \"Text\", \"text\": \"Hướng dẫn đổi mật khẩu\", \"variant\": \"heading\" }, { \"type\": \"Text\", \"text\": \"Thực hiện lần lượt các bước sau để cập nhật mật khẩu an toàn cho tài khoản của bạn.\", \"variant\": \"body\" }, { \"type\": \"List\", \"ordered\": true, \"items\": [ \"Đăng nhập vào tài khoản của bạn.\", \"Mở mục Cài đặt hoặc Hồ sơ cá nhân.\", \"Chọn Bảo mật rồi nhấn Đổi mật khẩu.\", \"Nhập mật khẩu hiện tại để xác minh danh tính.\", \"Nhập mật khẩu mới và xác nhận lại. Hãy dùng mật khẩu dài, khó đoán và không dùng lại ở nơi khác.\", \"Nhấn Lưu hoặc Cập nhật. Đăng nhập lại nếu hệ thống yêu cầu.\" ] }, { \"type\": \"Alert\", \"level\": \"info\", \"message\": \"Nếu quên mật khẩu hiện tại, hãy chọn Quên mật khẩu tại trang đăng nhập để nhận liên kết đặt lại qua email.\" }, { \"type\": \"Alert\", \"level\": \"success\", \"message\": \"Sau khi đổi mật khẩu, hãy cập nhật mật khẩu đã lưu trên các thiết bị của bạn.\" } ] }"
+  ]
+}

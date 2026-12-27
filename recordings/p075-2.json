@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "p075-2",
+  "promptId": "p075",
+  "sample": 2,
+  "userPrompt": "Trang so sánh giá một chiếc điện thoại ở 4 cửa hàng.",
+  "systemPromptSha256": "7f6e63316a32a27b19bd0516a966200fc0e73e35d68c11c19991fcc5b05974a6",
+  "provider": "codex-cli",
+  "model": "gpt-6-luna",
+  "modelVersion": null,
+  "params": {
+    "cliVersion": "0.180.0",
+    "reasoningEffort": "medium",
+    "attempts": 1,
+    "inputTokens": 3137,
+    "outputTokens": 173,
+    "otherItems": 0
+  },
+  "recordedAt": "2026-12-27T11:44:14.277Z",
+  "finishReason": null,
+  "chunks": [
+    "{\"components\":[{\"type\":\"Text\",\"text\":\"So sánh giá điện thoại\",\"variant\":\"heading\"},{\"type\":\"Text\",\"text\":\"iPhone 15 128GB · Giá tham khảo tại 4 cửa hàng\"},{\"type\":\"Alert\",\"level\":\"info\",\"message\":\"Giá mẫu, có thể thay đổi theo thời điểm và chương trình khuyến mãi.\"},{\"type\":\"Table\",\"columns\":[\"Cửa hàng\",\"Giá\",\"Tình trạng\"],\"rows\":[[\"CellphoneS\",\"18.490.000₫\",\"Còn hàng\"],[\"Thế Giới Di Động\",\"18.990.000₫\",\"Còn hàng\"],[\"FPT Shop\",\"19.290.000₫\",\"Còn hàng\"],[\"Hoàng Hà Mobile\",\"17.990.000₫\",\"Còn hàng\"]]}]}"
+  ]
+}
