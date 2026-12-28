@@ -1,7 +1,5 @@
 Repo: https://github.com/minhthang2k5/genui-validation
 
-<!-- BẢN NHÁP: còn chờ kết quả chấm tay ở mục 2. Xóa dòng này trước khi nộp. Tối đa 3 trang. -->
-
 # Generative UI: kiểm tra schema trước khi vẽ có đáng không?
 
 ## 1. Câu hỏi
@@ -28,7 +26,7 @@ Baseline có error boundary vì không có nó thì một lỗi khi vẽ làm Re
 
 **Thế nào là "vỡ".** Bộ chấm (`src/oracle.ts`) chỉ nhìn DOM sau khi vẽ, không dùng schema, để bản có Zod không thắng theo định nghĩa. Một response vỡ khi có component ném lỗi, không vẽ ra gì, hiện `undefined`, `NaN` hay `[object Object]`, hoặc thiếu phần bắt buộc nhìn thấy được. Component dự phòng không tính là vỡ nhưng được đếm riêng. Luật đầy đủ ở `CONTRACT.md`.
 
-**Kiểm tra bộ chấm.** [CHỜ: hai người chấm tay 50 response chọn ngẫu nhiên từ ảnh chụp trình duyệt; tỉ lệ khớp trước khi sửa bộ chấm là [SỐ: tỉ lệ khớp] %.]
+**Kiểm tra bộ chấm.** Hai thành viên chấm tay riêng cùng 50 response, chọn bằng hàm băm của mã nên không nhìn nội dung, trên bản baseline ở trang demo ẩn đáp án. Cả hai khớp với bộ chấm 50/50 và khớp nhau 50/50 (`labels/`). Bằng chứng này yếu hơn vẻ ngoài: mẫu chỉ có 1 response vỡ (`p082-1`), nên người luôn trả lời "không vỡ" cũng khớp 49/50. Việc chấm làm sau khi đo, một người đã biết kết quả sơ bộ, và bộ chấm không bị sửa sau đó.
 
 **Môi trường.** Node 26.14.0, React 19.3.1 [4], Zod 4.6.7 [5], jsdom 31.3.0 [6]. Máy đo: Intel Core i5-11400H, 7,78 GB RAM, Windows 11 (10.0.26300), cắm sạc, vẫn có ứng dụng khác chạy nền. Giữ cố định giữa hai bản: response, parser, component, máy, phiên bản thư viện. Mỗi lần chạy là một process mới, chạy trọn cả hai bản một lần để làm nóng rồi bỏ kết quả, đảo thứ tự hai bản, tổng 10 lần. Số liệu đo bằng code ở commit `789a03f`, log thô ở `results/`.
 
@@ -82,7 +80,7 @@ Ví dụ ở `p082-1`, một điểm của biểu đồ là `{"label":"Dưới 1
 - **Không ghi lại được y hệt.** Chúng tôi không tìm thấy cách đặt seed trong tài liệu đã đọc. Phát lại thì luôn ra cùng tỉ lệ vỡ.
 - **Không đo stream.** Codex CLI trả mỗi câu thành một khối, nên chúng tôi không đo được giao diện vẽ dở trong lúc chữ đang về.
 - **100 yêu cầu do trợ lý AI soạn**, không lấy từ người dùng thật, và không câu nào cố tình đòi thứ ngoài 8 component.
-- **jsdom không tính bố cục, không vẽ hình** [6], nên bộ chấm không thấy chữ tràn khung hay phần tử đè nhau. Độ trễ cũng không gồm thời gian trình duyệt bố trí và tô màu.
+- **jsdom không tính bố cục, không vẽ hình** [6], nên bộ chấm không thấy chữ tràn khung hay phần tử đè nhau. Khi chấm tay, một người ghi nhận nhãn biểu đồ dính hoặc chồng nhau ở 7/50 response, theo quy ước vẫn tính là không vỡ. Độ trễ cũng không gồm thời gian trình duyệt bố trí và tô màu.
 - **Vẽ đúng không có nghĩa là nội dung đúng.** Số liệu trong giao diện do model tự nghĩ ra.
 
 ## 6. Nguồn
