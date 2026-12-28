@@ -181,12 +181,44 @@ function IconSearch() {
   );
 }
 
-function computeDiffSummary(base: PaneStats, val: PaneStats): {
+function IconEyeOff() {
+  return (
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path d="M3 3l18 18M10.58 10.58a2 2 0 1 0 2.83 2.83M9.88 5.09A10.94 10.94 0 0 1 12 4.9c5 0 9.27 3.11 11 7.1a11.82 11.82 0 0 1-4.17 4.91M6.61 6.61A11.84 11.84 0 0 0 1 12c1.73 3.99 6 7.1 11 7.1 1.56 0 3.04-.3 4.39-.85" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  );
+}
+
+function computeDiffSummary(
+  base: PaneStats,
+  val: PaneStats,
+  parsed: ParseResult,
+): {
   label: string;
   tone: "saved" | "tradeoff" | "clean" | "error";
 } {
   const baseFailed = base.empty || base.renderErrors > 0;
   const valFailed = val.empty || val.renderErrors > 0;
+
+  if (parsed.error !== null) {
+    if (!valFailed && val.fallbacks > 0) {
+      return {
+        label: "JSON hỏng, hiện khung dự phòng",
+        tone: "saved",
+      };
+    }
+    return { label: "JSON hỏng, cả hai bản đều lỗi", tone: "error" };
+  }
+
+  if (parsed.components.length === 0) {
+    if (!valFailed && val.fallbacks > 0) {
+      return {
+        label: "Không có component, hiện khung dự phòng",
+        tone: "saved",
+      };
+    }
+    return { label: "Không có component nào được vẽ", tone: "error" };
+  }
 
   if (baseFailed && !valFailed && val.fallbacks > 0) {
     return {
@@ -212,6 +244,7 @@ function RenderStage({
   title,
   validate,
   parsed,
+  blind = false,
   onStats,
 }: {
   arm: "baseline" | "validated";
@@ -219,7 +252,8 @@ function RenderStage({
   title: string;
   validate: boolean;
   parsed: ParseResult;
-  onStats: (stats: PaneStats) => void;
+  blind?: boolean;
+  onStats?: (stats: PaneStats) => void;
 }) {
   const hostRef = useRef<HTMLDivElement | null>(null);
   const [stats, setStats] = useState<PaneStats>(EMPTY_STATS);
@@ -232,53 +266,66 @@ function RenderStage({
     inner.className = "pane__inner";
     host.replaceChildren(inner);
 
-    render(parsed, { validate }, inner);
+    let cancelled = false;
+    queueMicrotask(() => {
+      if (cancelled) return;
+      render(parsed, { validate }, inner);
 
-    const nextStats: PaneStats = {
-      frames: inner.querySelectorAll("[data-component]").length,
-      renderErrors: inner.querySelectorAll("[data-render-error]").length,
-      fallbacks: inner.querySelectorAll("[data-fallback]").length,
-      empty: inner.innerHTML.trim() === "",
-    };
-    setStats(nextStats);
-    onStats(nextStats);
+      const nextStats: PaneStats = {
+        frames: inner.querySelectorAll("[data-component]").length,
+        renderErrors: inner.querySelectorAll("[data-render-error]").length,
+        fallbacks: inner.querySelectorAll("[data-fallback]").length,
+        empty: inner.innerHTML.trim() === "",
+      };
+      setStats(nextStats);
+      onStats?.(nextStats);
+    });
 
     return () => {
+      cancelled = true;
       host.replaceChildren();
       setTimeout(() => unmount(inner), 0);
     };
   }, [parsed, validate, onStats]);
 
   return (
-    <section className={`stage stage--${arm}`} aria-label={title}>
-      <header className="stage__header">
-        <div className="stage__heading">
-          <span className={`stage__led stage__led--${arm}`} aria-hidden="true" />
-          <div>
-            <span className="stage__eyebrow">{eyebrow}</span>
-            <h2 className="stage__title">{title}</h2>
+    <section
+      className={`stage stage--${arm} ${blind ? "stage--blind" : ""}`}
+      aria-label={title}
+    >
+      {!blind ? (
+        <header className="stage__header">
+          <div className="stage__heading">
+            <span
+              className={`stage__led stage__led--${arm}`}
+              aria-hidden="true"
+            />
+            <div>
+              <span className="stage__eyebrow">{eyebrow}</span>
+              <h2 className="stage__title">{title}</h2>
+            </div>
           </div>
-        </div>
 
-        <div className="stage__metrics">
-          <span className="metric-badge">FRAMES {stats.frames}</span>
-          {stats.renderErrors > 0 ? (
-            <span className="metric-badge metric-badge--error">
-              CRASH {stats.renderErrors}
-            </span>
-          ) : null}
-          {stats.fallbacks > 0 ? (
-            <span className="metric-badge metric-badge--fallback">
-              FALLBACK {stats.fallbacks}
-            </span>
-          ) : null}
-          {stats.empty ? (
-            <span className="metric-badge metric-badge--error">EMPTY</span>
-          ) : stats.renderErrors === 0 && stats.fallbacks === 0 ? (
-            <span className="metric-badge metric-badge--ok">CLEAN</span>
-          ) : null}
-        </div>
-      </header>
+          <div className="stage__metrics">
+            <span className="metric-badge">FRAMES {stats.frames}</span>
+            {stats.renderErrors > 0 ? (
+              <span className="metric-badge metric-badge--error">
+                CRASH {stats.renderErrors}
+              </span>
+            ) : null}
+            {stats.fallbacks > 0 ? (
+              <span className="metric-badge metric-badge--fallback">
+                FALLBACK {stats.fallbacks}
+              </span>
+            ) : null}
+            {stats.empty ? (
+              <span className="metric-badge metric-badge--error">EMPTY</span>
+            ) : stats.renderErrors === 0 && stats.fallbacks === 0 ? (
+              <span className="metric-badge metric-badge--ok">CLEAN</span>
+            ) : null}
+          </div>
+        </header>
+      ) : null}
 
       <div ref={hostRef} className="stage__body" />
     </section>
@@ -296,16 +343,32 @@ export function App() {
   const [valStats, setValStats] = useState<PaneStats>(EMPTY_STATS);
 
   const initialState = useMemo(() => {
-    const param = new URLSearchParams(window.location.search).get("item");
-    if (param) {
-      const recIdx = recordings.findIndex((r) => r.id === param);
-      if (recIdx >= 0) return { tab: "recordings" as SourceTab, idx: recIdx };
-      const fixIdx = fixtures.findIndex((f) => f.id === param);
-      if (fixIdx >= 0) return { tab: "fixtures" as SourceTab, idx: fixIdx };
+    const params = new URLSearchParams(window.location.search);
+    const labelParam = params.get("label");
+    const blindMode = labelParam === "1" || labelParam === "true";
+    const itemParam = params.get("item");
+
+    if (itemParam) {
+      const recIdx = recordings.findIndex((r) => r.id === itemParam);
+      if (recIdx >= 0) {
+        return { blindMode, tab: "recordings" as SourceTab, idx: recIdx };
+      }
+      const fixIdx = fixtures.findIndex((f) => f.id === itemParam);
+      if (fixIdx >= 0) {
+        return { blindMode, tab: "fixtures" as SourceTab, idx: fixIdx };
+      }
     }
-    return { tab: "fixtures" as SourceTab, idx: 0 };
+
+    return {
+      blindMode,
+      tab: (blindMode && recordings.length > 0
+        ? "recordings"
+        : "fixtures") as SourceTab,
+      idx: 0,
+    };
   }, [fixtures, recordings]);
 
+  const [labelMode, setLabelMode] = useState(initialState.blindMode);
   const [sourceTab, setSourceTab] = useState<SourceTab>(initialState.tab);
   const [selectedIndex, setSelectedIndex] = useState(initialState.idx);
   const [loaded, setLoaded] = useState<LoadedDemoItem | null>(null);
@@ -379,6 +442,26 @@ export function App() {
     setSelectedIndex(0);
   }
 
+  function toggleLabelMode() {
+    setLabelMode((prev) => {
+      const next = !prev;
+      const url = new URL(window.location.href);
+      if (next) {
+        url.searchParams.set("label", "1");
+        setShowJson(false);
+        if (sourceTab === "fixtures" && recordings.length > 0) {
+          setSourceTab("recordings");
+          setFilterText("");
+          setSelectedIndex(0);
+        }
+      } else {
+        url.searchParams.delete("label");
+      }
+      window.history.replaceState({}, "", url.toString());
+      return next;
+    });
+  }
+
   async function handleFileChange(e: ChangeEvent<HTMLInputElement>) {
     const files = e.target.files;
     if (!files || files.length === 0) return;
@@ -409,7 +492,6 @@ export function App() {
     e.target.value = "";
   }
 
-  // Giữ thanh quick-jump gọn khi đang duyệt 300 recordings
   const visibleRailItems = useMemo(() => {
     if (filteredPool.length <= 16) {
       return filteredPool.map((item, idx) => ({ item, idx }));
@@ -420,15 +502,19 @@ export function App() {
       .map((item, offset) => ({ item, idx: start + offset }));
   }, [filteredPool, safeIndex]);
 
-  const diff = computeDiffSummary(baseStats, valStats);
+  const diff = loaded
+    ? computeDiffSummary(baseStats, valStats, loaded.parsed)
+    : null;
 
   return (
     <>
       <a className="skip-link" href="#comparison-stage">
-        Chuyển tới khu vực so sánh
+        Chuyển tới khu vực hiển thị
       </a>
 
-      <main className="workbench">
+      <main
+        className={`workbench ${labelMode ? "workbench--label-mode" : ""}`}
+      >
         <header className="dock">
           <div className="brand">
             <div className="brand__mark">
@@ -437,10 +523,14 @@ export function App() {
             <div>
               <h1 className="brand__title">
                 GENUI // LAB
-                <span className="brand__tag">Zod v4</span>
+                <span className="brand__tag">
+                  {labelMode ? "Chấm tay (ẩn đáp án)" : "Zod v4"}
+                </span>
               </h1>
               <p className="brand__sub">
-                So sánh trực tiếp Baseline React và Zod Schema Validation
+                {labelMode
+                  ? "Chỉ hiển thị mã mẫu, yêu cầu gốc và giao diện Baseline"
+                  : "So sánh trực tiếp Baseline React và Zod Schema Validation"}
               </p>
             </div>
           </div>
@@ -490,24 +580,38 @@ export function App() {
 
             <button
               type="button"
-              className={`icon-btn icon-btn--outlined ${showJson ? "icon-btn--active" : ""}`}
-              aria-expanded={showJson}
-              onClick={() => setShowJson((v) => !v)}
+              className={`icon-btn icon-btn--outlined ${labelMode ? "icon-btn--active" : ""}`}
+              aria-pressed={labelMode}
+              onClick={toggleLabelMode}
             >
-              <IconCode />
-              <span>JSON</span>
+              <IconEyeOff />
+              <span>Chấm tay</span>
             </button>
 
-            <label className="file-trigger">
-              <IconUpload />
-              <span>Nạp file</span>
-              <input
-                type="file"
-                accept=".json"
-                multiple
-                onChange={handleFileChange}
-              />
-            </label>
+            {!labelMode ? (
+              <>
+                <button
+                  type="button"
+                  className={`icon-btn icon-btn--outlined ${showJson ? "icon-btn--active" : ""}`}
+                  aria-expanded={showJson}
+                  onClick={() => setShowJson((v) => !v)}
+                >
+                  <IconCode />
+                  <span>JSON</span>
+                </button>
+
+                <label className="file-trigger">
+                  <IconUpload />
+                  <span>Nạp file</span>
+                  <input
+                    type="file"
+                    accept=".json"
+                    multiple
+                    onChange={handleFileChange}
+                  />
+                </label>
+              </>
+            ) : null}
 
             <span className="kbd-hint" aria-hidden="true">
               <kbd>←</kbd>
@@ -592,91 +696,129 @@ export function App() {
         ) : null}
 
         {loaded ? (
-          <>
-            <section
-              key={`meta-${loaded.source}-${loaded.id}`}
-              className="telemetry"
-              aria-label="Thông số mẫu đang xem"
-            >
-              <div className="telemetry__cell">
-                <span className="telemetry__label">Đối chiếu trực tiếp</span>
-                <div className="telemetry__value">
-                  <span className={`verdict-chip verdict-chip--${diff.tone}`}>
-                    {diff.label}
-                  </span>
-                </div>
+          labelMode ? (
+            <>
+              <section
+                key={`blind-meta-${loaded.source}-${loaded.id}`}
+                className="blind-meta"
+                aria-label="Thông tin mẫu chấm tay"
+              >
+                <div className="blind-meta__id">{loaded.id}</div>
                 {loaded.prompt ? (
-                  <p className="telemetry__prompt">{loaded.prompt}</p>
-                ) : null}
-              </div>
-
-              <div className="telemetry__cell">
-                <span className="telemetry__label">Mã mẫu</span>
-                <div className="telemetry__value telemetry__mono">
-                  {loaded.id}
-                </div>
-                {loaded.model ? (
-                  <span className="telemetry__prompt">{loaded.model}</span>
-                ) : null}
-              </div>
-
-              <div className="telemetry__cell">
-                <span className="telemetry__label">Phần tử đã parse</span>
-                <div className="telemetry__value telemetry__mono">
-                  {loaded.parsed.components.length}
-                </div>
-              </div>
-
-              <div className="telemetry__cell">
-                <span className="telemetry__label">Trạng thái parser</span>
-                <div className="telemetry__value telemetry__mono">
-                  {loaded.parsed.error
-                    ? `ERR: ${loaded.parsed.error}`
-                    : loaded.parsed.truncated
-                      ? "TRUNCATED"
-                      : "COMPLETE"}
-                </div>
-              </div>
-            </section>
-
-            <div
-              id="comparison-stage"
-              key={`stage-${loaded.source}-${loaded.id}`}
-              className="stage-grid"
-            >
-              <RenderStage
-                arm="baseline"
-                eyebrow="ARM 01 · validate: false"
-                title="Baseline React"
-                validate={false}
-                parsed={loaded.parsed}
-                onStats={setBaseStats}
-              />
-              <RenderStage
-                arm="validated"
-                eyebrow="ARM 02 · validate: true"
-                title="Zod Schema + Fallback"
-                validate={true}
-                parsed={loaded.parsed}
-                onStats={setValStats}
-              />
-            </div>
-
-            {showJson ? (
-              <section className="inspector" aria-label="JSON đầu vào">
-                <header className="inspector__header">
-                  <span>PARSE_RESULT // {loaded.id}.json</span>
-                  <span>
-                    {loaded.parsed.components.length} item(s) · truncated:{" "}
-                    {String(loaded.parsed.truncated)}
-                  </span>
-                </header>
-                <pre className="inspector__code">
-                  {JSON.stringify(loaded.parsed, null, 2)}
-                </pre>
+                  <p className="blind-meta__prompt">{loaded.prompt}</p>
+                ) : (
+                  <p className="blind-meta__prompt">
+                    (Mẫu fixture không kèm prompt)
+                  </p>
+                )}
               </section>
-            ) : null}
-          </>
+
+              <div
+                id="comparison-stage"
+                key={`blind-stage-${loaded.source}-${loaded.id}`}
+                className="stage-grid stage-grid--single"
+              >
+                <RenderStage
+                  arm="baseline"
+                  eyebrow="Baseline"
+                  title="Baseline"
+                  validate={false}
+                  parsed={loaded.parsed}
+                  blind
+                />
+              </div>
+            </>
+          ) : (
+            <>
+              <section
+                key={`meta-${loaded.source}-${loaded.id}`}
+                className="telemetry"
+                aria-label="Thông số mẫu đang xem"
+              >
+                <div className="telemetry__cell">
+                  <span className="telemetry__label">Đối chiếu trực tiếp</span>
+                  <div className="telemetry__value">
+                    {diff ? (
+                      <span
+                        className={`verdict-chip verdict-chip--${diff.tone}`}
+                      >
+                        {diff.label}
+                      </span>
+                    ) : null}
+                  </div>
+                  {loaded.prompt ? (
+                    <p className="telemetry__prompt">{loaded.prompt}</p>
+                  ) : null}
+                </div>
+
+                <div className="telemetry__cell">
+                  <span className="telemetry__label">Mã mẫu</span>
+                  <div className="telemetry__value telemetry__mono">
+                    {loaded.id}
+                  </div>
+                  {loaded.model ? (
+                    <span className="telemetry__prompt">{loaded.model}</span>
+                  ) : null}
+                </div>
+
+                <div className="telemetry__cell">
+                  <span className="telemetry__label">Phần tử đã parse</span>
+                  <div className="telemetry__value telemetry__mono">
+                    {loaded.parsed.components.length}
+                  </div>
+                </div>
+
+                <div className="telemetry__cell">
+                  <span className="telemetry__label">Trạng thái parser</span>
+                  <div className="telemetry__value telemetry__mono">
+                    {loaded.parsed.error
+                      ? `ERR: ${loaded.parsed.error}`
+                      : loaded.parsed.truncated
+                        ? "TRUNCATED"
+                        : "COMPLETE"}
+                  </div>
+                </div>
+              </section>
+
+              <div
+                id="comparison-stage"
+                key={`stage-${loaded.source}-${loaded.id}`}
+                className="stage-grid"
+              >
+                <RenderStage
+                  arm="baseline"
+                  eyebrow="ARM 01 · validate: false"
+                  title="Baseline React"
+                  validate={false}
+                  parsed={loaded.parsed}
+                  onStats={setBaseStats}
+                />
+                <RenderStage
+                  arm="validated"
+                  eyebrow="ARM 02 · validate: true"
+                  title="Zod Schema + Fallback"
+                  validate={true}
+                  parsed={loaded.parsed}
+                  onStats={setValStats}
+                />
+              </div>
+
+              {showJson ? (
+                <section className="inspector" aria-label="JSON đầu vào">
+                  <header className="inspector__header">
+                    <span>PARSE_RESULT // {loaded.id}.json</span>
+                    <span>
+                      {loaded.parsed.components.length} item(s) · truncated:{" "}
+                      {String(loaded.parsed.truncated)}
+                    </span>
+                  </header>
+                  <pre className="inspector__code">
+                    {JSON.stringify(loaded.parsed, null, 2)}
+                  </pre>
+                </section>
+              ) : null}
+            </>
+          )
         ) : null}
       </main>
     </>
