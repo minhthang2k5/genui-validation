@@ -4,7 +4,9 @@
   "type": "module",
   "scripts": {
     "test": "vitest run",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "measure": "tsx scripts/measure.ts",
+    "check-numbers": "tsx scripts/check-numbers.ts"
   },
   "devDependencies": {
     "@types/jsdom": "^30.0.0",
