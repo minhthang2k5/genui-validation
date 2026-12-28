@@ -1,0 +1,72 @@
+{
+  "formatVersion": 1,
+  "createdAt": "2026-12-28T10:53:17.708Z",
+  "runs": 10,
+  "responses": 300,
+  "truncatedResponses": 0,
+  "environment": {
+    "node": "v26.14.0",
+    "os": "win32 10.0.26300 (x64)",
+    "cpu": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+    "memoryGb": 7.78
+  },
+  "baseline": {
+    "brokenResponsesPct": {
+      "median": 1.67,
+      "min": 1.67,
+      "max": 1.67
+    },
+    "brokenResponsesCi95": [
+      0.33,
+      3.67
+    ],
+    "fallbackResponsesPct": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "latencyP50Ms": {
+      "median": 0.34,
+      "min": 0.32,
+      "max": 0.37
+    },
+    "latencyP95Ms": {
+      "median": 0.6,
+      "min": 0.59,
+      "max": 0.64
+    },
+    "bundleGzipKb": 69.27
+  },
+  "validated": {
+    "brokenResponsesPct": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "brokenResponsesCi95": [
+      0,
+      0
+    ],
+    "fallbackResponsesPct": {
+      "median": 1.67,
+      "min": 1.67,
+      "max": 1.67
+    },
+    "latencyP50Ms": {
+      "median": 0.36,
+      "min": 0.34,
+      "max": 0.36
+    },
+    "latencyP95Ms": {
+      "median": 0.65,
+      "min": 0.6,
+      "max": 0.76
+    },
+    "bundleGzipKb": 94.54
+  },
+  "wronglyReplaced": {
+    "count": 0,
+    "usableComponents": 1585,
+    "pct": 0
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "baseline": {
+    "brokenFromParseError": 5,
+    "brokenFromComponent": 0
+  },
+  "validated": {
+    "brokenFromParseError": 0,
+    "brokenFromComponent": 0
+  }
+}
