@@ -113,18 +113,6 @@ export function runArm(
   validate: boolean,
   unmount?: Unmount,
 ): ArmRunResult {
-  // Bỏ lượt làm nóng (warmup) để ổn định JIT trước khi bấm giờ.
-  // Mỗi response dùng một container mới để không phá React root được cache theo container.
-  const warmupCount = Math.min(recordings.length, 30);
-  for (let i = 0; i < warmupCount; i++) {
-    const container = document.createElement("div");
-    document.body.appendChild(container);
-    const parsed = parse(recordings[i]!.chunks);
-    render(parsed, { validate }, container);
-    unmount?.(container);
-    container.remove();
-  }
-
   const responses: ResponseRunRecord[] = [];
   const latencies: number[] = [];
   let brokenResponses = 0;
@@ -133,6 +121,7 @@ export function runArm(
   let brokenFromComponent = 0;
 
   for (const rec of recordings) {
+    // Mỗi response dùng một container mới để không phá React root được cache theo container.
     const container = document.createElement("div");
     document.body.appendChild(container);
 
@@ -189,6 +178,12 @@ async function main() {
 
   const startedAt = new Date().toISOString();
   const results: Partial<Record<ArmName, ArmRunResult>> = {};
+
+  // Làm nóng: chạy trọn cả hai bản một lần và bỏ kết quả, trước khi bấm giờ bản đầu tiên.
+  // Nếu chỉ làm nóng ít hoặc làm riêng từng bản, bản chạy trước luôn bị chậm hơn (JIT chưa ổn định).
+  for (const arm of order) {
+    runArm(recordings, render, document, arm === "validated", unmount);
+  }
 
   for (const arm of order) {
     results[arm] = runArm(recordings, render, document, arm === "validated", unmount);

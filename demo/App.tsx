@@ -661,7 +661,7 @@ export function App() {
               <input
                 type="search"
                 className="filter-box__input"
-                placeholder="Lọc mã mẫu (vd: p026-2, p082)…"
+                placeholder="Lọc mã mẫu (vd: p001-1, p010)…"
                 value={filterText}
                 onChange={(e) => {
                   setFilterText(e.target.value);

@@ -5,6 +5,7 @@
   "scripts": {
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
+    "demo": "vite --config demo/vite.config.ts",
     "measure": "tsx scripts/measure.ts",
     "check-numbers": "tsx scripts/check-numbers.ts"
   },

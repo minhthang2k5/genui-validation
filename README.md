@@ -17,7 +17,7 @@ npm run measure
 ```
 
 Lệnh `npm run measure` sẽ:
-1. Chạy **10 lượt độc lập** (mỗi lượt một process Node mới, bỏ lượt làm nóng, đảo thứ tự `baseline` và `validated`).
+1. Chạy **10 lượt độc lập** (mỗi lượt một process Node mới, chạy trọn cả hai bản một lần để làm nóng rồi bỏ kết quả, đảo thứ tự `baseline` và `validated`).
 2. Build hai bundle JS (không có Zod và có Zod) để đo dung lượng gzip (KB, `1 KB = 1024 byte`).
 3. In bảng tổng hợp ra terminal và lưu log thô từng lượt (`run-01.json`..`run-10.json`), `summary.json`, `breakdown.json` vào thư mục `results/runs/<timestamp>/` (không ghi đè log chính thức trong `results/`).
 
@@ -25,6 +25,7 @@ Lệnh `npm run measure` sẽ:
 
 - `npm test` — chạy toàn bộ unit test (hợp đồng, parser, bộ chấm DOM, hàm thống kê).
 - `npm run typecheck` — kiểm tra kiểu TypeScript (`tsc --noEmit`).
+- `npm run demo` — mở trang so sánh hai bản trong trình duyệt (thêm `?label=1` vào địa chỉ để chấm tay, ẩn đáp án).
 - `npm run check-numbers` — đối chiếu các con số trong `REPORT.md` với `results/summary.json`.
 
 ## Cấu trúc thư mục chính
