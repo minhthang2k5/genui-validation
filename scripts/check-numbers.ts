@@ -167,7 +167,7 @@ export function verifyReport(
   }
 
   // 2. Kiểm tra dòng "Component dùng được bị thay nhầm"
-  const replacedLine = lines.find((l) => /Component dùng được bị thay nhầm/i.test(l));
+  const replacedLine = lines.find((l) => /^Component dùng được bị thay nhầm:/i.test(l.trim()));
   if (!replacedLine) {
     errors.push('Không tìm thấy dòng "Component dùng được bị thay nhầm" trong REPORT.md');
   } else {

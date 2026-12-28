@@ -1,6 +1,6 @@
 Repo: https://github.com/minhthang2k5/genui-validation
 
-<!-- BẢN NHÁP. Chỗ ghi [SỐ: ...] chờ `npm run measure`, chỗ ghi [CHỜ: ...] chờ việc chưa làm. Xóa hết các dấu này trước khi nộp. Tối đa 3 trang. -->
+<!-- BẢN NHÁP: còn chờ kết quả chấm tay ở mục 2. Xóa dòng này trước khi nộp. Tối đa 3 trang. -->
 
 # Generative UI: kiểm tra schema trước khi vẽ có đáng không?
 
@@ -8,7 +8,7 @@ Repo: https://github.com/minhthang2k5/genui-validation
 
 Khi LLM trả giao diện dưới dạng JSON, thêm bước kiểm tra từng component bằng Zod và thay cái sai bằng component dự phòng làm **tỉ lệ response bị vỡ (%)** giảm bao nhiêu so với vẽ thẳng bằng React? Cái giá là bao nhiêu **component dùng được bị thay nhầm (%)**, **độ trễ p95 (ms mỗi response)** và **dung lượng JS (KB, gzip)**?
 
-**Trả lời ngắn:** [SỐ: vỡ baseline] % xuống [SỐ: vỡ validate] %, đổi lại [SỐ: thay nhầm] % component dùng được bị thay, thêm [SỐ: chênh p95] ms và [SỐ: chênh bundle] KB.
+**Trả lời ngắn:** tỉ lệ response vỡ giảm từ 1,67 % xuống 0 %, không component dùng được nào bị thay nhầm (0 trên 1585), p95 tăng 0,05 ms và JS tăng 25,27 KB. Nhưng cả 5 response được cứu đều do JSON hỏng và nhờ khung dự phòng. Bước kiểm tra bằng Zod không bắt được lỗi nào trong tập này.
 
 ## 2. Thiết lập
 
@@ -30,7 +30,7 @@ Baseline có error boundary vì không có nó thì một lỗi khi vẽ làm Re
 
 **Kiểm tra bộ chấm.** [CHỜ: hai người chấm tay 50 response chọn ngẫu nhiên từ ảnh chụp trình duyệt; tỉ lệ khớp trước khi sửa bộ chấm là [SỐ: tỉ lệ khớp] %.]
 
-**Môi trường.** Node 26.14.0, React 19.3.1 [4], Zod 4.6.7 [5], jsdom 31.3.0 [6]. Máy đo: [CHỜ: CPU, RAM, hệ điều hành của máy chạy chính thức]. Giữ cố định giữa hai bản: response, parser, component, máy, phiên bản thư viện. Mỗi lần chạy là một process mới, bỏ lượt làm nóng, đảo thứ tự hai bản, tổng [SỐ: số lần chạy] lần.
+**Môi trường.** Node 26.14.0, React 19.3.1 [4], Zod 4.6.7 [5], jsdom 31.3.0 [6]. Máy đo: Intel Core i5-11400H, 7,78 GB RAM, Windows 11 (10.0.26300), cắm sạc, vẫn có ứng dụng khác chạy nền. Giữ cố định giữa hai bản: response, parser, component, máy, phiên bản thư viện. Mỗi lần chạy là một process mới, chạy trọn cả hai bản một lần để làm nóng rồi bỏ kết quả, đảo thứ tự hai bản, tổng 10 lần. Số liệu đo bằng code ở commit `789a03f`, log thô ở `results/`.
 
 ## 3. Kết quả
 
@@ -38,34 +38,45 @@ Median trên các lần chạy, trong ngoặc là min đến max.
 
 | Số đo | Baseline | Validate |
 |---|---|---|
-| Response vỡ (%) | [SỐ] | [SỐ] |
-| Khoảng tin cậy 95% (%) | [SỐ] | [SỐ] |
-| Response có component dự phòng (%) | 0 | [SỐ] |
-| Độ trễ p50 (ms mỗi response) | [SỐ] | [SỐ] |
-| Độ trễ p95 (ms mỗi response) | [SỐ] | [SỐ] |
-| JS gzip (KB) | [SỐ] | [SỐ] |
+| Response vỡ (%) | 1,67 | 0 |
+| Khoảng tin cậy 95% (%) | 0,33 đến 3,67 | 0 đến 0 |
+| Response có component dự phòng (%) | 0 | 1,67 |
+| Độ trễ p50 (ms mỗi response) | 0,34 (0,32 đến 0,37) | 0,36 (0,34 đến 0,36) |
+| Độ trễ p95 (ms mỗi response) | 0,60 (0,59 đến 0,64) | 0,65 (0,60 đến 0,76) |
+| JS gzip (KB) | 69,27 | 94,54 |
 
-Component dùng được bị thay nhầm: [SỐ] trên [SỐ] ([SỐ] %).
+Component dùng được bị thay nhầm: 0 trên 1585 (0 %).
 
-Tỉ lệ vỡ không đổi giữa các lần chạy vì dữ liệu phát lại là cố định. Độ không chắc chắn của nó đến từ việc chỉ có 300 response, nên chúng tôi báo khoảng tin cậy 95% bằng bootstrap theo prompt.
+Tỉ lệ vỡ không đổi giữa các lần chạy vì dữ liệu phát lại là cố định. Độ không chắc chắn của nó đến từ việc chỉ có 300 response, nên chúng tôi báo khoảng tin cậy 95% bằng bootstrap theo prompt. Khoảng "0 đến 0" của bản validate **không** có nghĩa là chắc chắn không bao giờ vỡ: bootstrap không thể cho ra lỗi chưa từng xuất hiện trong mẫu.
 
-**Lỗi đến từ đâu.** 5 trên 300 response (1,7%) có JSON không đọc được: bốn cái thừa một dấu `}`, một cái thiếu tên trường `value` (`p026-2`, `p050-2`, `p065-1`, `p065-3`, `p082-1`). Với các response này, thứ giúp được là khung dự phòng khi không đọc được JSON, **không phải** schema. Vì vậy chúng tôi tách riêng:
+p95 của bản validate cao hơn ở 9 trên 10 lần chạy, nhưng mức chênh chỉ khoảng 0,05 ms. JS nặng thêm khoảng 36,5 % so với baseline của chúng tôi, vốn chỉ có React và 8 component; trong ứng dụng lớn hơn thì tỉ lệ này nhỏ đi, còn 25,27 KB thì vẫn vậy.
+
+**Lỗi đến từ đâu.** 5 trên 300 response (1,67 %) có JSON không đọc được: bốn cái thừa một dấu `}`, một cái thiếu tên trường `value` (`p026-2`, `p050-2`, `p065-1`, `p065-3`, `p082-1`). Với các response này, thứ giúp được là khung dự phòng khi không đọc được JSON, **không phải** schema. Vì vậy chúng tôi tách riêng:
 
 | Nguyên nhân | Baseline vỡ | Validate vỡ |
 |---|---|---|
-| JSON không đọc được | [SỐ] | [SỐ] |
-| JSON đọc được, component sai | [SỐ] | [SỐ] |
+| JSON không đọc được | 5 | 0 |
+| JSON đọc được, component sai | 0 | 0 |
 
-[CHỜ: 1-2 ví dụ thật về component sai và component bị thay nhầm, kèm mã response.]
+Ví dụ ở `p082-1`, một điểm của biểu đồ là `{"label":"Dưới 10 giờ",30}`, thiếu `"value":`. Một chỗ sai này làm cả response không đọc được: baseline trống trơn, bản validate hiện một dòng "Không hiển thị được phần này". Người dùng biết là có lỗi, nhưng vẫn không nhận được nội dung đã hỏi.
+
+Ở 295 response còn lại, cả 1585 component đều vẽ ổn và đều qua được Zod. Vì vậy chúng tôi **không có ví dụ thật** nào về component sai hay bị thay nhầm. Hai trường hợp đó chỉ có trong dữ liệu tự soạn để test (`test/fixtures/02-missing-rows`, `03-number-as-string`) và không tính vào kết quả.
 
 ## 4. Khuyến nghị
 
-[CHỜ: viết sau khi có số. Phải nói rõ: nên dùng hay không với model cỡ này, lợi ích đến từ schema hay từ khung dự phòng, và cái giá có đáng không.]
+**Nên có khung dự phòng cho JSON không đọc được. Chưa nên thêm Zod chỉ để tránh giao diện vỡ**, nếu dùng model và bộ component như ở đây.
 
-**Khi nào không nên dùng.** [CHỜ: giữ lại những ý mà số liệu ủng hộ. Các ý cần kiểm tra: model hiếm khi sai cấu trúc; đã ép output theo schema từ phía nhà cung cấp [2]; giao diện chỉ có chữ; dung lượng JS phải thật nhỏ.]
+- **Khung dự phòng** xử lý toàn bộ 5 response vỡ. Nó chỉ cần biết parser báo lỗi, không cần schema.
+- **Zod** không chặn được lỗi nào trong 1585 component, đổi lại là 25,27 KB JS. Độ trễ không phải lý do để tránh nó.
+- **Trước khi quyết định cho dự án của mình**, hãy ghi lại response của chính model và prompt đang dùng rồi chạy phép đo này. Nếu dòng "JSON đọc được, component sai" lớn hơn 0 thì Zod bắt đầu có việc để làm.
+
+Đây là suy luận từ bảng nguyên nhân: chúng tôi không đo riêng một bản thứ ba chỉ có khung dự phòng mà không có Zod.
+
+**Khi nào không nên dùng Zod ở bước này.** Khi model hiếm khi sai cấu trúc component, như trong tập này, và khi dung lượng JS phải thật nhỏ. Nếu nhà cung cấp đã ép output theo schema [2] thì có thể càng ít cần hơn, nhưng chúng tôi chưa đo trường hợp đó.
 
 ## 5. Giới hạn
 
+- **Quá ít lỗi để đánh giá Zod.** Không có component nào sai, nên kết quả chỉ nói Zod không cần thiết ở đây, không nói được nó bắt lỗi tốt đến đâu.
 - **Một model, một prompt hệ thống.** Kết quả không nói gì về model nhỏ hơn hay prompt mô tả kém hơn. Model khác có thể cho tỉ lệ vỡ khác hẳn.
 - **Gọi qua Codex CLI, không phải API trần.** Mỗi lần gọi có 3.128 đến 3.149 token đầu vào, nhiều hơn hẳn prompt của nhóm, nên Codex vẫn chèn thêm nội dung mà chúng tôi không thấy hết.
 - **Không ghi lại được y hệt.** Chúng tôi không tìm thấy cách đặt seed trong tài liệu đã đọc. Phát lại thì luôn ra cùng tỉ lệ vỡ.
