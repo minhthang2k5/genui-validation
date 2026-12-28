@@ -15,8 +15,9 @@ import {
 import type { SingleRunOutput } from "./measure-worker";
 
 // Lệnh đo chính (A): `npm run measure`
-// - Chạy 10 lần (mặc định), mỗi lần trong 1 process Node mới, đảo thứ tự baseline / validated.
-// - Đo bundle JS (minify + gzip, 1 KB = 1024 byte) cho hai bản.
+// - Chạy 10 lần (mặc định), mỗi lần trong 1 process Node mới với NODE_ENV=production,
+//   đảo thứ tự baseline / validated.
+// - Đo bundle JS production (minify + gzip, 1 KB = 1024 byte) cho hai bản.
 // - Mặc định ghi vào results/runs/<timestamp>/ để không đè log chính thức khi người chấm chạy lại.
 // - Dùng `--official` khi A chạy chính thức để ghi thẳng vào results/.
 
@@ -51,9 +52,9 @@ function timestampSlug(date = new Date()): string {
 }
 
 /**
- * Đo dung lượng JS gzip (KB, 1 KB = 1024 byte) cho baseline và validated.
- * Với baseline, thay src/schema.ts bằng stub rỗng để loại bỏ hoàn toàn mã Zod khỏi bundle,
- * phản ánh đúng dung lượng khi ứng dụng không cài/không dùng bước validate bằng Zod.
+ * Đo dung lượng JS gzip (KB, 1 KB = 1024 byte) cho baseline và validated ở chế độ production.
+ * Build như ứng dụng thường (rollupOptions.input, không dùng build.lib) để Vite thay
+ * process.env.NODE_ENV bằng "production" và loại bỏ mã React development.
  */
 async function measureBundleGzipKb(validate: boolean): Promise<number> {
   const tmpDir = path.join(os.tmpdir(), `genui-bundle-${validate ? "val" : "base"}-${process.pid}`);
@@ -64,49 +65,69 @@ async function measureBundleGzipKb(validate: boolean): Promise<number> {
   const schemaStubFile = path.join(tmpDir, "schema-stub.ts");
   const parseImport = path.join(ROOT_DIR, "src", "parse.ts").replace(/\\/g, "/");
   const renderImport = path.join(ROOT_DIR, "src", "render.tsx").replace(/\\/g, "/");
+  const renderCorePath = path.join(ROOT_DIR, "src", "render-core.tsx");
+  const renderCoreImport = renderCorePath.replace(/\\/g, "/");
   const schemaReal = path.join(ROOT_DIR, "src", "schema.ts");
+  const hasRenderCore = existsSync(renderCorePath);
 
-  writeFileSync(
-    entryFile,
-    `import { parse } from ${JSON.stringify(parseImport)};\n` +
-      `import { render } from ${JSON.stringify(renderImport)};\n` +
-      `export function run(chunks: string[], el: Element) {\n` +
-      `  render(parse(chunks), { validate: ${validate ? "true" : "false"} }, el);\n` +
-      `}\n`,
-    "utf8",
-  );
-
-  if (!validate) {
+  if (!validate && hasRenderCore) {
     writeFileSync(
-      schemaStubFile,
-      `export function validateComponent() { return { success: true, data: null }; }\n` +
-        `export default {};\n`,
+      entryFile,
+      `import { parse } from ${JSON.stringify(parseImport)};\n` +
+        `import { renderBaseline } from ${JSON.stringify(renderCoreImport)};\n` +
+        `(globalThis as Record<string, unknown>).__genuiRun = (chunks: string[], el: Element) => {\n` +
+        `  renderBaseline(parse(chunks), el);\n` +
+        `};\n`,
       "utf8",
     );
+  } else {
+    writeFileSync(
+      entryFile,
+      `import { parse } from ${JSON.stringify(parseImport)};\n` +
+        `import { render } from ${JSON.stringify(renderImport)};\n` +
+        `(globalThis as Record<string, unknown>).__genuiRun = (chunks: string[], el: Element) => {\n` +
+        `  render(parse(chunks), { validate: ${validate ? "true" : "false"} }, el);\n` +
+        `};\n`,
+      "utf8",
+    );
+
+    if (!validate) {
+      writeFileSync(
+        schemaStubFile,
+        `export function validateComponent() { return null; }\nexport default {};\n`,
+        "utf8",
+      );
+    }
   }
+
+  const prevNodeEnv = process.env.NODE_ENV;
+  process.env.NODE_ENV = "production";
 
   try {
     const output = await viteBuild({
       root: ROOT_DIR,
+      mode: "production",
       logLevel: "silent",
       plugins: [react()],
-      resolve: validate
-        ? undefined
-        : {
-            alias: [
-              { find: /^\.\/schema(\.ts)?$/, replacement: schemaStubFile },
-              { find: schemaReal, replacement: schemaStubFile },
-            ],
-          },
+      define: {
+        "process.env.NODE_ENV": JSON.stringify("production"),
+      },
+      resolve:
+        validate || hasRenderCore
+          ? undefined
+          : {
+              alias: [
+                { find: /^\.\/schema(\.ts)?$/, replacement: schemaStubFile },
+                { find: schemaReal, replacement: schemaStubFile },
+              ],
+            },
       build: {
         outDir,
         emptyOutDir: true,
         minify: "esbuild",
         sourcemap: false,
-        lib: {
-          entry: entryFile,
-          formats: ["es"],
-          fileName: "bundle",
+        rollupOptions: {
+          input: entryFile,
         },
       },
     });
@@ -124,6 +145,8 @@ async function measureBundleGzipKb(validate: boolean): Promise<number> {
     }
     return round2(gzipBytes / 1024);
   } finally {
+    if (prevNodeEnv === undefined) delete process.env.NODE_ENV;
+    else process.env.NODE_ENV = prevNodeEnv;
     rmSync(tmpDir, { recursive: true, force: true });
   }
 }
@@ -155,7 +178,7 @@ async function main() {
   const tsxCli = path.join(ROOT_DIR, "node_modules", "tsx", "dist", "cli.mjs");
   const workerPath = path.join(ROOT_DIR, "scripts", "measure-worker.ts");
 
-  console.log(`Đang chạy ${runs} lượt đo độc lập (mỗi lượt một process Node mới)...`);
+  console.log(`Đang chạy ${runs} lượt đo độc lập (NODE_ENV=production, mỗi lượt một process Node mới)...`);
   const runOutputs: SingleRunOutput[] = [];
 
   for (let i = 1; i <= runs; i++) {
@@ -164,7 +187,11 @@ async function main() {
     const res = spawnSync(
       process.execPath,
       [tsxCli, workerPath, "--run", String(i), "--order", order, "--out", runFile],
-      { cwd: ROOT_DIR, stdio: "inherit" },
+      {
+        cwd: ROOT_DIR,
+        stdio: "inherit",
+        env: { ...process.env, NODE_ENV: "production" },
+      },
     );
 
     if (res.status !== 0) {
@@ -181,11 +208,9 @@ async function main() {
     );
   }
 
-  console.log("Đang build và đo dung lượng bundle JS (gzip)...");
-  const [baselineBundleKb, validatedBundleKb] = await Promise.all([
-    measureBundleGzipKb(false),
-    measureBundleGzipKb(true),
-  ]);
+  console.log("Đang build và đo dung lượng bundle JS production (gzip)...");
+  const baselineBundleKb = await measureBundleGzipKb(false);
+  const validatedBundleKb = await measureBundleGzipKb(true);
 
   const first = runOutputs[0]!;
   const baselineCi95 = clusterBootstrapCi95(

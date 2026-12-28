@@ -12,6 +12,7 @@ import { percentile, round2 } from "./lib/stats";
 // Nhận tham số: --run <1..N> --order <baseline-first|validated-first> --out <file.json>
 
 type ArmName = "baseline" | "validated";
+export type Unmount = (container: Element) => void;
 
 export type ResponseRunRecord = {
   id: string;
@@ -61,7 +62,7 @@ function parseArgs(argv: string[]) {
   return { runIndex, order, outPath };
 }
 
-function setupJsdomGlobals(): { document: Document } {
+export function setupJsdomGlobals(): { document: Document } {
   const dom = new JSDOM("<!doctype html><html><body></body></html>");
   const g = globalThis as Record<string, unknown>;
   g.window = dom.window;
@@ -86,14 +87,17 @@ function loadRecordings(recordingsDir: string): Recording[] {
   );
 }
 
-async function loadRenderer(rootDir: string): Promise<Render> {
+async function loadRenderer(rootDir: string): Promise<{ render: Render; unmount?: Unmount }> {
   try {
     const renderUrl = pathToFileURL(path.join(rootDir, "src", "render.tsx")).href;
-    const mod = (await import(renderUrl)) as { render?: Render };
+    const mod = (await import(renderUrl)) as { render?: Render; unmount?: Unmount };
     if (typeof mod.render !== "function") {
       throw new Error("src/render.tsx không export hàm `render`.");
     }
-    return mod.render;
+    return {
+      render: mod.render,
+      unmount: typeof mod.unmount === "function" ? mod.unmount : undefined,
+    };
   } catch (err) {
     const msg = err instanceof Error ? err.message : String(err);
     throw new Error(
@@ -102,21 +106,23 @@ async function loadRenderer(rootDir: string): Promise<Render> {
   }
 }
 
-function runArm(
+export function runArm(
   recordings: readonly Recording[],
   render: Render,
   document: Document,
   validate: boolean,
+  unmount?: Unmount,
 ): ArmRunResult {
-  const container = document.createElement("div");
-  document.body.appendChild(container);
-
-  // Bỏ lượt làm nóng (warmup) để ổn định JIT trước khi bấm giờ
+  // Bỏ lượt làm nóng (warmup) để ổn định JIT trước khi bấm giờ.
+  // Mỗi response dùng một container mới để không phá React root được cache theo container.
   const warmupCount = Math.min(recordings.length, 30);
   for (let i = 0; i < warmupCount; i++) {
+    const container = document.createElement("div");
+    document.body.appendChild(container);
     const parsed = parse(recordings[i]!.chunks);
     render(parsed, { validate }, container);
-    container.innerHTML = "";
+    unmount?.(container);
+    container.remove();
   }
 
   const responses: ResponseRunRecord[] = [];
@@ -127,13 +133,18 @@ function runArm(
   let brokenFromComponent = 0;
 
   for (const rec of recordings) {
-    container.innerHTML = "";
+    const container = document.createElement("div");
+    document.body.appendChild(container);
+
     const t0 = performance.now();
     const parsed = parse(rec.chunks);
     render(parsed, { validate }, container);
     const latencyMs = performance.now() - t0;
 
     const verdict = judge(container);
+    unmount?.(container);
+    container.remove();
+
     latencies.push(latencyMs);
 
     if (verdict.broken) {
@@ -155,8 +166,6 @@ function runArm(
     });
   }
 
-  container.remove();
-
   const total = recordings.length;
   return {
     brokenResponses,
@@ -175,14 +184,14 @@ async function main() {
   const { runIndex, order, outPath } = parseArgs(process.argv.slice(2));
   const rootDir = path.resolve(import.meta.dirname, "..");
   const recordings = loadRecordings(path.join(rootDir, "recordings"));
-  const render = await loadRenderer(rootDir);
+  const { render, unmount } = await loadRenderer(rootDir);
   const { document } = setupJsdomGlobals();
 
   const startedAt = new Date().toISOString();
   const results: Partial<Record<ArmName, ArmRunResult>> = {};
 
   for (const arm of order) {
-    results[arm] = runArm(recordings, render, document, arm === "validated");
+    results[arm] = runArm(recordings, render, document, arm === "validated", unmount);
   }
 
   const finishedAt = new Date().toISOString();
@@ -204,7 +213,13 @@ async function main() {
   writeFileSync(outPath, JSON.stringify(output, null, 2) + "\n", "utf8");
 }
 
-main().catch((err) => {
-  console.error(err instanceof Error ? err.message : String(err));
-  process.exit(1);
-});
+const isEntrypoint =
+  process.argv[1] !== undefined &&
+  pathToFileURL(path.resolve(process.argv[1])).href === import.meta.url;
+
+if (isEntrypoint) {
+  main().catch((err) => {
+    console.error(err instanceof Error ? err.message : String(err));
+    process.exit(1);
+  });
+}

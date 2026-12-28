@@ -5,6 +5,16 @@ import type { BreakReason, ComponentVerdict, Judge, Verdict } from "./types";
 
 const BAD_TEXT_RE = /\bundefined\b|\bNaN\b|\[object Object\]/;
 
+function hasBadText(node: Node): boolean {
+  if (node.nodeType === 3) {
+    return BAD_TEXT_RE.test(node.textContent ?? "");
+  }
+  for (const child of node.childNodes) {
+    if (hasBadText(child)) return true;
+  }
+  return false;
+}
+
 function trimmedText(el: Element | null): string {
   return (el?.textContent ?? "").trim();
 }
@@ -139,8 +149,7 @@ function judgeFrame(frame: Element): ComponentVerdict {
     reasons.push("empty");
   }
 
-  const text = frame.textContent ?? "";
-  if (BAD_TEXT_RE.test(text)) {
+  if (hasBadText(frame)) {
     reasons.push("bad-text");
   }
 

@@ -48,6 +48,15 @@ describe("oracle các trường hợp biên cho 8 component", () => {
       expect(v.broken).toBe(true);
       expect(v.components[0]?.reasons).toContain("bad-text");
     }
+
+    // Kiểm tra từng text node riêng biệt để ô NaN cạnh ô 12 không bị dính thành "NaN12"
+    const adjacentCells = judge(
+      domFromHtml(
+        '<div data-component="Table" data-index="0"><table><thead><tr><th>A</th><th>B</th></tr></thead><tbody><tr><td>NaN</td><td>12</td></tr></tbody></table></div>',
+      ),
+    );
+    expect(adjacentCells.broken).toBe(true);
+    expect(adjacentCells.components[0]?.reasons).toContain("bad-text");
   });
 
   test("Button không có chữ -> missing-part", () => {
