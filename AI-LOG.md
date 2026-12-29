@@ -7,7 +7,7 @@ Nhóm dùng AI nhiều trong bài này. Mỗi mục ghi AI làm gì, sai ở đ�
 | Phần | Người phụ trách | Công cụ |
 |---|---|---|
 | Đo đạc: `oracle.ts`, `measure*.ts`, `stats.ts`, `check-numbers.ts` | A: [CHỜ: tên] | [CHỜ] |
-| Giao diện: component, `schema.ts`, `render*.tsx`, `demo/`, slide, video | B: [CHỜ: tên] | Antigravity (Gemini) |
+| Giao diện: component, `schema.ts`, `render*.tsx`, `demo/`, slide, video | B: Võ Hữu Thắng (23120355) | Antigravity (Gemini) |
 | Dữ liệu và báo cáo: `prompts/`, `parse.ts`, `record.ts`, `recordings/`, `REPORT.md` | C: [CHỜ: tên] | Claude Code |
 
 **Dữ liệu gửi ra ngoài.** Thí nghiệm gọi GPT-6 Luna qua Codex CLI bằng tài khoản ChatGPT của C. Chỉ có `prompts/system.md` và 100 câu trong `prompts/prompts.json` được chúng tôi gửi đi. Đó là các yêu cầu giả định do AI soạn, không có dữ liệu người dùng thật hay API key. Lệnh đo chỉ phát lại file đã lưu, không gửi gì ra ngoài.
@@ -114,10 +114,10 @@ Kept: nối `parse()` thật, thêm chế độ chấm tay ẩn đáp án `?labe
 Changed: AI gọi `render()` (có `flushSync`) trực tiếp trong `useEffect` của `demo/App.tsx`; pass 75/75 test jsdom nhưng mở trình duyệt thật thì báo cảnh báo `flushSync` và nhãn đếm luôn hiện `FRAMES 0`, `EMPTY` (C phát hiện khi review PR #1) → bọc `render()` và đếm stats trong `queueMicrotask` kèm cờ `cancelled` (`8826e21`). AI cũng ghi nhầm "Zod chặn lỗi" cho các mẫu JSON hỏng (`parsed.error !== null`) dù Zod chưa chạy → đổi sang "JSON hỏng, hiện khung dự phòng".
 Rejected: đề xuất dùng `git merge` để cập nhật `b-ui` của AI; B yêu cầu dùng `git rebase origin/main` để giữ lịch sử commit tuyến tính.
 
-## 2026-12-28 — rà soát và xác minh 50 mẫu chấm tay (`labels/b.csv`)
+## 2026-12-28 — đối chiếu 50 mẫu chấm tay (`labels/b.csv`)
 Tool: Antigravity (subagent trình duyệt tách context).
-Asked for: mở 50 mẫu ở `http://localhost:5173/?label=1&item=<id>` trong chế độ ẩn đáp án (không có context của `oracle.ts`, `schema.ts` hay `results/`) để kiểm tra sơ bộ, sau đó B tự mở trình duyệt thật đối chiếu xác nhận lại các mẫu (gồm `p082-1` trống hoàn toàn do JSON hỏng và các mẫu đại diện Chart/Form/Table) rồi mới commit `labels/b.csv` (`4c14aad`).
-Kept: kết quả 49/50 không vỡ, 1/50 vỡ (`p082-1`) sau khi B xác minh trực tiếp trên trình duyệt thật.
+Asked for: sau khi B tự xem và chấm tay trên trình duyệt thật (`?label=1`), chạy thêm subagent trình duyệt tách context (không có context của `oracle.ts`, `schema.ts` hay `results/`) mở 50 mẫu ở `http://localhost:5173/?label=1&item=<id>` để đối chiếu rà soát lại toàn bộ 50 dòng trước khi commit `labels/b.csv` (`4c14aad`).
+Kept: kết quả khớp 49/50 không vỡ, 1/50 vỡ (`p082-1`).
 Changed: sửa ghi chú của `p082-1` sang ngôn ngữ thường, bỏ tên class CSS nội bộ (`.pane__inner`) mà subagent ghi.
 Rejected: không có.
 
