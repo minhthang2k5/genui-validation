@@ -12,11 +12,11 @@
 
 | Mốc thời gian | Người trình bày | Slide | Nội dung chính |
 |---|---|---|---|
-| `0:00 – 0:45` | Võ Hữu Thắng | Slide 1 – 2 | Câu hỏi nghiên cứu, ví dụ giao diện vỡ thật (`p082-1`) trên `npm run demo` |
-| `0:45 – 2:15` | Võ Hữu Thắng | Slide 3 – 4 | Hai phiên bản đối chứng công bằng, định nghĩa "vỡ" độc lập & kiểm chứng 50 mẫu |
-| `2:15 – 4:00` | Trần Vũ Quang | Slide 5 | Chạy trực tiếp `npm run measure`, mở log `results/summary.json` & `npm run check-numbers` |
-| `4:00 – 5:30` | Trần Vũ Quang | Slide 6 – 7 | Kết quả chính (có đơn vị, min–max, 95% CI), cái giá & phân rã nguyên nhân lỗi |
-| `5:30 – 7:00` | Trịnh Hồ Minh Thắng | Slide 8 – 9 | Các giới hạn của phép đo, rồi kết bằng khuyến nghị & khi nào không nên dùng Zod |
+| `0:00 – 3:10` | Võ Hữu Thắng | Slide 1 – 4 | Câu hỏi nghiên cứu, demo `p082-1`, hai phiên bản đối chứng, định nghĩa "vỡ" và kiểm chứng 50 mẫu |
+| `3:10 – 7:01` | Trần Vũ Quang | Slide 5 – 7 | Dữ liệu, chạy `npm run measure` (thấy ở 4:05), kết quả chính (5:05), nguyên nhân lỗi (5:55) |
+| `7:01 – 7:50` | Trịnh Hồ Minh Thắng | Slide 8 – 9 | Các giới hạn của phép đo, rồi kết bằng khuyến nghị (7:29) |
+
+Bảng trên là mốc thật trong video. Các mốc trong kịch bản bên dưới là dự kiến lúc soạn.
 
 ---
 

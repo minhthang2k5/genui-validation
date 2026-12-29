@@ -21,6 +21,13 @@ Lệnh `npm run measure` sẽ:
 2. Build hai bundle JS (không có Zod và có Zod) để đo dung lượng gzip (KB, `1 KB = 1024 byte`).
 3. In bảng tổng hợp ra terminal và lưu log thô từng lượt (`run-01.json`..`run-10.json`), `summary.json`, `breakdown.json` vào thư mục `results/runs/<timestamp>/` (không ghi đè log chính thức trong `results/`).
 
+### Số nào phải ra giống
+
+- **Giống hệt mọi lần:** tỉ lệ response vỡ, tỉ lệ có component dự phòng và số component bị thay nhầm, vì dữ liệu phát lại là cố định. Dung lượng bundle cũng giống khi cài bằng `npm ci`.
+- **Khác theo máy:** độ trễ p50 và p95. Nó phụ thuộc CPU, cắm sạc hay chạy pin, và ứng dụng chạy nền. Số trong `REPORT.md` đo khi máy cắm sạc. Trên cùng máy đó, khi chạy pin và CPU đang bận (29/12/2026), p95 ra 3,40 ms ở baseline và 3,96 ms ở validate, thay vì 0,60 và 0,65 ms.
+
+Muốn so độ trễ thì cắm sạc, đóng bớt ứng dụng, và so hai bản với nhau trong cùng một lần đo.
+
 ## Các lệnh khác
 
 - `npm test` — chạy toàn bộ unit test (hợp đồng, parser, bộ chấm DOM, hàm thống kê).
