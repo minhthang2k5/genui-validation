@@ -66,7 +66,7 @@ Changed: `check-numbers` bắt nhầm dòng câu hỏi ở mục 1 thay vì dòn
 Rejected: không có.
 
 ## 2026-12-28 — chấm tay 50 response
-Tool: không dùng AI để chấm. C và B tự xem và chấm riêng; Claude Code chỉ chọn mẫu theo hàm băm, mở trang demo và tính tỉ lệ khớp.
+Tool: nhãn của C không dùng AI. Claude Code chỉ chọn mẫu theo hàm băm, mở trang demo và tính tỉ lệ khớp. B tự chấm riêng rồi dùng AI rà lại, xem mục của B.
 Kết quả: cả hai khớp bộ chấm 50/50, nhưng mẫu chỉ có 1 response vỡ. Mắt người thấy thứ bộ chấm không thấy: 7/50 response có nhãn biểu đồ dính hoặc chồng nhau. Đã ghi vào phần giới hạn của REPORT.
 
 ## 2026-12-29 — kiểm tra slide và kịch bản video

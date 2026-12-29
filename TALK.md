@@ -4,7 +4,7 @@
 - **Repository:** https://github.com/minhthang2k5/genui-validation
 - **Slide đi kèm:** `slides.pdf` (9 trang)
 - **Thời lượng mục tiêu:** ~7 phút (tối đa 8 phút)
-- **Video công khai (kiểm tra mở được ở cửa sổ ẩn danh):** `[CHỜ: dán link YouTube/Drive công khai sau khi dựng xong]`
+- **Video:** https://www.youtube.com/watch?v=8aP8qVExkLg (7 phút 50 giây, YouTube không công khai, ai có link đều xem được)
 
 ---
 
