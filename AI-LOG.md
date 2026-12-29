@@ -6,7 +6,7 @@ Nhóm dùng AI nhiều trong bài này. Mỗi mục ghi AI làm gì, sai ở đ�
 
 | Phần | Người phụ trách | Công cụ |
 |---|---|---|
-| Đo đạc: `oracle.ts`, `measure*.ts`, `stats.ts`, `check-numbers.ts` | A: Trần Vũ Quang (23120346) | [CHỜ] |
+| Đo đạc: `oracle.ts`, `measure*.ts`, `stats.ts`, `check-numbers.ts` | A: Trần Vũ Quang (23120346) | Antigravity (Gemini) |
 | Giao diện: component, `schema.ts`, `render*.tsx`, `demo/`, slide, video | B: Võ Hữu Thắng (23120355) | Antigravity (Gemini) |
 | Dữ liệu và báo cáo: `prompts/`, `parse.ts`, `record.ts`, `recordings/`, `REPORT.md` | C: Trịnh Hồ Minh Thắng (23120354) | Claude Code |
 
@@ -80,14 +80,30 @@ Rejected: câu "Bundle overhead và latency overhead gần như bằng 0" về c
 
 ## Phần của A
 
-<!-- A tự điền, mỗi việc có AI làm một mục. Chỉ ghi chuyện có thật. Gợi ý: lỗi báo sai khoảng 50% response vỡ, lỗi đo trên React development. -->
+## 2026-12-27 — bộ chấm DOM, pipeline đo và đối chiếu số (nhánh `a-measure`)
+Tool: Antigravity (Gemini).
+Asked for: lập kế hoạch cho vai A, cài đặt `src/oracle.ts`, `test/oracle.test.ts`, `scripts/lib/stats.ts`, `scripts/measure-worker.ts`, `scripts/measure.ts`, `scripts/check-numbers.ts`, `test/stats.test.ts`, bản nháp `README.md` và `SELF_ASSESSMENT_REPORT.md` bám `CONTRACT.md` và `src/types.ts`.
+Kept: `src/oracle.ts` độc lập hoàn toàn với `schema.ts`, 20 test khớp 6 fixture, module thống kê `median`/`min–max`/cluster bootstrap 95% CI, pipeline tách 10 process Node độc lập và bản nháp tài liệu (`e130080`).
+Changed: AI viết `import("../src/render")` dạng chuỗi tĩnh trong `scripts/measure-worker.ts` khiến `npm run typecheck` báo lỗi `TS2307` khi `b-ui` chưa gộp vào `main` → đổi sang `pathToFileURL(...)` để `tsc --noEmit` chạy sạch ngay trên nhánh `a-measure`.
+Rejected: không có.
 
-## [CHỜ: ngày] — [CHỜ: việc đang làm]
-Tool: [CHỜ]
-Asked for: [CHỜ]
-Kept: [CHỜ]
-Changed: [CHỜ]
-Rejected: [CHỜ]
+## 2026-12-28 — sửa lỗi từ review PR #2 (tỉ lệ vỡ giả 50%, React dev mode, oracle và `check-numbers`)
+Tool: Antigravity (Gemini).
+Asked for: xử lý 3 lỗi chính và 2 góp ý nhỏ mà C phát hiện khi gộp thử `a-measure` với `b-ui` và chạy `npm run measure` trên 300 response thật.
+Kept: các bản sửa và 2 bộ test mới `test/measure-worker.test.ts`, `test/check-numbers.test.ts` (`9714bbd`), bổ sung `results/runs/` vào `.gitignore` sau khi chạy thử tích hợp với `main` (`077bbaf`).
+Changed:
+- AI xóa khung bằng `container.innerHTML = ""` giữa các response trong `scripts/measure-worker.ts`, xung đột với `createRoot` cache theo `container` ở `src/render-core.tsx`, gây `NotFoundError` ở mỗi response xen kẽ và đẩy tỉ lệ vỡ giả lên 50% thay vì 1,67% (C phát hiện khi review PR #2) → đổi sang tạo `container` mới trước khi bấm giờ và gọi `unmount?.(container)` + `container.remove()` sau khi chấm; thêm `test/measure-worker.test.ts` vẽ hai response tốt liên tiếp qua `runArm()`.
+- AI dùng `build.lib` trong `scripts/measure.ts` (giữ nguyên `process.env.NODE_ENV`) và không truyền `NODE_ENV=production` vào `spawnSync`, làm cả bundle (~220 KB so với ~68 KB) lẫn độ trễ đều bị đo trên React bản development → bỏ `build.lib`, chuyển sang `rollupOptions.input` với `NODE_ENV=production` (dùng trực tiếp `renderBaseline` từ `src/render-core.tsx`) và truyền `NODE_ENV: "production"` vào `spawnSync`.
+- AI đọc `frame.textContent` trong `src/oracle.ts` làm chữ các ô kề nhau bị dính (`<td>NaN</td><td>12</td>` thành `NaN12` nên không bắt được `NaN`) → đổi sang duyệt từng text node riêng biệt (`nodeType === 3`) kèm test.
+- AI viết `scripts/check-numbers.ts` chỉ tìm số ở bất kỳ đâu trong `REPORT.md` (dễ khớp nhầm số `0` hoặc `10`, chưa kiểm tra `min–max` và `breakdown.json`) → nâng cấp sang đối chiếu theo đúng dòng/ô bảng, kiểm tra đủ `min–max` và `results/breakdown.json`.
+Rejected: cách dùng lại cùng một `container` với `innerHTML = ""` và cách đóng gói bundle bằng `build.lib`.
+
+## 2026-12-29 — chuẩn bị diễn tập và quay phần video của A
+Tool: Antigravity (Gemini).
+Asked for: giải thích ý nghĩa từng chỉ số trên Slide 5–7 và output `npm run measure`, soạn kịch bản diễn tập 4 cảnh (~3 phút 10 giây) cho phần quay video của A.
+Kept: bản giải thích và trình tự thao tác quay màn hình Slide 5 → Terminal (`npm run measure`, `results/summary.json`, `results/breakdown.json`, `npm run check-numbers`) → Slide 6 → Slide 7.
+Changed: rút gọn câu chữ từ `TALK.md` sang văn nói ngắn để giữ đúng thời lượng phần A (~3 phút 15 giây).
+Rejected: không có.
 
 ---
 
