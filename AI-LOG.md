@@ -7,7 +7,7 @@ Nhóm dùng AI nhiều trong bài này. Mỗi mục ghi AI làm gì, sai ở đ�
 | Phần | Người phụ trách | Công cụ |
 |---|---|---|
 | Đo đạc: `oracle.ts`, `measure*.ts`, `stats.ts`, `check-numbers.ts` | A: [CHỜ: tên] | [CHỜ] |
-| Giao diện: component, `schema.ts`, `render*.tsx`, `demo/`, slide, video | B: [CHỜ: tên] | [CHỜ] |
+| Giao diện: component, `schema.ts`, `render*.tsx`, `demo/`, slide, video | B: [CHỜ: tên] | Antigravity (Gemini) |
 | Dữ liệu và báo cáo: `prompts/`, `parse.ts`, `record.ts`, `recordings/`, `REPORT.md` | C: [CHỜ: tên] | Claude Code |
 
 **Dữ liệu gửi ra ngoài.** Thí nghiệm gọi GPT-6 Luna qua Codex CLI bằng tài khoản ChatGPT của C. Chỉ có `prompts/system.md` và 100 câu trong `prompts/prompts.json` được chúng tôi gửi đi. Đó là các yêu cầu giả định do AI soạn, không có dữ liệu người dùng thật hay API key. Lệnh đo chỉ phát lại file đã lưu, không gửi gì ra ngoài.
@@ -93,11 +93,37 @@ Rejected: [CHỜ]
 
 ## Phần của B
 
-<!-- B tự điền, mỗi việc có AI làm một mục. Chỉ ghi chuyện có thật. Gợi ý: component và schema, lỗi nhãn demo luôn báo trống, slide và TALK.md. -->
+## 2026-12-25 — 8 component, `schema.ts`, `render*.tsx` và `test/render.test.ts`
+Tool: Antigravity (Gemini).
+Asked for: 8 component React, `ErrorBoundary`, `Fallback`, Zod v4 schema, pipeline render dùng chung có tách lõi `src/render-core.tsx` (không import Zod) và bộ test bám `CONTRACT.md`.
+Kept: 8 component, `src/schema.ts`, `src/render-core.tsx`, `src/render.tsx` và 26 test trong `test/render.test.ts` (khớp đủ 6 fixture và các tình huống biên).
+Changed: AI tạo `src/components/index.ts` nhưng chứa JSX nên `npm run typecheck` báo lỗi `TS1005`/`TS1109` → đổi sang `index.tsx`. AI tự tạo `new JSDOM()` rồi gỡ `window` trong `afterAll` gây 36 unhandled errors (`ReferenceError: window is not defined`) do callback passive effect của React 19 chạy qua `setImmediate` sau khi test kết thúc → đổi sang `// @vitest-environment jsdom`, thay `import.meta.url` bằng `join(import.meta.dirname, "fixtures")` để tránh `TypeError: The URL must be of scheme file`, và thêm `onCaughtError()` vào `createRoot`. Bổ sung `renderId` làm `key` của `ErrorBoundary` để reset lỗi khi dùng lại cùng `container`, đổi `key` trong `Form.tsx` sang `index`.
+Rejected: không có.
 
-## [CHỜ: ngày] — [CHỜ: việc đang làm]
-Tool: [CHỜ]
-Asked for: [CHỜ]
-Kept: [CHỜ]
-Changed: [CHỜ]
-Rejected: [CHỜ]
+## 2026-12-26 — trang `demo/` so sánh Baseline và Validate
+Tool: Antigravity (Gemini).
+Asked for: trang Vite hiện hai bản cạnh nhau để chụp ảnh chấm tay và quay video.
+Kept: bố cục workbench hai kênh có thanh điều khiển, lọc mã mẫu, phím `←`/`→`, hỗ trợ nạp cả 6 fixture và 300 file `recordings/`.
+Changed: sau khi AI thiết kế lại theo hướng dẫn `frontend-design` với nền tối (`#0c0e12`), B yêu cầu đổi về nền trắng (`#ffffff`) đạt tương phản WCAG AA để dễ đọc khi chấm tay và quay video.
+Rejected: giao diện bản đầu AI tạo mang kiểu trang báo cáo mặc định (nền xám `#f6f8fa`, xanh `#0969da`, font hệ thống).
+
+## 2026-12-28 — đồng bộ `main` và sửa theo review PR #1
+Tool: Antigravity (Gemini).
+Asked for: kéo `origin/main` vào `b-ui`, nối `demo/` với `src/parse.ts` thật, chạy thử trên 300 response và xử lý nhận xét trên PR #1.
+Kept: nối `parse()` thật, thêm chế độ chấm tay ẩn đáp án `?label=1`, tách nhãn kết luận cho JSON hỏng.
+Changed: AI gọi `render()` (có `flushSync`) trực tiếp trong `useEffect` của `demo/App.tsx`; pass 75/75 test jsdom nhưng mở trình duyệt thật thì báo cảnh báo `flushSync` và nhãn đếm luôn hiện `FRAMES 0`, `EMPTY` (C phát hiện khi review PR #1) → bọc `render()` và đếm stats trong `queueMicrotask` kèm cờ `cancelled` (`8826e21`). AI cũng ghi nhầm "Zod chặn lỗi" cho các mẫu JSON hỏng (`parsed.error !== null`) dù Zod chưa chạy → đổi sang "JSON hỏng, hiện khung dự phòng".
+Rejected: đề xuất dùng `git merge` để cập nhật `b-ui` của AI; B yêu cầu dùng `git rebase origin/main` để giữ lịch sử commit tuyến tính.
+
+## 2026-12-28 — rà soát và xác minh 50 mẫu chấm tay (`labels/b.csv`)
+Tool: Antigravity (subagent trình duyệt tách context).
+Asked for: mở 50 mẫu ở `http://localhost:5173/?label=1&item=<id>` trong chế độ ẩn đáp án (không có context của `oracle.ts`, `schema.ts` hay `results/`) để kiểm tra sơ bộ, sau đó B tự mở trình duyệt thật đối chiếu xác nhận lại các mẫu (gồm `p082-1` trống hoàn toàn do JSON hỏng và các mẫu đại diện Chart/Form/Table) rồi mới commit `labels/b.csv` (`4c14aad`).
+Kept: kết quả 49/50 không vỡ, 1/50 vỡ (`p082-1`) sau khi B xác minh trực tiếp trên trình duyệt thật.
+Changed: sửa ghi chú của `p082-1` sang ngôn ngữ thường, bỏ tên class CSS nội bộ (`.pane__inner`) mà subagent ghi.
+Rejected: không có.
+
+## 2026-12-29 — soạn `slides.pdf` và `TALK.md`
+Tool: Antigravity (Gemini).
+Asked for: dựng 9 slide 16:9 và kịch bản 7 phút từ số liệu chính thức trong `REPORT.md` và `results/summary.json`.
+Kept: cấu trúc 9 slide, bảng kết quả khớp `results/summary.json`, kịch bản 3 phần trong `TALK.md`.
+Changed: bản slide đầu AI dịch nhiều thuật ngữ kỹ thuật tiếng Anh sang tiếng Việt ("phản hồi", "khung dự phòng", "độ trễ", "ép kiểu", "bố cục/tô màu") → B yêu cầu giữ nguyên thuật ngữ tiếng Anh chuyên ngành (`response`, `Fallback UI`, `latency`, `type coercion`, `layout / paint`, `JS bundle`, `Structured Outputs`) và cân chỉnh lại bố cục hai cột, biểu đồ so sánh. Sau đó C rà tiếp, đảo slide khuyến nghị xuống cuối và bỏ nhận định chưa đo về chi phí riêng của khung dự phòng (`ec3c841`).
+Rejected: bản Việt hóa các thuật ngữ kỹ thuật web trên slide.
