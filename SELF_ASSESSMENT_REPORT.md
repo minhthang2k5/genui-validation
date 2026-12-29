@@ -2,7 +2,7 @@
 
 <!-- BẢN NHÁP: Điền MSSV, điểm tự chấm trung thực và cập nhật đầy đủ bằng chứng (file, mục trong REPORT.md, log trong results/, mốc thời gian trong video) sau khi chốt số và quay xong video. Tổng điểm ở bảng này phải khớp với số trong tên file zip. -->
 
-- **Team:** [CHỜ: MSSV1 - MSSV2 - MSSV3]
+- **Team:** 23120346 Trần Vũ Quang - 23120354 Trịnh Hồ Minh Thắng - 23120355 Võ Hữu Thắng
 - **Repository:** https://github.com/minhthang2k5/genui-validation
 
 | # | Criterion | Max | Claimed | Evidence |

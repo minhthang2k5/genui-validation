@@ -1,14 +1,14 @@
 # AI-LOG.md
 
-Nhóm: [CHỜ: MSSV1 - MSSV2 - MSSV3]. Chủ đề B3, Generative UI.
+Nhóm: 23120346 Trần Vũ Quang, 23120354 Trịnh Hồ Minh Thắng, 23120355 Võ Hữu Thắng. Chủ đề B3, Generative UI.
 
 Nhóm dùng AI nhiều trong bài này. Mỗi mục ghi AI làm gì, sai ở đâu và cái gì phát hiện ra chỗ sai.
 
 | Phần | Người phụ trách | Công cụ |
 |---|---|---|
-| Đo đạc: `oracle.ts`, `measure*.ts`, `stats.ts`, `check-numbers.ts` | A: [CHỜ: tên] | [CHỜ] |
+| Đo đạc: `oracle.ts`, `measure*.ts`, `stats.ts`, `check-numbers.ts` | A: Trần Vũ Quang (23120346) | [CHỜ] |
 | Giao diện: component, `schema.ts`, `render*.tsx`, `demo/`, slide, video | B: Võ Hữu Thắng (23120355) | Antigravity (Gemini) |
-| Dữ liệu và báo cáo: `prompts/`, `parse.ts`, `record.ts`, `recordings/`, `REPORT.md` | C: [CHỜ: tên] | Claude Code |
+| Dữ liệu và báo cáo: `prompts/`, `parse.ts`, `record.ts`, `recordings/`, `REPORT.md` | C: Trịnh Hồ Minh Thắng (23120354) | Claude Code |
 
 **Dữ liệu gửi ra ngoài.** Thí nghiệm gọi GPT-6 Luna qua Codex CLI bằng tài khoản ChatGPT của C. Chỉ có `prompts/system.md` và 100 câu trong `prompts/prompts.json` được chúng tôi gửi đi. Đó là các yêu cầu giả định do AI soạn, không có dữ liệu người dùng thật hay API key. Lệnh đo chỉ phát lại file đã lưu, không gửi gì ra ngoài.
 

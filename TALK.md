@@ -12,17 +12,17 @@
 
 | Mốc thời gian | Người trình bày | Slide | Nội dung chính |
 |---|---|---|---|
-| `0:00 – 0:45` | Thành viên B | Slide 1 – 2 | Câu hỏi nghiên cứu, ví dụ giao diện vỡ thật (`p082-1`) trên `npm run demo` |
-| `0:45 – 2:15` | Thành viên B | Slide 3 – 4 | Hai phiên bản đối chứng công bằng, định nghĩa "vỡ" độc lập & kiểm chứng 50 mẫu |
-| `2:15 – 4:00` | Thành viên A | Slide 5 | Chạy trực tiếp `npm run measure`, mở log `results/summary.json` & `npm run check-numbers` |
-| `4:00 – 5:30` | Thành viên A | Slide 6 – 7 | Kết quả chính (có đơn vị, min–max, 95% CI), cái giá & phân rã nguyên nhân lỗi |
-| `5:30 – 7:00` | Thành viên C | Slide 8 – 9 | Các giới hạn của phép đo, rồi kết bằng khuyến nghị & khi nào không nên dùng Zod |
+| `0:00 – 0:45` | Võ Hữu Thắng | Slide 1 – 2 | Câu hỏi nghiên cứu, ví dụ giao diện vỡ thật (`p082-1`) trên `npm run demo` |
+| `0:45 – 2:15` | Võ Hữu Thắng | Slide 3 – 4 | Hai phiên bản đối chứng công bằng, định nghĩa "vỡ" độc lập & kiểm chứng 50 mẫu |
+| `2:15 – 4:00` | Trần Vũ Quang | Slide 5 | Chạy trực tiếp `npm run measure`, mở log `results/summary.json` & `npm run check-numbers` |
+| `4:00 – 5:30` | Trần Vũ Quang | Slide 6 – 7 | Kết quả chính (có đơn vị, min–max, 95% CI), cái giá & phân rã nguyên nhân lỗi |
+| `5:30 – 7:00` | Trịnh Hồ Minh Thắng | Slide 8 – 9 | Các giới hạn của phép đo, rồi kết bằng khuyến nghị & khi nào không nên dùng Zod |
 
 ---
 
 ## Kịch bản chi tiết từng đoạn
 
-### Phần 1: Câu hỏi, Demo thực tế & Thiết kế thí nghiệm (`0:00 – 2:15` — Thành viên B)
+### Phần 1: Câu hỏi, Demo thực tế & Thiết kế thí nghiệm (`0:00 – 2:15` — Võ Hữu Thắng)
 
 #### `0:00 – 0:45` · Slide 1–2 + Demo trực tiếp (`npm run demo`)
 - **Màn hình:** Slide 1 → Slide 2 → chuyển nhanh sang cửa sổ trình duyệt chạy `npm run demo` đang mở mẫu **`p082-1`** (có thể lướt thêm fixture `02-missing-rows` hoặc `03-number-as-string` trong 5 giây để minh họa khái niệm "bị thay nhầm").
@@ -44,7 +44,7 @@
 
 ---
 
-### Phần 2: Chạy đo thực tế & Phân tích số liệu (`2:15 – 5:30` — Thành viên A)
+### Phần 2: Chạy đo thực tế & Phân tích số liệu (`2:15 – 5:30` — Trần Vũ Quang)
 
 #### `2:15 – 4:00` · Slide 5 + Terminal trực tiếp
 - **Màn hình:** Slide 5 → chuyển sang terminal chạy `npm run measure` (hoặc chạy live / tua nhanh phần chờ giữa 10 lượt nếu cần giữ tổng thời lượng ≤ 7 phút), mở `results/summary.json`, `results/breakdown.json` và chạy `npm run check-numbers`.
@@ -64,7 +64,7 @@
 
 ---
 
-### Phần 3: Giới hạn & Khuyến nghị (`5:30 – 7:00` — Thành viên C)
+### Phần 3: Giới hạn & Khuyến nghị (`5:30 – 7:00` — Trịnh Hồ Minh Thắng)
 
 #### `5:30 – 7:00` · Slide 8–9
 - **Màn hình:** Slide 8 (Giới hạn & Nguồn) → Slide 9 (Khuyến nghị & Khi nào không dùng), dừng ở slide 9 để kết thúc.
